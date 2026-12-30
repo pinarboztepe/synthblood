@@ -1,4 +1,4 @@
-# Mission 06 · The Lost 8 Seconds (V36)
+# Mission 06 · The Lost 8 Seconds (V37)
 
 The episode follows the offline clinic in Shoreditch and precedes the Vesper archive beneath Battersea. The player initially sees only a normal visit to Piccadilly, not a recording tutorial.
 
@@ -13,11 +13,9 @@ The episode follows the offline clinic in Shoreditch and precedes the Vesper arc
 
 ## Production notes
 
-The 2D billboard is a perspective-clipped local eight-second MP4 composed of three original cinematic stills with subtle camera motion and a single testimony subtitle. Both English and Turkish films are exactly 8.000 s (240 frames at 30 fps). This is not a real camera recording of animated people. The V36 square uses a clean photographic plate with layered two-dimensional character sprites and rain. The local optical clip uses the same film for live playback and replay; a deterministic image timeline is used if video decoding fails. The content is fictional, including all companies and documents.
+Five original full-scene cinematic illustrations use a consistent Piccadilly viewpoint and futuristic skyline. The advertisement, patient testimony and clinical disclosure are integrated into the curved screen itself, including perspective, screen glow, rain and reflected light; they are not separate rectangular screen overlays. The crowd and Duman appear in static shots, with short dissolves between broadcast events and separate shots after the wipe and when Duman looks back. This replaces V36's experimental walking sprites to preserve the visual grammar of the 2D story.
 
-V35 revises only the three billboard illustrations and their rendered films: a sleek implant-era Nexovant campaign, a cold futuristic clinic, and a dark clinical data interface. The story, eight-second timing, document reference, puzzle, and save logic are unchanged.
-
-V36: the crowd walks on arrival, stops and looks up from 2.5 s, then continues from the same positions after the blackout. Duman moves ahead, stops, stays planted, and looks back toward NYX when checked. The optical replay reconstructs the same motion from the persisted arrival offset and recording time. This is sprite animation, not a fully filmed city or a 3D simulation. A static plate remains as a fallback on asset failure; reduced-motion preferences reduce idle movement.
+The local optical recording is an eight-second, full-frame 1280×720 MP4 composed of three cinematic stills and a soft blackout (240 frames at 30 fps). The same recording is used for live playback and replay, with a deterministic image timeline as fallback. The English in-world display is retained in Turkish with a localized testimony subtitle. The clip is not full-motion footage of people. The content is fictional, including all companies and documents.
 
 ## 3D handoff for Ferit
 
