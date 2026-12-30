@@ -1,22 +1,24 @@
-# Mission 06 · The Lost 8 Seconds
+# Mission 06 · The Lost 8 Seconds (V34)
 
-The episode sits after the offline clinic in Shoreditch and before the Vesper archive beneath Battersea. Piccadilly Circus appears on the city map as a distinct objective.
+The episode follows the offline clinic in Shoreditch and precedes the Vesper archive beneath Battersea. The player initially sees only a normal visit to Piccadilly, not a recording tutorial.
 
-## Narrative and timing
+## Story and timing
 
-- 0–2.2 s: Nexovant and Vesper's public advert.
-- 2.2–3.2 s: an anonymous broadcast interrupts the advert.
-- 3.2–5.8 s: the trial number and case reference appear.
-- 5.8–7.2 s: Vesper interrupts the feed and wipes the event from networked implants.
-- 7.2–8 s: the advert returns. Only Duman, who has no implant, and NYX's isolated optical buffer retain evidence.
-- The local buffer freezes and never expires. The player must pause/scrub to extract the reference. It is a record locator, not a password.
-- Kora matches it to an original clinical-trial ledger, revealing the paid deletions and directing NYX to Battersea.
-- No new downloadable soundtrack; the existing audio system is unchanged.
+- **0–2.5 s:** Nexovant's calm public campaign, “A life without pain.”
+- **2.5–4.2 s:** the advertiser is interrupted by a leaked patient testimony. The patient explains that she walked into the trial but could not walk out.
+- **4.2–6.9 s:** a confidential clinical record exposes loss of mobility, a missing consent record, and Vesper's deletion request. The document's reference is NXV-47-C.
+- **6.9–8 s:** the feed is interrupted. A soft blackout represents a forced neural synchronisation. The optical clip freezes.
+- **After the blackout:** the advertising returns. NYX cannot remember why she stopped. Duman has no implant and has not forgotten.
+- Checking Duman reveals that the optical implant stored the last eight seconds locally when it detected tampering. The player opens the clip, seeks or pauses, and chooses **Inspect this frame**. Inspecting the clinical document (not the advert or testimony) reveals the reference. The player sends it to Kora, who locates the original trial ledger and the deletion audit under Battersea.
 
-## Implementation for 3D
+## Production notes
 
-Reuse the same mission and evidence sequence on the 3D Piccadilly Lights. Separate the optical ring buffer from Vesper's networked neural memory. Record the camera's last eight seconds (or replay a scripted timeline), freeze on memory tampering, and expose controls for seeking, pausing, and capturing the exact evidence. Use a full, recognizable Piccadilly Circus plaza with the large curved advertising billboard. Crowd motion should pause briefly for the synchronisation pulse, then resume normally; Duman keeps watching the screen. Preserve the original Battersea finale.
+The 2D billboard is a perspective-clipped local eight-second MP4 composed of three original cinematic stills with subtle camera motion and a single testimony subtitle. Both English and Turkish films are exactly 8.000 s (240 frames at 30 fps). This is not a real camera recording of animated people. The surrounding crowd is currently illustrated; its memory loss is conveyed by the blackout, dialogue and Duman's existing rain portrait. The local optical clip uses the same film for live playback and replay; a deterministic image timeline is used if video decoding fails. The content is fictional, including all companies and documents.
 
-## Save compatibility
+## 3D handoff for Ferit
 
-The 2D build keeps the original persisted numeric mission steps. New fields clinicRecord, piccadillySeen and piccadillyCase gate the intermediate objective, so previously saved campaigns at the archive or beyond do not lose progress.
+Preserve the real Piccadilly Lights curve. Play the commercial as a screen texture, substitute the leak and clinical ledger, then briefly interrupt the display. Use both an implant-neural memory network and an isolated eight-second optical camera buffer. The remote wipe must never erase the latter; freeze it at the tamper event. NPC crowd animation resumes as normal, whereas Duman does not forget and keeps watching the screen. The player discovers the buffer only by investigating Duman. Use recorded camera frames/visual event replay with pause, seek and explicit document inspection instead of a password prompt. Kora must receive a record locator, not simply an arbitrary code. Retain the Battersea finale.
+
+## Compatibility and testing
+
+The original numeric campaign steps remain unchanged. V34 adds the persisted `piccadillyEyeChecked` checkpoint, while V33 saves and already recovered case references still work. Run `node tests/piccadilly-buffer.test.mjs` for the story, timing, seek, incorrect-frame, capture, resume and no-video fallback checks.
