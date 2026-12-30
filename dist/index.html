@@ -485,20 +485,22 @@ dialog:is(#kora20,#vale22) .logs25 details p{position:static;margin:1.1dvh 0 0}
 #caseFile[data-image="piccadilly"] #caseCopy{font-size:clamp(16px,1.28vw,20px)}
 #picHud{position:absolute;inset:0;pointer-events:none;color:#c8f9ff;font-family:var(--font-mono)}
 #caseVisual[data-loading] #picHud{visibility:hidden}
-#picScreen{position:absolute;left:30.5%;top:6.35%;width:50.9%;height:42%;clip-path:polygon(0 38%,3% 32%,7% 27%,14% 22%,25% 16%,38% 9%,50% 4%,62% 1%,74% 0%,85% 3%,93% 9%,97% 15%,99% 23%,100% 94%,96% 90%,85% 87%,70% 88%,55% 89%,40% 92%,25% 94%,10% 97%,0 100%);background:linear-gradient(125deg,#3b88a644,#b7eeff49 48%,#9286d047);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7cqw;text-align:center;padding:3.7cqw 2.3cqw .8cqw;box-sizing:border-box;overflow:hidden;box-shadow:inset 0 0 2.5cqw #6de3ff50}
-#picScreen strong{font:800 clamp(10px,3.2cqw,37px)/1.1 var(--font-display);letter-spacing:.045em;color:#071e3d;text-shadow:0 0 .2cqw #d8faff}
-#picScreen span{font:700 clamp(7px,1.7cqw,19px)/1.15 var(--font-mono);letter-spacing:.07em;margin:0;color:#0b2747}
-#picScreen code{font:800 clamp(12px,3.5cqw,37px)/1.2 var(--font-mono);letter-spacing:.13em;color:#fff1c3}
-#picScreen code:empty{display:none}
-#picHud[data-phase="hack"] #picScreen,#picHud[data-phase="evidence"] #picScreen{background:linear-gradient(110deg,#250b23f5,#37111bf7);box-shadow:inset 0 0 2cqw #ff407077}
-#picHud[data-phase="hack"] #picScreen strong,#picHud[data-phase="evidence"] #picScreen strong{color:#ffb4bb;text-shadow:0 0 1cqw #ff407c}
-#picHud[data-phase="hack"] #picScreen span,#picHud[data-phase="evidence"] #picScreen span,#picHud[data-phase="erase"] #picScreen span{color:#e9c2db}
-#picHud[data-phase="erase"] #picScreen{background:#081020f5}
-#picHud[data-phase="erase"] #picScreen strong{color:#b9ddec;text-shadow:none}
-#picIndicator{position:absolute;bottom:3%;left:3%;right:3%;display:flex;justify-content:space-between;align-items:center;gap:5px;color:#aef7ff;background:#061320db;border:1px solid #77dce375;border-left:3px solid #91ffff;padding:1.15cqw;font:700 clamp(8px,1.42cqw,14px)/1.15 var(--font-mono);letter-spacing:.05em}
+#picScreen{position:absolute;left:30.5%;top:6.35%;width:50.9%;height:42%;clip-path:polygon(0 38%,3% 32%,7% 27%,14% 22%,25% 16%,38% 9%,50% 4%,62% 1%,74% 0%,85% 3%,93% 9%,97% 15%,99% 23%,100% 94%,96% 90%,85% 87%,70% 88%,55% 89%,40% 92%,25% 94%,10% 97%,0 100%);background:#101a20;overflow:hidden;isolation:isolate}
+#picScreen img,#picScreen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;mask-image:none;opacity:1;background:#0b1118;transform:none}
+#picScreen video{opacity:0}
+#picHud[data-media="film"] #picScreen video{opacity:1}
+#picLedTexture{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 2px,#00101b19 2px 3px);box-shadow:inset 0 0 1.5cqw #0b172252;mix-blend-mode:multiply;z-index:2}
+#picScreen:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#56a3bf16 0%,transparent 34%,#070d2533 100%);pointer-events:none;z-index:3}
+#picHud[data-phase="dark"] #picScreen{background:#0b1118}
+#picHud[data-phase="dark"][data-media="still"] #picStill{opacity:0}
+#picWipe{position:absolute;inset:0;background:#06070a;opacity:0;pointer-events:none;z-index:4}
+#picIndicator{position:absolute;bottom:3%;left:3%;right:3%;display:flex;justify-content:space-between;align-items:center;gap:5px;color:#c8f8fc;background:#081017e5;border:1px solid #77dce375;border-left:3px solid #91ffff;padding:1.05cqw;font:600 clamp(9px,1.35cqw,14px)/1.15 var(--font-mono);letter-spacing:.04em;z-index:5}
+#picIndicator[hidden]{display:none!important}
 #picIndicator span{font:inherit;margin:0}
 #picIndicator time{white-space:nowrap;font-variant-numeric:tabular-nums}
-#picHud[data-phase="erase"] #picIndicator{border-left-color:#ff709a}
+#caseFile[data-image="picdoc"] #caseImage{object-fit:contain;object-position:center!important;background:#0a0d13}
+#caseFile[data-image="picdoc"] #caseVisual:after{display:none}
+#caseFile[data-image="piccadilly"] #caseActions:empty{display:none}
 #caseFile .picPlayer{border:1px solid #56717e;border-left:3px solid #80f5ff;background:#0c1420;padding:14px;display:grid;gap:10px;color:#bceaff;font:700 12px/1.4 var(--font-mono)}
 #caseFile .picPlayerHead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;align-items:center}
 #caseFile .picPlayerHead span{font:inherit;margin:0;color:#ff8bba;font-variant-numeric:tabular-nums}
@@ -1106,7 +1108,7 @@ const city13=$('world'),playback=deferredAudio('assets/4fc051acc15dcbcd.mp3'),ki
 // Campaign progress is independent of the previous story and of the intro.
 const missionNames=['THE MISSING','THE SOURCE CODE','THE SIGNAL','THE UNDERGROUND','FALSE MEMORIES','THE ARCHIVE','THE CHOICE']
 const missionPins=[0,1,0,5,3,2,2]
-const defaultCase=()=>({step:0,record:false,signal:false,witness:false,clinicRecord:false,piccadillySeen:false,piccadillyCase:null,attempt:7,ending:null})
+const defaultCase=()=>({step:0,record:false,signal:false,witness:false,clinicRecord:false,piccadillySeen:false,piccadillyEyeChecked:false,piccadillyCase:null,attempt:7,ending:null})
 let investigation=defaultCase(),spot=0,timers17=[],listening17=false
 try{
  const saved=JSON.parse(localStorage.getItem('sb.memory-investigation.v1'))
@@ -1182,7 +1184,7 @@ $('audio33').onclick=()=>{
 $('skip33').onclick=()=>film33.close()
 film33.onclose=()=>{clearTimeout(timer33);score33.pause();playScore();const after=afterEncore;afterEncore=null;if(after)after()}
 const dossier=$('caseFile')
-const imagery={ada:$('adaPhoto').getAttribute('src'),kora:$('koraPhoto').getAttribute('src'),silas:$('valePhoto').getAttribute('src'),duman:'assets/duman-rain-opt.webp',door:'assets/door31-opt.webp',rowan:'assets/rowan-reunion.webp',nyx:arts[1],london:arts[0],encore:'assets/encore-opt.webp',piccadilly:'assets/piccadilly-2091.webp'}
+const imagery={ada:$('adaPhoto').getAttribute('src'),kora:$('koraPhoto').getAttribute('src'),silas:$('valePhoto').getAttribute('src'),duman:'assets/duman-rain-opt.webp',door:'assets/door31-opt.webp',rowan:'assets/rowan-reunion.webp',nyx:arts[1],london:arts[0],encore:'assets/encore-opt.webp',piccadilly:'assets/piccadilly-2091.webp',picdoc:'assets/piccadilly-ledger.webp'}
 // Shared image cache: reuse decoded images and boost urgency if a player navigates early.
 const mapArtwork='assets/74877e175ea2f581-opt.webp',artworkCache=new Map()
 function artworkReady(src){return !src||artworkCache.get(src)?.ready===true}
@@ -1237,6 +1239,7 @@ function setCaseArtwork(src,position){
 }
 const mlabel=n=>'MISSION '+String(missionNumber(n)).padStart(2,'0')+'  /  '+missionNames[n]
 const picLabel=()=>'MISSION '+String(6).padStart(2,'0')+'  /  '+'THE LOST 8 SECONDS'
+const picArrivalLabel=()=>'MISSION '+String(6).padStart(2,'0')+'  /  '+'PICCADILLY CIRCUS'
 let disposePiccadilly=()=>{}
 function caseScene(kicker,title,copy,image,body='',buttons=[]){
  disposePiccadilly();disposePiccadilly=()=>{}
@@ -1249,7 +1252,7 @@ function caseScene(kicker,title,copy,image,body='',buttons=[]){
  dossier.dataset.dogPortrait=image==='duman'&&appearance.src!==imagery.duman?'custom':'original'
  $('caseVisual').style.setProperty('--dog-photo',dossier.dataset.dogPortrait==='custom'?'url("'+appearance.src+'")':'none')
  setCaseArtwork(appearance.src,appearance.position)
- $('caseImage').alt={ada:'Ada at her Camden radio station',kora:'Kora at King’s Cross',silas:'Silas Vale',duman:'Duman in the rain',door:'A closed door in neon light',rowan:'Rowan Voss reunited with Duman in the underground passage',nyx:'NYX',london:'London, 2091',encore:'NYX and Duman on stage',piccadilly:'Piccadilly Circus, London 2091, seen through NYX’s eye'}[image]||''
+ $('caseImage').alt={ada:'Ada at her Camden radio station',kora:'Kora at King’s Cross',silas:'Silas Vale',duman:'Duman in the rain',door:'A closed door in neon light',rowan:'Rowan Voss reunited with Duman in the underground passage',nyx:'NYX',london:'London, 2091',encore:'NYX and Duman on stage',piccadilly:'Piccadilly Circus, London 2091, seen through NYX’s eye',picdoc:'Leaked Nexovant clinical trial ledger'}[image]||''
  setNav('caseClose',fm32.open?'RADIO':city13.open?'CITY MAP':$('terminal').hidden?'MAIN MENU':'TERMINAL')
  $('caseContent').innerHTML=body
  const actions=$('caseActions');actions.replaceChildren()
@@ -1370,81 +1373,128 @@ function falseMemories(){
  '<div class="caseDoc"><div>IMPLANT / CONSENT COMPARISON</div><dl><dt>REQUESTED</dt><dd>Selected painful memories</dd><dt>REMOVED</dt><dd class="caseAlert">Additional linked memories</dd><dt>AUTHORISATION</dt><dd>Executive override</dd></dl></div><div class="caseNote">ADA<br>“If you cannot remember a friend, how would you know someone had taken him from you?”</div>',
  stage13===4&&!investigation.clinicRecord?[['PRESERVE THE OFFLINE RECORD',()=>{investigation.clinicRecord=true;persist();warmArtwork(imagery.piccadilly,'high');nextMission(4)},true]]:[['RETURN TO CURRENT OBJECTIVE',returnToObjective,true]])
 }
-// An optical ring buffer is separate from the neural memory system. The
-// simulated recording is deterministic, freezes at 8 seconds, and never expires.
-const picCaseID='NXV-47-C'
+// Piccadilly: the optical implant continuously holds a local eight-second
+// buffer, independent of the networked neural memory that Vesper can erase.
+const picCaseID='NXV-47-C',picEvidenceStart=4.2,picEvidenceEnd=6.9
+const picAd='assets/piccadilly-ad.webp',picWitness='assets/piccadilly-witness.webp',picLedger='assets/piccadilly-ledger.webp',picFilm=document.documentElement.lang==='tr'?'assets/piccadilly-billboard-tr.mp4':'assets/piccadilly-billboard.mp4'
+const picPhase=t=>t<2.5?'ad':t<picEvidenceStart?'witness':t<picEvidenceEnd?'evidence':'dark'
+function picWarm(){return warmBatch([imagery.piccadilly,picAd,picWitness,picLedger],'high')}
 function openPiccadilly(){
  if(investigation.piccadillyCase===picCaseID&&stage13===4){piccadillyKora();return}
- if(investigation.piccadillySeen){piccadillyReplay();return}
- caseScene(picLabel(),'PICCADILLY CIRCUS','Kora flags a live pharmaceutical campaign in Piccadilly Circus. The clinic traced its memory deletions to a Vesper service account. Duman stops beneath the giant screen. Everyone is watching.','piccadilly',
- '<div class="caseNote">KORA / OFFLINE LINK<br>“Keep your optical implant recording. Its eight-second buffer is local, separate from Vesper’s neural memory service.”</div>',
- [['WATCH THE SCREEN',()=>piccadillyPlayback(true),true],['RETURN TO CURRENT OBJECTIVE',returnToObjective]])
- piccadillyScreen(0,'ready')
+ if(investigation.piccadillyEyeChecked){piccadillyReplay();return}
+ if(investigation.piccadillySeen){piccadillyAfterWipe();return}
+ caseScene(picArrivalLabel(),'PICCADILLY CIRCUS','Rain falls over the West End. Duman stops beneath the lights, where a small crowd has gathered around a pharmaceutical advertisement.','piccadilly','',
+ [['LOOK UP AT THE SCREEN',piccadillyLive,true],['RETURN TO CURRENT OBJECTIVE',returnToObjective]])
+ piccadillyScreen(0,'arrival')
+ picWarm()
 }
-function piccadillyScreen(t,mode){
+function piccadillyScreen(t,mode,filmVisible=false){
  let hud=$('picHud')
  if(!hud){
   hud=document.createElement('div');hud.id='picHud'
-  hud.innerHTML='<div id="picScreen"><strong id="picScreenTitle"></strong><span id="picScreenDetail"></span><code id="picScreenRef"></code></div><div id="picIndicator"><span id="picMode"></span><time id="picTime"></time></div>'
+  hud.innerHTML='<div id="picScreen" role="img" aria-label="Pharmaceutical advertisement"><img id="picStill" alt=""><video id="picFilm" playsinline muted preload="metadata" aria-hidden="true"></video><div id="picLedTexture"></div></div><div id="picWipe"></div><div id="picIndicator" hidden><span id="picMode">LOCAL OPTICAL RECORDING</span><time id="picTime"></time></div>'
   $('caseVisual').append(hud)
+  const v=$('picFilm');v.muted=true;v.playsInline=true
+  if(mode==='live'||mode==='replay')v.src=picFilm
  }
- const hack=t>=2.2&&t<5.8,evidence=t>=3.2&&t<5.8,erasing=t>=5.8&&t<7.2
- hud.dataset.phase=evidence?'evidence':hack?'hack':erasing?'erase':'ad'
- $('picScreenTitle').textContent=evidence?'PHASE III / TRIAL 47':hack?'UNAUTHORISED BROADCAST':erasing?'SIGNAL INTERRUPTED':'NEXOVANT × VESPER'
- $('picScreenDetail').textContent=evidence?'ADVERSE EVENTS CONCEALED':hack?'THE TRUTH WAS ERASED':erasing?'RESTORING SERVICE':'A FUTURE WITHOUT PAIN'
- $('picScreenRef').textContent=evidence?picCaseID:''
- $('picMode').textContent=mode==='ready'?'OPTICAL BUFFER / STANDBY':mode==='live'?'LIVE / OPTICAL RECORDING':mode==='frozen'?'LOCAL BUFFER / FROZEN':'OPTICAL REPLAY'
+ const phase=mode==='arrival'||mode==='after'?'ad':picPhase(t)
+ hud.dataset.phase=phase;hud.dataset.media=filmVisible?'film':'still'
+ const description=phase==='witness'?'A medical trial participant in a hospital says she walked in but could not walk out.':phase==='evidence'?'Leaked Nexovant clinical trial record, reference NXV-47-C. Loss of mobility and memory deletion without patient consent.':phase==='dark'?'The screen goes dark.':'A polished Nexovant advertisement: A life without pain.'
+ if($('picScreen').getAttribute('aria-label')!==description)$('picScreen').setAttribute('aria-label',description)
+ const still=phase==='witness'?picWitness:phase==='evidence'?picLedger:picAd
+ if($('picStill').getAttribute('src')!==still)$('picStill').src=still
+ // A single soft blackout represents the remote neural sync; avoid flashes.
+ const blackout=mode==='live'?Math.max(0,Math.min(1,(t-7.0)/.72)):mode==='replay'?Math.max(0,Math.min(.82,(t-7.0)/.72)):0
+ $('picWipe').style.opacity=String(blackout)
+ $('picIndicator').hidden=mode!=='replay'
  $('picTime').textContent=t.toFixed(1)+' / 8.0s'
+ return $('picFilm')
 }
+function piccadillyAfterWipe(){
+ caseScene(picArrivalLabel(),'A MOMENT MISSING','The advertisement is playing. People are walking past as if nothing happened. You cannot remember why you stopped. But Duman refuses to move.','piccadilly','',
+ [['CHECK ON DUMAN',piccadillyDuman,true],['RETURN TO CURRENT OBJECTIVE',returnToObjective]])
+ piccadillyScreen(0,'after')
+}
+function piccadillyDuman(){
+ caseScene(picArrivalLabel(),'HE SAW SOMETHING','Duman looks at the screen, then back at you. He has no implant. Whatever affected the crowd did not affect him. A small alert appears at the edge of your vision.','duman',
+ '<div class="caseNote">Your eye saved the last eight seconds when it detected a forced memory deletion. That recording was never sent to Vesper.</div>',
+ [['CHECK MY EYE',()=>{investigation.piccadillyEyeChecked=true;persist();piccadillyReplay()},true],['RETURN TO CURRENT OBJECTIVE',returnToObjective]])
+}
+function piccadillyLive(){piccadillyPlayback(true)}
 function piccadillyReplay(){piccadillyPlayback(false)}
 function piccadillyPlayback(live){
- const wrap='<div class="picPlayer"><div class="picPlayerHead"><strong>OPTICAL BUFFER / 08 SEC</strong><span id="picClock">0.0 / 8.0s</span></div><label for="picSeek">RECORDING TIMELINE</label><input id="picSeek" type="range" min="0" max="8" step="0.1" value="0" aria-label="Recording timeline"><div class="picTimeMarks"><span>0s</span><span>2s</span><span>4s</span><span>6s</span><span>8s</span></div><button id="picPlay" type="button">PLAY</button><div id="picFeedback" role="status" aria-live="polite"></div></div>'
- caseScene(picLabel(),live?'THE LOST 8 SECONDS':'RECOVER THE FRAME',live?'The giant screen interrupts its own advert. A message appears in the rain. Watch what happens.':'The crowd has forgotten, but your eye’s isolated optical buffer survived. Scrub through the eight seconds, pause on the hidden trial reference and recover it.','piccadilly',wrap,
- [[live?'OPEN LOCAL REPLAY':'EXTRACT CASE REFERENCE',live?piccadillyReplay:extract,true],['RETURN TO CURRENT OBJECTIVE',returnToObjective]])
- const seek=$('picSeek'),play=$('picPlay'),feedback=$('picFeedback'),extractButton=$('caseActions').firstElementChild
- let t=0,playing=false,raf=0,last=0,disposed=false,phase=''
- disposePiccadilly=()=>{disposed=true;cancelAnimationFrame(raf);playing=false}
+ const wrap=live?'':'<div class="picPlayer"><div class="picPlayerHead"><strong>RECOVERED RECORDING</strong><span id="picClock">0.0 / 8.0s</span></div><label for="picSeek">Move through the last eight seconds</label><input id="picSeek" type="range" min="0" max="8" step="0.1" value="0" aria-label="Recording timeline"><div class="picTimeMarks"><span>0s</span><span>2s</span><span>4s</span><span>6s</span><span>8s</span></div><button id="picPlay" type="button">PLAY</button><div id="picFeedback" role="status" aria-live="polite">Pause on something that looks out of place, then inspect that frame.</div></div>'
+ caseScene(live?picArrivalLabel():picLabel(),live?'PICCADILLY CIRCUS':'WHAT DID YOU SEE?',live?'You look up.':'You have eight seconds that your mind no longer remembers. Look for evidence of what was erased. Pause the recording and inspect a frame.','piccadilly',wrap,
+ live?[['RETURN TO CURRENT OBJECTIVE',returnToObjective]]:[['INSPECT THIS FRAME',inspect,true],['RETURN TO CURRENT OBJECTIVE',returnToObjective]])
+ const seek=$('picSeek'),play=$('picPlay'),feedback=$('picFeedback'),inspectButton=live?null:$('caseActions').firstElementChild
+ let t=0,playing=false,raf=0,last=0,disposed=false,filmClock=false,run=0
+ const media=piccadillyScreen(t,live?'live':'replay')
+ // The sequence is an actual local film. Still frames are a deterministic fallback
+ // for devices without working video decoding. Replay and capture use the same time.
  function render(){
-  const mode=live?(t>=8?'frozen':'live'):'replay'
-  piccadillyScreen(t,mode)
-  seek.value=t.toFixed(1);$('picClock').textContent=t.toFixed(1)+' / 8.0s'
-  seek.disabled=live;play.hidden=live
-  if(live){
-   extractButton.disabled=t<8
-   const next=t>=8?'frozen':t>=5.8?'erased':t>=2.2?'hijack':'ad'
-   if(next!==phase){
-    phase=next
-    feedback.textContent=next==='frozen'?'The screen is normal again. Everyone walks on. Duman is still staring. Your optical buffer froze before the wipe could reach it.':next==='erased'?'The crowd freezes. An implant synchronisation pulse passes through the square.':next==='hijack'?'The campaign is being hijacked.':'The campaign plays to the crowd.'
-   }
-  }else{
-   play.textContent=playing?'PAUSE':t>=8?'REPLAY':'PLAY'
-   const evidence=t>=3.2&&t<5.8
-   extractButton.disabled=playing||!evidence
-   const next=evidence?'evidence':'other'
-   if(next!==phase&&!playing){phase=next;feedback.textContent=evidence?'A case reference is visible. Extract the paused frame.':'Find the brief pharmaceutical trial reference in the recording.'}
+  piccadillyScreen(t,live?'live':'replay',filmClock&&media.readyState>=2&&!media.seeking)
+  if(!live){
+   seek.value=t.toFixed(1);$('picClock').textContent=t.toFixed(1)+' / 8.0s'
+   play.textContent=playing?'PAUSE':t>=8?'REPLAY':'PLAY';inspectButton.disabled=playing
   }
  }
- function pause(){playing=false;cancelAnimationFrame(raf);render()}
+ function seekFilm(){
+  try{media.currentTime=Math.min(t,8)}catch{}
+ }
+ function pause(){
+  run++;playing=false;cancelAnimationFrame(raf);media.pause()
+  if(filmClock&&media.readyState>=2)t=Math.min(8,media.currentTime)
+  render()
+ }
+ function finishFilm(){
+  t=8;playing=false;media.pause();cancelAnimationFrame(raf);render()
+  if(live){investigation.piccadillySeen=true;persist();piccadillyAfterWipe()}
+ }
  function tick(now){
   if(disposed||!dossier.open||!playing)return
-  if(!last)last=now
-  t=Math.min(8,t+(now-last)/1000);last=now
-  if(t>=8){
-   playing=false
-   if(live){investigation.piccadillySeen=true;persist();$('caseCopy').textContent='Vesper has erased the incident from connected implants. Duman did not forget. Your eye’s local tamper-protected recording is still intact.'}
-   render();return
-  }
+  if(filmClock)t=Math.min(8,media.currentTime)
+  else{if(!last)last=now;t=Math.min(8,t+(now-last)/1000);last=now}
+  if(t>=7.99||filmClock&&media.ended){finishFilm();return}
   render();raf=requestAnimationFrame(tick)
  }
- function start(){if(playing||disposed)return;if(t>=8)t=0;playing=true;last=0;render();raf=requestAnimationFrame(tick)}
- function extract(){
-  if(live||playing||t<3.2||t>=5.8)return
-  investigation.piccadillyCase=picCaseID;investigation.piccadillySeen=true;persist();piccadillyKora()
+ async function start(){
+  if(playing||disposed)return
+  if(t>=8)t=0
+  const token=++run;playing=true;last=0;filmClock=false;render()
+  seekFilm()
+  try{
+   // If decoding fails or takes too long, the illustrated sequence plays anyway.
+   const result=await Promise.race([media.play().then(()=>true).catch(()=>false),new Promise(r=>setTimeout(()=>r(false),2000))])
+   if(disposed||token!==run){media.pause();return}
+   filmClock=result&&media.readyState>=2
+   if(!filmClock)media.pause()
+  }catch{filmClock=false}
+  if(disposed||token!==run)return
+  render();raf=requestAnimationFrame(tick)
  }
- seek.oninput=()=>{playing=false;cancelAnimationFrame(raf);t=Number(seek.value);phase='';render()}
- play.onclick=()=>playing?pause():start()
+ function inspect(){
+  if(live||playing)return
+  if(t<picEvidenceStart||t>=picEvidenceEnd){
+   feedback.textContent='Nothing useful in this frame. Look for the document that briefly replaced the advertisement.';return
+  }
+  piccadillyClue()
+ }
+ media.onseeked=()=>{if(!disposed&&!playing){filmClock=media.readyState>=2;render()}}
+ media.onerror=()=>{if(disposed)return;filmClock=false;last=0;render()}
+ // Ignore late starts from a timed-out decoding attempt.
+ media.onplaying=()=>{if(disposed||!playing)media.pause()}
+ disposePiccadilly=()=>{disposed=true;run++;playing=false;cancelAnimationFrame(raf);media.onseeked=media.onerror=media.onplaying=null;media.pause()}
+ if(!live){
+  seek.oninput=()=>{const requested=Number(seek.value);pause();t=requested;filmClock=false;seekFilm();feedback.textContent='Pause on something that looks out of place, then inspect that frame.';render()}
+  play.onclick=()=>playing?pause():start()
+ }
  render()
- if(live)warmArtwork(imagery.piccadilly,'high').then(()=>{if(!disposed&&dossier.open)start()})
+ if(live)picWarm().then(()=>{if(!disposed&&dossier.open)start()})
+}
+function piccadillyClue(){
+ caseScene(picLabel(),'THE LEAKED DOCUMENT','This is an original clinical trial record. The hidden reference identifies a trial whose participants never consented to having their memories erased. Kora can use it to find the unaltered ledger.','picdoc',
+ '<div class="caseNote">CASE REFERENCE<br><strong>NXV-47-C</strong></div>',
+ [['SEND THE REFERENCE TO KORA',()=>{investigation.piccadillyCase=picCaseID;investigation.piccadillySeen=true;investigation.piccadillyEyeChecked=true;persist();piccadillyKora()},true],['BACK TO RECORDING',piccadillyReplay]])
 }
 function piccadillyKora(){
  caseScene(picLabel(),'EVIDENCE THAT SURVIVED','Kora searches the reference recovered from your optical recording. It matches an original, encrypted clinical trial ledger, not a password. Nexovant paid Vesper to erase participants’ memories of harmful trial outcomes. Their medical records still show the injuries.','kora',
@@ -1816,7 +1866,7 @@ function view13(n){
  spot=n;preview14(n)
  for(let i=0;i<7;i++)$('pin'+i).setAttribute('aria-pressed',String(n===i))
  $('progress').textContent='MISSION '+String(currentMissionNumber()).padStart(2,'0')+' / 08'
- $('mission13').textContent=piccadillyPending()?picLabel():mlabel(stage13)
+ $('mission13').textContent=piccadillyPending()?(investigation.piccadillyEyeChecked||investigation.piccadillyCase?picLabel():picArrivalLabel()):mlabel(stage13)
  const coords=['15 12','47 8','16 44','83 13','31 27','72 41','51 21.39']
  const visited=missionPins.slice(0,stage13+1)
  if(investigation.clinicRecord)visited.splice(5,0,6)
@@ -1869,9 +1919,9 @@ function view13(n){
    line.textContent='OBJECTIVE / LOCATE THE DEAD RELAY'
    action('ENTER THE UNDERGROUND',underground,true)
  }else if(piccadillyPending()){
-   $('transmission').textContent='Kora detected an anomalous feed on the Piccadilly Lights. Keep your local optical buffer ready.'
-   line.textContent=investigation.piccadillyCase?'EVIDENCE / TRIAL REFERENCE RECOVERED':'OBJECTIVE / INVESTIGATE THE BROADCAST'
-   action(investigation.piccadillyCase?'DECRYPT THE TRIAL LEDGER':investigation.piccadillySeen?'OPEN OPTICAL REPLAY':'ENTER PICCADILLY CIRCUS',openPiccadilly,true)
+   $('transmission').textContent='The clinic traced unusual memory deletions to a sponsor of the Piccadilly Lights. Kora asks you to take a look.'
+   line.textContent=investigation.piccadillyCase?'EVIDENCE / TRIAL REFERENCE RECOVERED':'OBJECTIVE / INVESTIGATE PICCADILLY'
+   action(investigation.piccadillyCase?'DECRYPT THE TRIAL LEDGER':investigation.piccadillyEyeChecked?'OPEN OPTICAL REPLAY':investigation.piccadillySeen?'CHECK ON DUMAN':'ENTER PICCADILLY CIRCUS',openPiccadilly,true)
  }else if(stage13===4){
    $('transmission').textContent='The offline clinic can verify whether your implant is showing a false history.'
    line.textContent='OBJECTIVE / VERIFY YOUR MEMORIES'
