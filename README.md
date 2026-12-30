@@ -49,6 +49,8 @@ This is the 2D narrative experience recovered from the December 26, 2026 V32 sou
 
 Third-party audio, fonts, and other assets retain their respective rights and license terms. Font license files are included alongside the fonts. Media files are kept outside this public repository until redistribution rights are confirmed; the original live experience remains available.
 
-## In development: The Lost 8 Seconds
+## In development: The Lost 8 Seconds (V34)
 
-Mission 06 adds a recognizable Piccadilly Circus scene and an eight-second optical buffer investigation. The player watches a fictional Nexovant/Vesper broadcast, replays the stored timeline, extracts a case reference, and links it to Battersea. The existing ending paths and legacy save format are retained. The new scene artwork is documented in the media manifest; obtain the complete private media bundle for local playback.
+Mission 06 takes the player to Piccadilly Circus. A polished fictional pharmaceutical commercial is interrupted by leaked patient testimony and a clinical record. After a forced memory wipe, Duman's reaction reveals that NYX's isolated eight-second optical recording survived. The player replays and inspects the leaked document, identifies the trial reference and sends it to Kora. Original finale paths and legacy save format remain intact. The new visual assets and English/Turkish billboard films are listed in the media manifest; obtain the full private media bundle for local playback.
+
+See [the mission and 3D handoff](docs/piccadilly-mission.md). Run `node tests/piccadilly-buffer.test.mjs` to check the episode's story, playback, capture and resume logic.
