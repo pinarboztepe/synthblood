@@ -20,8 +20,6 @@ HTML, CSS, vanilla JavaScript, Canvas API, browser media APIs, localStorage, and
 
 ## Run locally
 
-The repository contains the application source and a manifest of the original media files (`media-manifest.json`). Copy the separately retained original media assets into `dist/assets/` before running the complete experience locally. You can also use the live experience linked above.
-
 From the repository root, serve the static site:
 
 ```sh
@@ -38,7 +36,7 @@ python3 localization/generate.py
 
 - `dist/index.html`: canonical English application, including CSS and JavaScript.
 - `dist/tr.html`: generated Turkish application.
-- `dist/assets/`: local font styles and licenses; original media is kept separately.
+- `dist/assets/`: visual, video, audio and font assets.
 - `localization/`: translation dictionary and generation script.
 
 ## Version
@@ -47,4 +45,8 @@ This is the 2D narrative experience recovered from the December 26, 2026 V32 sou
 
 ## Asset rights
 
-Third-party audio, fonts, and other assets retain their respective rights and license terms. Font license files are included alongside the fonts. Media files are kept outside this public repository until redistribution rights are confirmed; the original live experience remains available.
+Third-party audio, fonts, and other assets retain their respective rights and license terms. Font license files are included alongside the fonts. Confirm distribution rights before publishing media assets in a public source repository.
+
+## In development: The Lost 8 Seconds (V37)
+
+A cinematic eight-second recording of Piccadilly Lights in 2091 reveals a leaked medical trial, followed by a forced memory reset. Duman reveals the surviving optical recording. The player replays and inspects the clinical document and sends the reference to Kora. Five original, full-scene illustrations integrate the billboard content, light, rain and reflections into the futuristic square. Static cinematic shots replace the experimental sprite animation to match the rest of the 2D game. See docs/piccadilly-mission.md for timing and the 3D handoff; run node tests/piccadilly-buffer.test.mjs to check the investigation flow.
