@@ -355,6 +355,36 @@
     "sha256": "f4f01e898ee8802cb65c58f82821d157ce7e38d87b715e200f17b0921dec1efe"
   },
   {
+    "path": "dist/assets/piccadilly-recording.mp4",
+    "bytes": 1168192,
+    "sha256": "c14b4ea7d422581aea2d9f0352c2cfa5d5b27863cda0538827270264096331d3"
+  },
+  {
+    "path": "dist/assets/piccadilly-scene-ad.webp",
+    "bytes": 441052,
+    "sha256": "9fa4bee4ce49ab579a3fd99dac62de93854b52548a13ef5686cf1ace340d5567"
+  },
+  {
+    "path": "dist/assets/piccadilly-scene-after.webp",
+    "bytes": 407158,
+    "sha256": "61ee57f627e24098d9c285ed91911aa485843b40e4640ccaf83585021eba9817"
+  },
+  {
+    "path": "dist/assets/piccadilly-scene-duman.webp",
+    "bytes": 426762,
+    "sha256": "b889e9d55bb18d9bd4274a63f82aaf8dd9b8d66dd3bf02dd9353638263e77ca0"
+  },
+  {
+    "path": "dist/assets/piccadilly-scene-evidence.webp",
+    "bytes": 462542,
+    "sha256": "7fa8cccf9e86cb74df1ff968fbd08ca44d63c206e7888f922192e946c5c6d504"
+  },
+  {
+    "path": "dist/assets/piccadilly-scene-witness.webp",
+    "bytes": 414654,
+    "sha256": "48b68400ed2fca3435ae3691bb9e4a9801a74d904f7ffd4d43460178f542e8ba"
+  },
+  {
     "path": "dist/assets/piccadilly-walker-a.webp",
     "bytes": 201246,
     "sha256": "44122713a8a7521f2482c9a18f3b9c5ea9fe326758cff1e2b601657fa8b3c32f"
