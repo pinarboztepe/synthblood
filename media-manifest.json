@@ -258,5 +258,10 @@
     "path": "dist/assets/static.mp3",
     "bytes": 48716,
     "sha256": "1950dc258107a5cb1083cb05d8abe741c66346ca287c9544951a4762932affa2"
+  },
+  {
+    "path": "dist/assets/piccadilly-2091.webp",
+    "bytes": 365852,
+    "sha256": "31d0e4182aca1a402311f80a5b79c67dbcba4637309d1153b94b45a0d1bdacaf"
   }
 ]
