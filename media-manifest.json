@@ -263,5 +263,30 @@
     "path": "dist/assets/piccadilly-2091.webp",
     "bytes": 365852,
     "sha256": "31d0e4182aca1a402311f80a5b79c67dbcba4637309d1153b94b45a0d1bdacaf"
+  },
+  {
+    "path": "dist/assets/piccadilly-ad.webp",
+    "bytes": 119482,
+    "sha256": "20c020e79fdeea5b024370fd618c83d1e1de07b4f42f39192007f3624d99be4e"
+  },
+  {
+    "path": "dist/assets/piccadilly-billboard-tr.mp4",
+    "bytes": 869243,
+    "sha256": "205e6a8eb96a24c8be6efab5e55803141ddbe3367787db055c21c9fa7b01151e"
+  },
+  {
+    "path": "dist/assets/piccadilly-billboard.mp4",
+    "bytes": 868952,
+    "sha256": "3a1bf7aaa7a2fb4985e17d4281aa192b59a2acb942362defd15148fbc0af8483"
+  },
+  {
+    "path": "dist/assets/piccadilly-ledger.webp",
+    "bytes": 348356,
+    "sha256": "73db49f844634d4618c467cd8c6260666a4e01204137c7b79cd062b0df7fc7c5"
+  },
+  {
+    "path": "dist/assets/piccadilly-witness.webp",
+    "bytes": 142204,
+    "sha256": "4294c7a88717b013828465b145e991a8b84342a43dad4ecaab73b911d3aa6f62"
   }
 ]
