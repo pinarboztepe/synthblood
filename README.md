@@ -48,3 +48,7 @@ This is the 2D narrative experience recovered from the December 26, 2026 V32 sou
 ## Asset rights
 
 Third-party audio, fonts, and other assets retain their respective rights and license terms. Font license files are included alongside the fonts. Media files are kept outside this public repository until redistribution rights are confirmed; the original live experience remains available.
+
+## In development: The Lost 8 Seconds
+
+Mission 06 adds a recognizable Piccadilly Circus scene and an eight-second optical buffer investigation. The player watches a fictional Nexovant/Vesper broadcast, replays the stored timeline, extracts a case reference, and links it to Battersea. The existing ending paths and legacy save format are retained. The new scene artwork is documented in the media manifest; obtain the complete private media bundle for local playback.
