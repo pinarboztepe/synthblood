@@ -1,4 +1,4 @@
-# Mission 06 · The Lost 8 Seconds (V34)
+# Mission 06 · The Lost 8 Seconds (V35)
 
 The episode follows the offline clinic in Shoreditch and precedes the Vesper archive beneath Battersea. The player initially sees only a normal visit to Piccadilly, not a recording tutorial.
 
@@ -14,6 +14,8 @@ The episode follows the offline clinic in Shoreditch and precedes the Vesper arc
 ## Production notes
 
 The 2D billboard is a perspective-clipped local eight-second MP4 composed of three original cinematic stills with subtle camera motion and a single testimony subtitle. Both English and Turkish films are exactly 8.000 s (240 frames at 30 fps). This is not a real camera recording of animated people. The surrounding crowd is currently illustrated; its memory loss is conveyed by the blackout, dialogue and Duman's existing rain portrait. The local optical clip uses the same film for live playback and replay; a deterministic image timeline is used if video decoding fails. The content is fictional, including all companies and documents.
+
+V35 revises only the three billboard illustrations and their rendered films: a sleek implant-era Nexovant campaign, a cold futuristic clinic, and a dark clinical data interface. The story, eight-second timing, document reference, puzzle, and save logic are unchanged.
 
 ## 3D handoff for Ferit
 
