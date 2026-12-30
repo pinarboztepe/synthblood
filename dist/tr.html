@@ -485,20 +485,22 @@ dialog:is(#kora20,#vale22) .logs25 details p{position:static;margin:1.1dvh 0 0}
 #caseFile[data-image="piccadilly"] #caseCopy{font-size:clamp(16px,1.28vw,20px)}
 #picHud{position:absolute;inset:0;pointer-events:none;color:#c8f9ff;font-family:var(--font-mono)}
 #caseVisual[data-loading] #picHud{visibility:hidden}
-#picScreen{position:absolute;left:30.5%;top:6.35%;width:50.9%;height:42%;clip-path:polygon(0 38%,3% 32%,7% 27%,14% 22%,25% 16%,38% 9%,50% 4%,62% 1%,74% 0%,85% 3%,93% 9%,97% 15%,99% 23%,100% 94%,96% 90%,85% 87%,70% 88%,55% 89%,40% 92%,25% 94%,10% 97%,0 100%);background:linear-gradient(125deg,#3b88a644,#b7eeff49 48%,#9286d047);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7cqw;text-align:center;padding:3.7cqw 2.3cqw .8cqw;box-sizing:border-box;overflow:hidden;box-shadow:inset 0 0 2.5cqw #6de3ff50}
-#picScreen strong{font:800 clamp(10px,3.2cqw,37px)/1.1 var(--font-display);letter-spacing:.045em;color:#071e3d;text-shadow:0 0 .2cqw #d8faff}
-#picScreen span{font:700 clamp(7px,1.7cqw,19px)/1.15 var(--font-mono);letter-spacing:.07em;margin:0;color:#0b2747}
-#picScreen code{font:800 clamp(12px,3.5cqw,37px)/1.2 var(--font-mono);letter-spacing:.13em;color:#fff1c3}
-#picScreen code:empty{display:none}
-#picHud[data-phase="hack"] #picScreen,#picHud[data-phase="evidence"] #picScreen{background:linear-gradient(110deg,#250b23f5,#37111bf7);box-shadow:inset 0 0 2cqw #ff407077}
-#picHud[data-phase="hack"] #picScreen strong,#picHud[data-phase="evidence"] #picScreen strong{color:#ffb4bb;text-shadow:0 0 1cqw #ff407c}
-#picHud[data-phase="hack"] #picScreen span,#picHud[data-phase="evidence"] #picScreen span,#picHud[data-phase="erase"] #picScreen span{color:#e9c2db}
-#picHud[data-phase="erase"] #picScreen{background:#081020f5}
-#picHud[data-phase="erase"] #picScreen strong{color:#b9ddec;text-shadow:none}
-#picIndicator{position:absolute;bottom:3%;left:3%;right:3%;display:flex;justify-content:space-between;align-items:center;gap:5px;color:#aef7ff;background:#061320db;border:1px solid #77dce375;border-left:3px solid #91ffff;padding:1.15cqw;font:700 clamp(8px,1.42cqw,14px)/1.15 var(--font-mono);letter-spacing:.05em}
+#picScreen{position:absolute;left:30.5%;top:6.35%;width:50.9%;height:42%;clip-path:polygon(0 38%,3% 32%,7% 27%,14% 22%,25% 16%,38% 9%,50% 4%,62% 1%,74% 0%,85% 3%,93% 9%,97% 15%,99% 23%,100% 94%,96% 90%,85% 87%,70% 88%,55% 89%,40% 92%,25% 94%,10% 97%,0 100%);background:#101a20;overflow:hidden;isolation:isolate}
+#picScreen img,#picScreen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;mask-image:none;opacity:1;background:#0b1118;transform:none}
+#picScreen video{opacity:0}
+#picHud[data-media="film"] #picScreen video{opacity:1}
+#picLedTexture{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,transparent 0 2px,#00101b19 2px 3px);box-shadow:inset 0 0 1.5cqw #0b172252;mix-blend-mode:multiply;z-index:2}
+#picScreen:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,#56a3bf16 0%,transparent 34%,#070d2533 100%);pointer-events:none;z-index:3}
+#picHud[data-phase="dark"] #picScreen{background:#0b1118}
+#picHud[data-phase="dark"][data-media="still"] #picStill{opacity:0}
+#picWipe{position:absolute;inset:0;background:#06070a;opacity:0;pointer-events:none;z-index:4}
+#picIndicator{position:absolute;bottom:3%;left:3%;right:3%;display:flex;justify-content:space-between;align-items:center;gap:5px;color:#c8f8fc;background:#081017e5;border:1px solid #77dce375;border-left:3px solid #91ffff;padding:1.05cqw;font:600 clamp(9px,1.35cqw,14px)/1.15 var(--font-mono);letter-spacing:.04em;z-index:5}
+#picIndicator[hidden]{display:none!important}
 #picIndicator span{font:inherit;margin:0}
 #picIndicator time{white-space:nowrap;font-variant-numeric:tabular-nums}
-#picHud[data-phase="erase"] #picIndicator{border-left-color:#ff709a}
+#caseFile[data-image="picdoc"] #caseImage{object-fit:contain;object-position:center!important;background:#0a0d13}
+#caseFile[data-image="picdoc"] #caseVisual:after{display:none}
+#caseFile[data-image="piccadilly"] #caseActions:empty{display:none}
 #caseFile .picPlayer{border:1px solid #56717e;border-left:3px solid #80f5ff;background:#0c1420;padding:14px;display:grid;gap:10px;color:#bceaff;font:700 12px/1.4 var(--font-mono)}
 #caseFile .picPlayerHead{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px;align-items:center}
 #caseFile .picPlayerHead span{font:inherit;margin:0;color:#ff8bba;font-variant-numeric:tabular-nums}
@@ -1106,7 +1108,7 @@ const city13=$('world'),playback=deferredAudio('assets/4fc051acc15dcbcd.mp3'),ki
 // Campaign progress is independent of the previous story and of the intro.
 const missionNames=["KAYIP","KAYNAK KODU","SİNYAL","YER ALTI","SAHTE ANILAR","ARŞİV","SEÇİM"]
 const missionPins=[0,1,0,5,3,2,2]
-const defaultCase=()=>({step:0,record:false,signal:false,witness:false,clinicRecord:false,piccadillySeen:false,piccadillyCase:null,attempt:7,ending:null})
+const defaultCase=()=>({step:0,record:false,signal:false,witness:false,clinicRecord:false,piccadillySeen:false,piccadillyEyeChecked:false,piccadillyCase:null,attempt:7,ending:null})
 let investigation=defaultCase(),spot=0,timers17=[],listening17=false
 try{
  const saved=JSON.parse(localStorage.getItem('sb.memory-investigation.v1'))
@@ -1182,7 +1184,7 @@ $('audio33').onclick=()=>{
 $('skip33').onclick=()=>film33.close()
 film33.onclose=()=>{clearTimeout(timer33);score33.pause();playScore();const after=afterEncore;afterEncore=null;if(after)after()}
 const dossier=$('caseFile')
-const imagery={ada:$('adaPhoto').getAttribute('src'),kora:$('koraPhoto').getAttribute('src'),silas:$('valePhoto').getAttribute('src'),duman:'assets/duman-rain-opt.webp',door:'assets/door31-opt.webp',rowan:'assets/rowan-reunion.webp',nyx:arts[1],london:arts[0],encore:'assets/encore-opt.webp',piccadilly:'assets/piccadilly-2091.webp'}
+const imagery={ada:$('adaPhoto').getAttribute('src'),kora:$('koraPhoto').getAttribute('src'),silas:$('valePhoto').getAttribute('src'),duman:'assets/duman-rain-opt.webp',door:'assets/door31-opt.webp',rowan:'assets/rowan-reunion.webp',nyx:arts[1],london:arts[0],encore:'assets/encore-opt.webp',piccadilly:'assets/piccadilly-2091.webp',picdoc:'assets/piccadilly-ledger.webp'}
 // Shared image cache: reuse decoded images and boost urgency if a player navigates early.
 const mapArtwork='assets/74877e175ea2f581-opt.webp',artworkCache=new Map()
 function artworkReady(src){return !src||artworkCache.get(src)?.ready===true}
@@ -1237,6 +1239,7 @@ function setCaseArtwork(src,position){
 }
 const mlabel=n=>"GÖREV "+String(missionNumber(n)).padStart(2,'0')+'  /  '+missionNames[n]
 const picLabel=()=>"GÖREV "+String(6).padStart(2,'0')+'  /  '+"KAYBOLAN 8 SANİYE"
+const picArrivalLabel=()=>"GÖREV "+String(6).padStart(2,'0')+'  /  '+'PICCADILLY CIRCUS'
 let disposePiccadilly=()=>{}
 function caseScene(kicker,title,copy,image,body='',buttons=[]){
  disposePiccadilly();disposePiccadilly=()=>{}
@@ -1249,7 +1252,7 @@ function caseScene(kicker,title,copy,image,body='',buttons=[]){
  dossier.dataset.dogPortrait=image==='duman'&&appearance.src!==imagery.duman?'custom':'original'
  $('caseVisual').style.setProperty('--dog-photo',dossier.dataset.dogPortrait==='custom'?'url("'+appearance.src+'")':'none')
  setCaseArtwork(appearance.src,appearance.position)
- $('caseImage').alt={ada:"Ada, Camden radyo istasyonunda",kora:"Kora, King's Cross'ta",silas:'Silas Vale',duman:"Duman yağmur altında",door:"Neon ışığında kapalı bir kapı",rowan:"Rowan Voss yer altı geçidinde Duman'la yeniden buluşuyor",nyx:'NYX',london:'London, 2091',encore:"NYX ve Duman sahnede",piccadilly:"NYX’in gözünden Piccadilly Circus, Londra 2091"}[image]||''
+ $('caseImage').alt={ada:"Ada, Camden radyo istasyonunda",kora:"Kora, King's Cross'ta",silas:'Silas Vale',duman:"Duman yağmur altında",door:"Neon ışığında kapalı bir kapı",rowan:"Rowan Voss yer altı geçidinde Duman'la yeniden buluşuyor",nyx:'NYX',london:'London, 2091',encore:"NYX ve Duman sahnede",piccadilly:"NYX’in gözünden Piccadilly Circus, Londra 2091",picdoc:"Sızdırılmış Nexovant klinik deney kaydı"}[image]||''
  setNav('caseClose',fm32.open?"RADYO":city13.open?"ŞEHİR HARİTASI":$('terminal').hidden?"ANA MENÜ":"TERMİNAL")
  $('caseContent').innerHTML=body
  const actions=$('caseActions');actions.replaceChildren()
@@ -1370,81 +1373,128 @@ function falseMemories(){
  "<div class=\"caseDoc\"><div>İMPLANT / ONAY KARŞILAŞTIRMASI</div><dl><dt>TALEP EDİLEN</dt><dd>Seçilen acı verici anılar</dd><dt>SİLİNEN</dt><dd class=\"caseAlert\">Bağlantılı ek anılar</dd><dt>YETKİ</dt><dd>Yönetici müdahalesi</dd></dl></div><div class=\"caseNote\">ADA<br>“Bir arkadaşını hatırlayamıyorsan, birinin onu senden aldığını nasıl bilebilirsin?”</div>",
  stage13===4&&!investigation.clinicRecord?[["ÇEVRİMDIŞI KAYDI KORU",()=>{investigation.clinicRecord=true;persist();warmArtwork(imagery.piccadilly,'high');nextMission(4)},true]]:[["MEVCUT HEDEFE DÖN",returnToObjective,true]])
 }
-// An optical ring buffer is separate from the neural memory system. The
-// simulated recording is deterministic, freezes at 8 seconds, and never expires.
-const picCaseID='NXV-47-C'
+// Piccadilly: the optical implant continuously holds a local eight-second
+// buffer, independent of the networked neural memory that Vesper can erase.
+const picCaseID='NXV-47-C',picEvidenceStart=4.2,picEvidenceEnd=6.9
+const picAd='assets/piccadilly-ad.webp',picWitness='assets/piccadilly-witness.webp',picLedger='assets/piccadilly-ledger.webp',picFilm=document.documentElement.lang==='tr'?'assets/piccadilly-billboard-tr.mp4':'assets/piccadilly-billboard.mp4'
+const picPhase=t=>t<2.5?'ad':t<picEvidenceStart?'witness':t<picEvidenceEnd?'evidence':'dark'
+function picWarm(){return warmBatch([imagery.piccadilly,picAd,picWitness,picLedger],'high')}
 function openPiccadilly(){
  if(investigation.piccadillyCase===picCaseID&&stage13===4){piccadillyKora();return}
- if(investigation.piccadillySeen){piccadillyReplay();return}
- caseScene(picLabel(),'PICCADILLY CIRCUS',"Kora, Piccadilly Circus’ta canlı yayınlanan bir ilaç kampanyasını işaretliyor. Klinik, hafıza silme işlemlerinin Vesper’a ait bir hizmet hesabından yapıldığını belirledi. Duman dev ekranın altında duruyor. Herkes ekrana bakıyor.",'piccadilly',
- "<div class=\"caseNote\">KORA / ÇEVRİMDIŞI BAĞLANTI<br>“Optik implantın kayıtta kalsın. Sekiz saniyelik tampon belleği yerel, Vesper’ın sinirsel hafıza servisinden bağımsız.”</div>",
- [["EKRANI İZLE",()=>piccadillyPlayback(true),true],["MEVCUT HEDEFE DÖN",returnToObjective]])
- piccadillyScreen(0,'ready')
+ if(investigation.piccadillyEyeChecked){piccadillyReplay();return}
+ if(investigation.piccadillySeen){piccadillyAfterWipe();return}
+ caseScene(picArrivalLabel(),'PICCADILLY CIRCUS',"West End'e yağmur yağıyor. Duman, küçük bir kalabalığın ilaç reklamını izlediği ışıkların altında duruyor.",'piccadilly','',
+ [["EKRANA BAK",piccadillyLive,true],["MEVCUT HEDEFE DÖN",returnToObjective]])
+ piccadillyScreen(0,'arrival')
+ picWarm()
 }
-function piccadillyScreen(t,mode){
+function piccadillyScreen(t,mode,filmVisible=false){
  let hud=$('picHud')
  if(!hud){
   hud=document.createElement('div');hud.id='picHud'
-  hud.innerHTML='<div id="picScreen"><strong id="picScreenTitle"></strong><span id="picScreenDetail"></span><code id="picScreenRef"></code></div><div id="picIndicator"><span id="picMode"></span><time id="picTime"></time></div>'
+  hud.innerHTML="<div id=\"picScreen\" role=\"img\" aria-label=\"İlaç reklamı\"><img id=\"picStill\" alt=\"\"><video id=\"picFilm\" playsinline muted preload=\"metadata\" aria-hidden=\"true\"></video><div id=\"picLedTexture\"></div></div><div id=\"picWipe\"></div><div id=\"picIndicator\" hidden><span id=\"picMode\">YEREL OPTİK KAYIT</span><time id=\"picTime\"></time></div>"
   $('caseVisual').append(hud)
+  const v=$('picFilm');v.muted=true;v.playsInline=true
+  if(mode==='live'||mode==='replay')v.src=picFilm
  }
- const hack=t>=2.2&&t<5.8,evidence=t>=3.2&&t<5.8,erasing=t>=5.8&&t<7.2
- hud.dataset.phase=evidence?'evidence':hack?'hack':erasing?'erase':'ad'
- $('picScreenTitle').textContent=evidence?"FAZ III / DENEY 47":hack?"YETKİSİZ YAYIN":erasing?"SİNYAL KESİLDİ":'NEXOVANT × VESPER'
- $('picScreenDetail').textContent=evidence?"YAN ETKİLER GİZLENDİ":hack?"GERÇEK SİLİNDİ":erasing?"YAYIN GERİ YÜKLENİYOR":"ACISIZ BİR GELECEK"
- $('picScreenRef').textContent=evidence?picCaseID:''
- $('picMode').textContent=mode==='ready'?"OPTİK BELLEK / BEKLEMEDE":mode==='live'?"CANLI / OPTİK KAYIT":mode==='frozen'?"YEREL BELLEK / DONDURULDU":"OPTİK KAYIT"
+ const phase=mode==='arrival'||mode==='after'?'ad':picPhase(t)
+ hud.dataset.phase=phase;hud.dataset.media=filmVisible?'film':'still'
+ const description=phase==='witness'?"Hastanedeki bir deney katılımcısı, yürüyerek girdiğini ama yürüyerek çıkamadığını söylüyor.":phase==='evidence'?"Sızdırılmış Nexovant deney kaydı, referans NXV-47-C. Hareket kaybı ve hastanın onayı olmadan hafızasının silinmesi.":phase==='dark'?"Ekran kararıyor.":"Profesyonel bir Nexovant reklamı: Acısız bir hayat."
+ if($('picScreen').getAttribute('aria-label')!==description)$('picScreen').setAttribute('aria-label',description)
+ const still=phase==='witness'?picWitness:phase==='evidence'?picLedger:picAd
+ if($('picStill').getAttribute('src')!==still)$('picStill').src=still
+ // A single soft blackout represents the remote neural sync; avoid flashes.
+ const blackout=mode==='live'?Math.max(0,Math.min(1,(t-7.0)/.72)):mode==='replay'?Math.max(0,Math.min(.82,(t-7.0)/.72)):0
+ $('picWipe').style.opacity=String(blackout)
+ $('picIndicator').hidden=mode!=='replay'
  $('picTime').textContent=t.toFixed(1)+' / 8.0s'
+ return $('picFilm')
 }
+function piccadillyAfterWipe(){
+ caseScene(picArrivalLabel(),"KAYIP BİR AN","Reklam oynuyor. İnsanlar hiçbir şey olmamış gibi yürüyüp geçiyor. Neden durduğunu hatırlamıyorsun. Ama Duman yerinden ayrılmıyor.",'piccadilly','',
+ [["DUMAN'A BAK",piccadillyDuman,true],["MEVCUT HEDEFE DÖN",returnToObjective]])
+ piccadillyScreen(0,'after')
+}
+function piccadillyDuman(){
+ caseScene(picArrivalLabel(),"O BİR ŞEY GÖRDÜ","Duman önce ekrana, sonra sana bakıyor. Onun implantı yok. Kalabalığı etkileyen şey onu etkilemedi. Görüş alanının kenarında küçük bir uyarı beliriyor.",'duman',
+ "<div class=\"caseNote\">Gözün zorla hafıza silindiğini fark ettiğinde son sekiz saniyeyi kaydetti. Bu kayıt Vesper'a hiç gönderilmedi.</div>",
+ [["GÖZÜMÜ KONTROL ET",()=>{investigation.piccadillyEyeChecked=true;persist();piccadillyReplay()},true],["MEVCUT HEDEFE DÖN",returnToObjective]])
+}
+function piccadillyLive(){piccadillyPlayback(true)}
 function piccadillyReplay(){piccadillyPlayback(false)}
 function piccadillyPlayback(live){
- const wrap="<div class=\"picPlayer\"><div class=\"picPlayerHead\"><strong>OPTİK BELLEK / 08 SN</strong><span id=\"picClock\">0.0 / 8.0s</span></div><label for=\"picSeek\">KAYIT ZAMAN ÇİZGİSİ</label><input id=\"picSeek\" type=\"range\" min=\"0\" max=\"8\" step=\"0.1\" value=\"0\" aria-label=\"Kayıt zaman çizgisi\"><div class=\"picTimeMarks\"><span>0s</span><span>2s</span><span>4s</span><span>6s</span><span>8s</span></div><button id=\"picPlay\" type=\"button\">OYNAT</button><div id=\"picFeedback\" role=\"status\" aria-live=\"polite\"></div></div>"
- caseScene(picLabel(),live?"KAYBOLAN 8 SANİYE":"KAREYİ KURTAR",live?"Dev ekrandaki reklam kesiliyor. Yağmurun altında bir mesaj beliriyor. Olanları izle.":"Kalabalık unuttu ama gözünün bağımsız optik kaydı hayatta kaldı. Sekiz saniyeyi geri sar, gizlenen deney referansının olduğu kareyi durdur ve kurtar.",'piccadilly',wrap,
- [[live?"YEREL KAYDI AÇ":"DOSYA REFERANSINI ÇIKAR",live?piccadillyReplay:extract,true],["MEVCUT HEDEFE DÖN",returnToObjective]])
- const seek=$('picSeek'),play=$('picPlay'),feedback=$('picFeedback'),extractButton=$('caseActions').firstElementChild
- let t=0,playing=false,raf=0,last=0,disposed=false,phase=''
- disposePiccadilly=()=>{disposed=true;cancelAnimationFrame(raf);playing=false}
+ const wrap=live?'':"<div class=\"picPlayer\"><div class=\"picPlayerHead\"><strong>KURTARILAN KAYIT</strong><span id=\"picClock\">0.0 / 8.0s</span></div><label for=\"picSeek\">Son sekiz saniyeyi incele</label><input id=\"picSeek\" type=\"range\" min=\"0\" max=\"8\" step=\"0.1\" value=\"0\" aria-label=\"Kayıt zaman çizgisi\"><div class=\"picTimeMarks\"><span>0s</span><span>2s</span><span>4s</span><span>6s</span><span>8s</span></div><button id=\"picPlay\" type=\"button\">OYNAT</button><div id=\"picFeedback\" role=\"status\" aria-live=\"polite\">Olağan dışı bir şey gördüğünde kaydı durdur ve o kareyi incele.</div></div>"
+ caseScene(live?picArrivalLabel():picLabel(),live?'PICCADILLY CIRCUS':"NE GÖRDÜN?",live?"Başını kaldırıyorsun.":"Zihninin artık hatırlamadığı sekiz saniyen var. Silinen olaya dair kanıt ara. Kaydı durdur ve bir kareyi incele.",'piccadilly',wrap,
+ live?[["MEVCUT HEDEFE DÖN",returnToObjective]]:[["BU KAREYİ İNCELE",inspect,true],["MEVCUT HEDEFE DÖN",returnToObjective]])
+ const seek=$('picSeek'),play=$('picPlay'),feedback=$('picFeedback'),inspectButton=live?null:$('caseActions').firstElementChild
+ let t=0,playing=false,raf=0,last=0,disposed=false,filmClock=false,run=0
+ const media=piccadillyScreen(t,live?'live':'replay')
+ // The sequence is an actual local film. Still frames are a deterministic fallback
+ // for devices without working video decoding. Replay and capture use the same time.
  function render(){
-  const mode=live?(t>=8?'frozen':'live'):'replay'
-  piccadillyScreen(t,mode)
-  seek.value=t.toFixed(1);$('picClock').textContent=t.toFixed(1)+' / 8.0s'
-  seek.disabled=live;play.hidden=live
-  if(live){
-   extractButton.disabled=t<8
-   const next=t>=8?'frozen':t>=5.8?'erased':t>=2.2?'hijack':'ad'
-   if(next!==phase){
-    phase=next
-    feedback.textContent=next==='frozen'?"Ekranda yine reklam var. Herkes yoluna devam ediyor. Duman hâlâ ekrana bakıyor. Optik belleğin, silme işlemi ona ulaşamadan dondu.":next==='erased'?"Kalabalık donakalıyor. Meydandan implant senkronizasyon sinyali geçiyor.":next==='hijack'?"Kampanyanın yayını ele geçiriliyor.":"Kalabalık reklamı izliyor."
-   }
-  }else{
-   play.textContent=playing?"DURAKLAT":t>=8?"TEKRAR OYNAT":"OYNAT"
-   const evidence=t>=3.2&&t<5.8
-   extractButton.disabled=playing||!evidence
-   const next=evidence?'evidence':'other'
-   if(next!==phase&&!playing){phase=next;feedback.textContent=evidence?"Bir dosya referansı görünüyor. Durdurulan karedeki kanıtı çıkar.":"Kayıtta kısa süreliğine beliren ilaç deneyi referansını bul."}
+  piccadillyScreen(t,live?'live':'replay',filmClock&&media.readyState>=2&&!media.seeking)
+  if(!live){
+   seek.value=t.toFixed(1);$('picClock').textContent=t.toFixed(1)+' / 8.0s'
+   play.textContent=playing?"DURAKLAT":t>=8?"TEKRAR OYNAT":"OYNAT";inspectButton.disabled=playing
   }
  }
- function pause(){playing=false;cancelAnimationFrame(raf);render()}
+ function seekFilm(){
+  try{media.currentTime=Math.min(t,8)}catch{}
+ }
+ function pause(){
+  run++;playing=false;cancelAnimationFrame(raf);media.pause()
+  if(filmClock&&media.readyState>=2)t=Math.min(8,media.currentTime)
+  render()
+ }
+ function finishFilm(){
+  t=8;playing=false;media.pause();cancelAnimationFrame(raf);render()
+  if(live){investigation.piccadillySeen=true;persist();piccadillyAfterWipe()}
+ }
  function tick(now){
   if(disposed||!dossier.open||!playing)return
-  if(!last)last=now
-  t=Math.min(8,t+(now-last)/1000);last=now
-  if(t>=8){
-   playing=false
-   if(live){investigation.piccadillySeen=true;persist();$('caseCopy').textContent="Vesper, olayı ağa bağlı implantlardan sildi. Duman unutmadı. Gözünün müdahaleye karşı korunan yerel kaydı hâlâ duruyor."}
-   render();return
-  }
+  if(filmClock)t=Math.min(8,media.currentTime)
+  else{if(!last)last=now;t=Math.min(8,t+(now-last)/1000);last=now}
+  if(t>=7.99||filmClock&&media.ended){finishFilm();return}
   render();raf=requestAnimationFrame(tick)
  }
- function start(){if(playing||disposed)return;if(t>=8)t=0;playing=true;last=0;render();raf=requestAnimationFrame(tick)}
- function extract(){
-  if(live||playing||t<3.2||t>=5.8)return
-  investigation.piccadillyCase=picCaseID;investigation.piccadillySeen=true;persist();piccadillyKora()
+ async function start(){
+  if(playing||disposed)return
+  if(t>=8)t=0
+  const token=++run;playing=true;last=0;filmClock=false;render()
+  seekFilm()
+  try{
+   // If decoding fails or takes too long, the illustrated sequence plays anyway.
+   const result=await Promise.race([media.play().then(()=>true).catch(()=>false),new Promise(r=>setTimeout(()=>r(false),2000))])
+   if(disposed||token!==run){media.pause();return}
+   filmClock=result&&media.readyState>=2
+   if(!filmClock)media.pause()
+  }catch{filmClock=false}
+  if(disposed||token!==run)return
+  render();raf=requestAnimationFrame(tick)
  }
- seek.oninput=()=>{playing=false;cancelAnimationFrame(raf);t=Number(seek.value);phase='';render()}
- play.onclick=()=>playing?pause():start()
+ function inspect(){
+  if(live||playing)return
+  if(t<picEvidenceStart||t>=picEvidenceEnd){
+   feedback.textContent="Bu karede işe yarar bir şey yok. Reklamın yerini kısa süreliğine alan belgeyi bul.";return
+  }
+  piccadillyClue()
+ }
+ media.onseeked=()=>{if(!disposed&&!playing){filmClock=media.readyState>=2;render()}}
+ media.onerror=()=>{if(disposed)return;filmClock=false;last=0;render()}
+ // Ignore late starts from a timed-out decoding attempt.
+ media.onplaying=()=>{if(disposed||!playing)media.pause()}
+ disposePiccadilly=()=>{disposed=true;run++;playing=false;cancelAnimationFrame(raf);media.onseeked=media.onerror=media.onplaying=null;media.pause()}
+ if(!live){
+  seek.oninput=()=>{const requested=Number(seek.value);pause();t=requested;filmClock=false;seekFilm();feedback.textContent="Olağan dışı bir şey gördüğünde kaydı durdur ve o kareyi incele.";render()}
+  play.onclick=()=>playing?pause():start()
+ }
  render()
- if(live)warmArtwork(imagery.piccadilly,'high').then(()=>{if(!disposed&&dossier.open)start()})
+ if(live)picWarm().then(()=>{if(!disposed&&dossier.open)start()})
+}
+function piccadillyClue(){
+ caseScene(picLabel(),"SIZDIRILAN BELGE","Bu, orijinal bir klinik deney kaydı. Gizli referans, katılımcılarının hafıza silme işlemine onay vermediği bir deneyi gösteriyor. Kora bu referansla değiştirilmemiş kaydı bulabilir.",'picdoc',
+ "<div class=\"caseNote\">DOSYA REFERANSI<br><strong>NXV-47-C</strong></div>",
+ [["REFERANSI KORA'YA GÖNDER",()=>{investigation.piccadillyCase=picCaseID;investigation.piccadillySeen=true;investigation.piccadillyEyeChecked=true;persist();piccadillyKora()},true],["KAYDA DÖN",piccadillyReplay]])
 }
 function piccadillyKora(){
  caseScene(picLabel(),"SİLİNEMEYEN KANIT","Kora, optik kaydından kurtardığın referansı araştırıyor. Bu bir şifre değil, orijinal ve şifrelenmiş bir klinik deney kaydının referansı. Nexovant, deneyin zararlı sonuçlarını katılımcıların hafızasından sildirmek için Vesper’a ödeme yapmış. Tıbbi kayıtlarında hasarlar hâlâ görünüyor.",'kora',
@@ -1816,7 +1866,7 @@ function view13(n){
  spot=n;preview14(n)
  for(let i=0;i<7;i++)$('pin'+i).setAttribute('aria-pressed',String(n===i))
  $('progress').textContent="GÖREV "+String(currentMissionNumber()).padStart(2,'0')+' / 08'
- $('mission13').textContent=piccadillyPending()?picLabel():mlabel(stage13)
+ $('mission13').textContent=piccadillyPending()?(investigation.piccadillyEyeChecked||investigation.piccadillyCase?picLabel():picArrivalLabel()):mlabel(stage13)
  const coords=['15 12','47 8','16 44','83 13','31 27','72 41','51 21.39']
  const visited=missionPins.slice(0,stage13+1)
  if(investigation.clinicRecord)visited.splice(5,0,6)
@@ -1869,9 +1919,9 @@ function view13(n){
    line.textContent="HEDEF / ESKİ AKTARICIYI BUL"
    action("YER ALTINA İN",underground,true)
  }else if(piccadillyPending()){
-   $('transmission').textContent="Kora, Piccadilly Lights ekranında olağan dışı bir yayın tespit etti. Yerel optik belleğini hazır tut."
-   line.textContent=investigation.piccadillyCase?"KANIT / DENEY REFERANSI KURTARILDI":"HEDEF / YAYINI ARAŞTIR"
-   action(investigation.piccadillyCase?"DENEY KAYDININ ŞİFRESİNİ ÇÖZ":investigation.piccadillySeen?"OPTİK KAYDI AÇ":"PICCADILLY CIRCUS’A GİR",openPiccadilly,true)
+   $('transmission').textContent="Klinik, olağan dışı hafıza silme işlemlerinin izini Piccadilly Lights'ın bir sponsoruna kadar sürdü. Kora oraya bakmanı istiyor."
+   line.textContent=investigation.piccadillyCase?"KANIT / DENEY REFERANSI KURTARILDI":"HEDEF / PICCADILLY'Yİ ARAŞTIR"
+   action(investigation.piccadillyCase?"DENEY KAYDININ ŞİFRESİNİ ÇÖZ":investigation.piccadillyEyeChecked?"OPTİK KAYDI AÇ":investigation.piccadillySeen?"DUMAN'A BAK":"PICCADILLY CIRCUS’A GİR",openPiccadilly,true)
  }else if(stage13===4){
    $('transmission').textContent="Çevrimdışı klinik implantının sahte bir geçmiş gösterip göstermediğini doğrulayabilir."
    line.textContent="HEDEF / ANILARINI DOĞRULA"
