@@ -47,6 +47,6 @@ This is the 2D narrative experience recovered from the December 26, 2026 V32 sou
 
 Third-party audio, fonts, and other assets retain their respective rights and license terms. Font license files are included alongside the fonts. Confirm distribution rights before publishing media assets in a public source repository.
 
-## In development: The Lost 8 Seconds (V35)
+## In development: The Lost 8 Seconds (V36)
 
-A cinematic eight-second Piccadilly Lights film with 2091 neurotechnology art direction reveals a leaked medical trial, followed by a forced memory reset. Duman reveals the surviving optical recording. The player replays and inspects the clinical document and sends the reference to Kora. See docs/piccadilly-mission.md for timing and the 3D handoff; run node tests/piccadilly-buffer.test.mjs to check the investigation flow.
+A cinematic eight-second Piccadilly Lights film with 2091 neurotechnology art direction reveals a leaked medical trial, followed by a forced memory reset. Duman reveals the surviving optical recording. The player replays and inspects the clinical document and sends the reference to Kora. The square is now an animated 2D composite: pedestrians stop at the leak and resume after the memory wipe; Duman keeps looking and turns toward NYX. See docs/piccadilly-mission.md for timing and the 3D handoff; run node tests/piccadilly-buffer.test.mjs to check the investigation flow.
