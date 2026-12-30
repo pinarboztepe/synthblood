@@ -340,9 +340,29 @@
     "sha256": "cdea9d41fd20dd642cd369193152d7d8325f0991a8388f29f87fdcb5407e22c1"
   },
   {
+    "path": "dist/assets/piccadilly-clean.webp",
+    "bytes": 366900,
+    "sha256": "49348fe0bc0b8000bdb8a55c64c38a06ef6a22697b246ad9109e66a2cbf11929"
+  },
+  {
+    "path": "dist/assets/piccadilly-duman.webp",
+    "bytes": 378642,
+    "sha256": "f9b3e66a50bd0cb7b7cff89a5a98b33ee5cec12eaac4ca14ab3675c247ba075c"
+  },
+  {
     "path": "dist/assets/piccadilly-ledger.webp",
     "bytes": 194404,
     "sha256": "f4f01e898ee8802cb65c58f82821d157ce7e38d87b715e200f17b0921dec1efe"
+  },
+  {
+    "path": "dist/assets/piccadilly-walker-a.webp",
+    "bytes": 201246,
+    "sha256": "44122713a8a7521f2482c9a18f3b9c5ea9fe326758cff1e2b601657fa8b3c32f"
+  },
+  {
+    "path": "dist/assets/piccadilly-walker-b.webp",
+    "bytes": 218272,
+    "sha256": "f9ca3b94275560b5b6250f0be76a41c5b45354fa2cc2f860d513e97f4cf77274"
   },
   {
     "path": "dist/assets/piccadilly-witness.webp",
