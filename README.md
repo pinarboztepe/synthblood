@@ -20,7 +20,7 @@ HTML, CSS, vanilla JavaScript, Canvas API, browser media APIs, localStorage, and
 
 ## Run locally
 
-The repository contains the application source. Copy the separately retained original media assets into `dist/assets/` before running the complete experience locally. You can also use the live experience linked above.
+The repository contains the application source and a manifest of the original media files (`media-manifest.json`). Copy the separately retained original media assets into `dist/assets/` before running the complete experience locally. You can also use the live experience linked above.
 
 From the repository root, serve the static site:
 

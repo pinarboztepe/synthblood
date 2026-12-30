@@ -1,0 +1,2039 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>SYNTHBLOOD | London 2091 • Pınar Boztepe</title>
+<link rel="stylesheet" href="assets/typefaces.css">
+<style>
+*{box-sizing:border-box}body{background:#000;margin:0;color:white;font:600 11px monospace;letter-spacing:2px;height:888.92vh;scrollbar-width:none}::-webkit-scrollbar{display:none}
+main,video,img,main:after{position:fixed;inset:0;width:100%;height:100%}video{object-fit:cover;object-position:67% center}img{object-fit:contain;background:black;opacity:0}main:after{content:"";background:linear-gradient(#0008,transparent 15%,transparent 82%,#000b);pointer-events:none}
+header,footer{position:fixed;left:4%;right:4%;display:flex;align-items:center;gap:20px}header{top:5%}footer{bottom:5%}b{font:italic 1000 19px Arial;letter-spacing:-1px}b:before{content:"/// ";color:#ff2278}span{margin-left:auto;font-size:10px}button{color:white;border:1px solid #fff7;background:#09091288;width:46px;height:46px;border-radius:50%;cursor:pointer;font-size:17px}button:hover{border-color:#ff2478}input{min-width:0;flex:1;accent-color:#ff2478;cursor:pointer}aside{position:fixed;bottom:15%;width:100%;text-align:center;text-shadow:0 1px 5px black;font-size:10px}strong{color:#ff3486}
+@media(max-aspect-ratio:1/1){video{height:64%;top:18%;mask-image:linear-gradient(transparent,#000 10% 90%,transparent)}footer{gap:10px}b{font-size:16px}}
+</style>
+<main><video id="v" muted playsinline preload=auto poster="assets/a8c1690fc8bff9dd.jpg" src="assets/intro23.mp4"></video><img id="logo" src="assets/e871e9ed2f136492.jpg" alt="SYNTHBLOOD"></main>
+<header><b>SYNTHBLOOD</b><span id="chapter"></span><a class="languageSwitch" id="languageIntro" href="tr.html" hreflang="tr" lang="tr" aria-label="Türkçe diline geç" title="Türkçe">TR / TÜRKÇE</a></header>
+<aside id="hint">SCROLL TO ADVANCE THE VIDEO &nbsp; <strong>↓</strong></aside>
+<footer><button id="play" aria-label="Play">▶</button><input aria-label="Scene position" id="bar" type=range min=0 max=2506 value=0><output id="clock">00 / 25</output><button id="reset" aria-label="Return to start">↺</button></footer>
+<style>
+:root{--pink:#ff297a}
+#enter,#skip,dialog button{width:auto;height:auto;border:0;border-radius:0;font:700 12px monospace;letter-spacing:2px;padding:14px;background:transparent}
+#enter{position:fixed;left:50%;transform:translateX(-50%);bottom:18%;background:var(--pink);color:black;padding:18px 30px;white-space:nowrap;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px)}
+#enter:hover,#enter:focus-visible{background:white}
+#skip{position:fixed;right:3%;top:10%;font-size:10px;text-shadow:0 1px 5px black}
+#skip:hover,dialog button:hover{color:var(--pink)}
+#logo{object-position:50% 42%;height:88%}
+.flash{animation:signal .48s steps(2)}
+@keyframes signal{22%,65%{translate:5px 0;filter:drop-shadow(-7px 0 cyan) brightness(1.5)}40%,80%{translate:-4px 0;filter:contrast(1.6)}}
+body:has(dialog[open]){overflow:hidden}
+dialog{margin:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;border:0;color:white;background:#050508;overscroll-behavior:contain}
+dialog[open]{display:flex;flex-direction:column}
+#art{position:fixed;inset:0;background:center/cover;pointer-events:none}
+#art:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#04040afc 0%,#04040ad9 25%,transparent 69%),linear-gradient(#030208a6,transparent 24%,transparent 65%,#030208ee)}
+nav,section,article{position:relative;margin:0 6vw}
+nav,article{display:flex;align-items:center;padding:4vh 0;gap:12px;flex-wrap:wrap}
+nav b{margin-right:auto}
+section{padding:5vh 0;margin-block:auto;width:min(39vw,540px)}
+h1{font:italic 800 clamp(48px,6vw,110px)/.93 var(--font-display);letter-spacing:-.018em;margin:22px 0}
+p{font:normal clamp(16px,1.3vw,20px)/1.6 var(--font-story);letter-spacing:0;color:#e1dfe8;max-width:36ch}
+section button{display:block;text-align:left;width:100%;border-bottom:1px solid #ffffff35;padding:17px 0}
+section button:before{content:'//  ';color:var(--pink)}
+article{border-top:1px solid #ffffff45;color:#85eeff}
+article button{margin-left:auto;color:inherit}
+#terminal{background:#060911ed;border-left:2px solid cyan;padding:20px;color:#8cffff}
+pre{white-space:pre-wrap;line-height:1.9;letter-spacing:1px}
+#cmd{width:100%;background:none;color:white;border:0;border-bottom:1px solid cyan;font:16px var(--font-mono);padding:10px}
+@media(max-width:760px),(orientation:portrait){
+#art{bottom:29%;background-position:68% center}
+#art:after{background:linear-gradient(#0009,transparent 24%,transparent 44%,#050508 95%)}
+nav{padding:12px 0;gap:0}nav button{font-size:10px;padding:10px 6px}
+section{width:88vw;padding:30vh 0 2vh}article{padding:1vh 0;font-size:9px}
+h1{margin:14px 0}p{font-size:16px}section button{padding:14px 0}
+}
+@media(prefers-reduced-motion:reduce){.flash{animation:none}}
+</style>
+<button id="skip">SKIP INTRO ↗</button>
+<button id="enter" hidden>ENTER THE SYSTEM　→</button>
+<dialog id="hub" lang="en" aria-label="Synthblood menu">
+<div id="art"></div>
+<nav><b>SYNTHBLOOD</b><button id="sound" aria-pressed="true">♫ MUSIC ON</button><button id="sfx" class="sfxToggle" aria-pressed="true" title="Mute sound effects">SOUND FX ON</button><a class="languageSwitch" id="languageMenu" href="tr.html?menu=1" hreflang="tr" lang="tr" aria-label="Türkçe diline geç" title="Türkçe">TR / TÜRKÇE</a><button id="exit">← INTRO</button></nav>
+<div id="activeBuild" hidden aria-label="Active saved character build">
+ <figure class="buildArmour"><img id="activeArmour" alt="NYX wearing the saved armour"><figcaption id="activeArmourLabel"></figcaption></figure>
+ <figure class="buildFace"><img id="activeFace" alt="NYX with the saved eye, iris and implant"><figcaption id="activeFaceLabel"></figcaption></figure>
+ <figure class="buildDog"><img id="activeDog" alt="Duman wearing the saved collar"><figcaption id="activeDogLabel"></figcaption></figure>
+</div>
+<div id="briefing" hidden>
+ <div id="briefingConsole" role="region" aria-labelledby="briefingHeading">
+  <div id="briefingTop"><div>NYX@2091 : /story</div><div id="briefingStatus" aria-live="polite">RECEIVING FILE</div></div>
+  <div id="briefingContent">
+   <h2 id="briefingHeading" tabindex="-1">&gt; LONDON, 2091</h2>
+   <div id="briefingReader"></div><div id="briefingText" aria-hidden="true"></div>
+  </div>
+  <div id="briefingBottom"><button id="briefingContinue">SKIP TYPING</button></div>
+ </div>
+</div>
+<section><strong id="label"></strong><h1 id="title"></h1><p id="copy"></p><div id="choices"></div>
+<form id="terminal" hidden><pre id="log"></pre><input id="cmd" aria-label="Terminal command" autocomplete="off" placeholder="> help"><button type="submit">RUN ↵</button><pre id="tips15">Type map to open City Map.
+Type exit to return to Main Menu.</pre></form></section>
+<article>LONDON　/　2091<button id="shell" aria-label="Terminal">&gt;_</button></article>
+</dialog>
+<style>
+#memory{background:#02030a;overflow:hidden;color:white}
+#memory[open]{animation:appear .6s both}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+#turn,#still,#veil{position:absolute;inset:0;width:100%;height:100%;mask-image:none;object-fit:cover;object-position:70% center}
+#still{background:url(assets/5c3811d6cfa33a64-opt.webp) 73% 35%/cover;opacity:0}
+#veil{background:linear-gradient(90deg,#020611d9,transparent 62%),linear-gradient(transparent 70%,#020311cd)}
+#track,#words,#again,#back,#taps{position:absolute;left:6%}
+#track{top:9%;font: bold 11px var(--font-mono);color:#80eaff;letter-spacing:3px}
+#words{top:42%;font:600 clamp(22px,3.15vw,68px)/1.16 var(--font-story);letter-spacing:-.04em}
+#second{color:#ff6399}
+#again{bottom:7%}
+#again button{border-bottom:1px solid #fe4181;margin-right:10px}
+#back,#taps{left:auto;right:4%;top:5%;background:#03051099}
+#back{font-size:19px}
+#taps{right:calc(4% + 58px)}
+@media(max-aspect-ratio:1/1){
+#still,#turn{height:70%;object-position:71% center;mask-image:linear-gradient(black 73%,transparent)}
+#veil{background:linear-gradient(#0009,transparent 22%)}
+#track{top:60%;font-size:10px}
+#words{top:66%;font-size:6.6vw}
+#again button{font-size:10px;letter-spacing:1px;padding:12px 6px}
+}
+</style>
+<dialog id="memory" aria-label="Track 00, Two Taps" lang="en">
+<video id="turn" muted playsinline preload="none" src="assets/246bb0f29456b9ef.mp4"></video>
+<div id="still"></div><div id="veil"></div>
+<div id="track">03:17　 /　 TRACK 00　 ·　 TWO TAPS</div>
+<div id="words"><div id="first">They erased everything.</div><div id="second">But he remembered me.</div></div>
+<div id="again"><button id="replay">↻ REPLAY</button><button id="leave">← TERMINAL</button></div>
+<button id="back" aria-label="Close">×</button><button id="taps" class="sfxToggle" aria-pressed="true" title="Mute sound effects">SOUND FX ON</button></dialog>
+<style>
+#music{position:fixed;left:4%;top:10%;border:none;border-radius:0;width:auto;font:700 11px monospace;letter-spacing:1px;padding:10px}
+#lab{background:#08080e;overflow:auto}
+#lab[open]{display:grid;grid-template-columns:32% 68%;align-content:center}
+#panel{padding:5vw 2vw 5vw 4vw}
+#panel h2{font:italic 800 clamp(23px,2.55vw,54px)/1 var(--font-display);letter-spacing:-.018em}
+#lab button{font-size:11px;letter-spacing:1px;border:1px solid #ffffff33;padding:13px 10px;margin:3px}
+#lab [aria-pressed=true]{color:#ff51a0;background:#ff23721a;border-color:#ff2372}
+#lab button:hover{border-color:#5deaff}
+#monitor{align-self:center;position:relative;background:#010103}
+#screen{display:block;width:100%;height:auto}
+#lab small{color:#88eaf9;display:block;padding:18px 0;font-size:11px}
+#readout{margin:0 15px}
+#modules,#values{display:flex;flex-wrap:wrap}
+#lab #save{background:#ff3483;color:black;min-inline-size:104px}
+#lab #save[data-saved="true"]{background:#96fbc1;color:#071711;border-color:#96fbc1}
+#lab #returnLab{border:none;padding-left:0}
+@media(max-width:900px){#lab[open]{display:flex}#monitor{order:-1;width:100%;position:sticky;top:0}#panel{padding:14px}#panel h2{margin:10px 0}#lab small{padding:8px 0}}
+</style>
+<button id="music" aria-pressed="true" title="Music starts when you press Play">♫ MUSIC ON</button>
+<dialog id="lab" lang="en" aria-label="Cybernetic customisation">
+<div id="panel"><button id="returnLab">← MAIN MENU</button><h2>CYBERNETIC<br>CUSTOMISATION</h2>
+<small>01　/　MODULE</small><div id="modules"></div><small>02　/　VARIANT</small><div id="values"></div>
+<small id="status" aria-live="polite">LIVE PREVIEW</small>
+<button id="save">SAVE BUILD</button><button id="defaults">RESET</button></div>
+<div id="monitor"><svg id="screen" viewBox="0 0 500 281.4" xmlns="http://www.w3.org/2000/svg"><image id="photo" width="500" height="281.4" preserveAspectRatio="none"/><g id="mods"></g></svg><small id="readout"></small></div></dialog>
+<style>
+#world{background:#060911;color:#f4f6ff;padding:3vh 4vw;overflow:auto}
+#world[open]{display:flex}
+#world nav{margin:0;padding:0 0 2vh;border-bottom:1px solid #416073}
+#world button{border:1px solid #415267;background:#070913df;letter-spacing:1px}
+#world button:hover,#world button:focus-visible{color:#fff;border-color:#ff277b}
+#world #progress{font:600 12px var(--font-mono);color:#80faff;margin-left:auto}
+#grid13{display:grid;grid-template-columns:2fr 1fr;align-items:center;gap:3vw;margin:auto 0;padding:3vh 0}
+#map13{position:relative;aspect-ratio:1672/941;background:url(assets/74877e175ea2f581-opt.webp) center/cover;box-shadow:inset 0 0 70px #020813}
+#world .pin{position:absolute;transform:translate(-50%,-50%);border-color:#94eafb;color:#adfaff;box-shadow:0 0 0 4px #0006;padding:11px;white-space:nowrap}
+#world .pin[aria-pressed=true],#world .primary{background:#ff347e;color:#080813;border-color:#ff347e}
+#world .primary:hover{background:white}
+#district h2{font:italic 800 clamp(26px,3.5vw,68px)/1 var(--font-display);letter-spacing:-.018em;margin:15px 0}
+#district p{font-size:clamp(16px,1.2vw,21px);line-height:1.45}
+#district small{display:block;font-size:11px;line-height:1.7;color:#89e9fd}
+#district button{margin:5px 4px 5px 0}
+#track13{line-height:1.7;color:#ff78a9;margin:12px 0;font:700 14px var(--font-mono)}
+#world #maphome{margin-left:0}
+#world #prompt13{font-size:13px;color:#cbd5ef}
+#panel13{min-width:0}
+#way{position:absolute;inset:0;width:100%;pointer-events:none}
+@media(max-width:920px){#grid13{display:block;margin:0}#world .pin{font-size:10px;padding:10px 6px}#district{padding-top:22px}#world nav{gap:6px}#world nav b{font-size:15px}#world #progress{font-size:10px}#world nav button{font-size:10px;padding:10px}}
+</style>
+<dialog id="world" aria-label="London 2091 city map" lang="en">
+<nav><b>LONDON / 2091</b><span id="progress"></span><button id="maphome">← MAIN MENU</button></nav>
+<div id="grid13"><div id="panel13"><div id="map13">
+<svg id="way" viewBox="0 0 100 56.28"><path id="route13" fill="none" stroke="#9effff" stroke-width=".36" stroke-dasharray=".8 .7"/></svg>
+<button class="pin" id="pin0" aria-label="CAMDEN" style="left:15%;top:21%">01<span> CAMDEN</span></button><button class="pin" id="pin1" aria-label="KING’S CROSS" style="left:47%;top:14%">02<span> KING’S CROSS</span></button><button class="pin" id="pin2" aria-label="BATTERSEA" style="left:16%;top:78%">03<span> BATTERSEA</span></button><button class="pin" id="pin3" aria-label="SHOREDITCH" style="left:83%;top:23%">+<span> SHOREDITCH</span></button><button class="pin" id="pin4" aria-label="WESTMINSTER" style="left:31%;top:48%">W<span> WESTMINSTER</span></button><button class="pin" id="pin5" aria-label="UNDERGROUND" style="left:72%;top:73%">U<span> UNDERGROUND</span></button></div>
+<p id="prompt13" aria-live="polite">Select a location to inspect the signal.</p></div>
+<div id="district"><strong id="mission13">MISSION 01  /  THE MISSING</strong><h2 id="place"></h2><small id="sender"></small><p id="transmission"></p>
+<div id="track13" aria-live="polite"></div><div id="actions13"></div><div id="contact23"></div></div></div></dialog>
+<style>
+#world button.primary:hover,#world button.primary:focus-visible,#world .pin:hover,#world .pin:focus-visible{background:#e1fbff;color:#070913;border-color:#7ef3ff;box-shadow:0 0 18px #37cdf97a}
+#world #prompt13{color:#a4f4ff;min-height:3em;max-width:none;font:600 13px/1.5 var(--font-mono);letter-spacing:.4px}
+#world button:focus-visible,#terminal button:focus-visible{outline:2px solid white;outline-offset:4px}
+#terminal #tips15{margin:12px 0 0;overflow-wrap:anywhere}#terminal button:hover{color:#ff75aa}
+#terminal #log{overflow-wrap:anywhere}
+#hub #choices button:is(:hover,:focus-visible){background:#241222;color:#ffd0e2;border-color:#ff3480}
+</style><style>
+#world #actions13 .pad17{width:31%;padding:18px 0;font:700 clamp(11px,1vw,14px) var(--font-mono);color:#b7faff;border-bottom:3px solid #4bdded;touch-action:manipulation}
+#world #actions13 .pad17[data-lit=yes]{background:#89ffff;color:#07101c;box-shadow:0 0 18px #3eeaff73}
+</style><style>
+#world .pin{font:700 clamp(10px,.8vw,13px) var(--font-mono);letter-spacing:.45px;padding:10px;border-radius:2px;box-shadow:0 0 0 3px #04071177,0 4px 14px #030814}
+#world #place{font-size:clamp(23px,3vw,60px);overflow-wrap:anywhere}
+#way{filter:drop-shadow(0 0 2px #01242d)}
+@media(max-width:680px){#world #map13 .pin{width:36px;height:36px;padding:0}#map13 .pin span{display:none}#world #map13{aspect-ratio:1672/941}#world nav{flex-wrap:wrap}}
+</style><style>
+#ada19[open]{display:grid;grid-template-columns:1fr 1fr;overflow:auto;background:radial-gradient(ellipse at left,#361447,#080811 75%)}
+#ada19 img{position:static;width:100%;height:100%;max-height:100dvh;opacity:1;object-fit:cover;object-position:50% 32%}
+#ada19 section{width:100%;box-sizing:border-box;padding:5vw;align-self:center}
+#ada19 h2{font:italic 800 clamp(72px,10vw,160px)/1 var(--font-display);margin:16px 0;letter-spacing:-.018em}
+#ada19 p{font:normal clamp(17px,1.4vw,23px)/1.48 var(--font-story);color:#ede6f7}
+#ada19 small,#ada19 summary{font:bold 13px/1.65 var(--font-mono);letter-spacing:1px;color:#eba0ff}
+#ada19 details{border-block:1px solid #53435c;padding:18px 0;margin:28px 0}
+#ada19 summary{cursor:pointer;color:#93faff}
+#ada19 button{border:1px solid #ce84ff}
+#ada19 button:hover{background:#eba0ff;color:#080811}
+#world #adaCard{display:flex;align-items:center;gap:16px;padding:0 16px 0 0;color:#efbaff;border-color:#865898}
+#world #adaCard:hover{color:white;border-color:white}
+#adaCard img{position:static;width:80px;height:68px;object-fit:cover;object-position:50% 24%;opacity:1}
+@media(max-width:740px){#ada19[open]{display:block}#ada19 img{height:44dvh;object-position:50% 28%}}
+</style>
+<dialog id="ada19" lang="en" aria-label="Ada, Camden pirate radio host">
+<img loading="lazy" decoding="async" fetchpriority="low" id="adaPhoto" alt="Ada at the microphone above Camden Lock" src="assets/bf186994937429ea-opt.webp">
+<section><div class="copy24"><small>CONTACT 01　/　CAMDEN LOCK<br>● ON AIR　 /　 97.3 FM</small>
+<h2>ADA</h2><small>PIRATE RADIO HOST　 /　 NIGHT SHIFT</small>
+<p>Ada mixed sound for NYX before Vesper bought the venue. Now she broadcasts from a room above Camden Lock, beyond the reach of Vesper’s network. Rowan Voss contacted her before he disappeared.</p>
+<details id="note19"><summary>SECURE MESSAGE　 /　 ROWAN VOSS</summary><p>“He’s missing, NYX. He worked on Vesper’s security. If you don’t remember him, something is very wrong. Let Duman lead you.”</p></details>
+</div><button id="close19">← CITY MAP</button></section></dialog>
+<style>#kora20[open]{display:grid;grid-template-columns:1fr 1fr;overflow:auto;background:radial-gradient(ellipse at left,#08383f,#080811 75%)}
+#kora20 img{position:static;width:100%;height:100%;max-height:100dvh;opacity:1;object-fit:cover;object-position:50% 32%}
+#kora20 section{width:100%;box-sizing:border-box;padding:5vw;align-self:center}
+#kora20 h2{font:italic 800 clamp(72px,10vw,160px)/1 var(--font-display);margin:16px 0;letter-spacing:-.018em}
+#kora20 p{font:normal clamp(17px,1.4vw,23px)/1.48 var(--font-story);color:#ede6f7}
+#kora20 small,#kora20 summary{font:bold 13px/1.65 var(--font-mono);letter-spacing:1px;color:#ffac64}
+#kora20 details{border-block:1px solid #53435c;padding:18px 0;margin:28px 0}
+#kora20 summary{cursor:pointer;color:#93faff}
+#kora20 button{border:1px solid #ce84ff}
+#kora20 button:hover{background:#ffac64;color:#080811}
+#world #koraCard{display:flex;align-items:center;gap:16px;padding:0 16px 0 0;color:#95faff;border-color:#407f89}
+#world #koraCard:hover{color:white;border-color:white}
+#koraCard img{position:static;width:80px;height:68px;object-fit:cover;object-position:50% 24%;opacity:1}
+@media(max-width:740px){#kora20[open]{display:block}#kora20 img{height:44dvh;object-position:50% 28%}}
+
+#kora20 [hidden]{display:none}
+#kora20 details+details{margin-top:-29px}
+</style>
+<dialog id="kora20" lang="en" aria-label="Kora, infrastructure engineer">
+<img loading="lazy" decoding="async" fetchpriority="low" id="koraPhoto" alt="Kora on night duty above the platforms at King’s Cross" src="assets/895ad5dff3d344fc-opt.webp">
+<section><div class="copy24"><small>CONTACT 02　/　KING’S CROSS<br>● NIGHT SHIFT　 /　 RELAY 08</small>
+<h2>KORA</h2><small>INFRASTRUCTURE ENGINEER</small>
+<p>Kora wired the monitors for NYX’s first gig. Now she maintains London’s infrastructure from King’s Cross. She can trace signals and examine offline files without connecting to Vesper.</p>
+<div class="logs25"><details id="shift20"><summary>SHIFT LOG　 /　 03:17</summary><p>“Rowan made an offline copy before he vanished. Bring the USB. Do not plug it into your implant.”</p></details>
+<small id="lock20">SOURCE AUDIT　 /　 LOCKED<br>Inspect Rowan’s USB to unlock the audit.</small>
+<details id="relay20" hidden><summary>SOURCE AUDIT　 /　 VERIFIED</summary><p>“The original code requires consent. Production adds an executive override. Commit 8f21c7a was approved by S. Vale.”</p></details></div>
+</div><button id="close20">← CITY MAP</button></section></dialog>
+<style>#vale22[open]{display:grid;grid-template-columns:1fr 1fr;overflow:auto;background:radial-gradient(ellipse at left,#440918,#080811 75%)}
+#vale22 img{position:static;width:100%;height:100%;max-height:100dvh;opacity:1;object-fit:cover;object-position:50% 32%}
+#vale22 section{width:100%;box-sizing:border-box;padding:5vw;align-self:center}
+#vale22 h2{font:italic 800 clamp(72px,10vw,160px)/1 var(--font-display);margin:16px 0;letter-spacing:-.018em}
+#vale22 p{font:normal clamp(17px,1.4vw,23px)/1.48 var(--font-story);color:#ede6f7}
+#vale22 small,#vale22 summary{font:bold 13px/1.65 var(--font-mono);letter-spacing:1px;color:#ff7979}
+#vale22 details{border-block:1px solid #53435c;padding:18px 0;margin:28px 0}
+#vale22 summary{cursor:pointer;color:#ffd99a}
+#vale22 button{border:1px solid #ce84ff}
+#vale22 button:hover{background:#ff7979;color:#080811}
+#world #valeCard{display:flex;align-items:center;gap:16px;padding:0 16px 0 0;color:#ffc8ae;border-color:#ad5446}
+#world #valeCard:hover{color:white;border-color:white}
+#valeCard img{position:static;width:80px;height:68px;object-fit:cover;object-position:50% 24%;opacity:1}
+@media(max-width:740px){#vale22[open]{display:block}#vale22 img{height:44dvh;object-position:50% 28%}}
+
+#vale22 [hidden]{display:none}
+#vale22 details+details{margin-top:-29px}
+
+#vale22 h2{font-size:clamp(46px,6vw,99px)}
+</style>
+<dialog id="vale22" lang="en" aria-label="Silas Vale, founder and CEO of Vesper Technologies">
+<img loading="lazy" decoding="async" fetchpriority="low" id="valePhoto" alt="Silas Vale with a reel of tape in the Battersea archive" src="assets/0ca0ba18cf251875-opt.webp">
+<section><div class="copy24"><small>CONTACT 03　/　BATTERSEA<br>VESPER TECHNOLOGIES　 /　 MEMORY DIVISION</small>
+<h2>SILAS VALE</h2><small>FOUNDER &amp; CEO　 /　 PRIVATE ARCHIVE</small>
+<p>Silas Vale founded Vesper Technologies. The company promises a voluntary treatment: erase the memories you choose to forget. Its production system hides a different purpose.</p>
+<div class="logs25"><details id="order22"><summary>EXECUTIVE ACCESS　 /　 INTERNAL</summary><p>Executive approval is sufficient. User consent may be bypassed. Internal access restricted to the CEO.</p></details>
+<small id="lock22">ARCHIVE NOTE　 /　 LOCKED<br>Secure the Vesper archive to unlock.</small>
+<details id="note22" hidden><summary>ARCHIVE NOTE　 /　 GIT COMMIT 8f21c7a</summary><p>“Approved by S. VALE. Do not retain the audit on any connected system.” Rowan’s offline copy proves the unauthorised override.</p></details></div>
+</div><div class="foot28"><button hidden id="begin28">CHOOSE YOUR PATH →</button><button id="close22">← CITY MAP</button></div></section></dialog>
+<style>
+#world #district :is(#adaCard,#koraCard,#valeCard){width:100%;box-sizing:border-box;margin:5px 0 0;gap:12px;padding:0 10px 0 0;text-align:left;white-space:normal;letter-spacing:1px;font:700 13px/1.45 var(--font-mono)}
+#world #district :is(#adaCard,#koraCard,#valeCard) img{flex:0 0 80px}
+#world #district{min-width:0}
+</style><style>
+dialog:is(#ada19,#kora20,#vale22)[open]{height:100dvh;max-height:100dvh;display:grid;grid-template-columns:48% 52%;grid-template-rows:minmax(0,1fr);overflow:hidden}
+dialog:is(#ada19,#kora20,#vale22)>img{min-width:0;min-height:0;object-position:50% 29%;mask-image:linear-gradient(90deg,#000 0%,#000 74%,#000b 85%,#0004 95%,transparent 100%)}
+dialog:is(#ada19,#kora20,#vale22)>section{min-width:0;min-height:0;height:100%;margin:0;padding:3dvh 4vw;display:flex;flex-direction:column;justify-content:flex-start;gap:clamp(10px,2dvh,24px)}
+dialog:is(#ada19,#kora20,#vale22) .copy24{flex:1 1 0;overflow:auto;overflow-anchor:none;scrollbar-gutter:stable;min-height:0;overscroll-behavior:contain}
+dialog:is(#ada19,#kora20,#vale22) h2{font-size:clamp(36px,min(6vw,10dvh),98px);margin:1.3dvh 0;line-height:1}
+dialog:is(#ada19,#kora20,#vale22) p{font-size:clamp(16px,min(1.42vw,2.5dvh),22px);line-height:1.36;margin:1.75dvh 0}
+dialog:is(#ada19,#kora20,#vale22) small,dialog:is(#ada19,#kora20,#vale22) summary{font-size:clamp(13px,1vw,16px);line-height:1.4;letter-spacing:.06em}
+dialog:is(#ada19,#kora20,#vale22) details,dialog:is(#ada19,#kora20,#vale22) details+details{padding:1.55dvh 0;margin:0;border-bottom:0}
+dialog:is(#ada19,#kora20,#vale22) details p{margin:1.2dvh 0 0}
+dialog:is(#ada19,#kora20,#vale22) details[open] summary{color:white}
+dialog:is(#ada19,#kora20,#vale22) section>button{flex:none;width:100%;padding:clamp(10px,1.8dvh,18px);font-size:14px}
+@media(max-width:740px) and (orientation:portrait){
+dialog:is(#ada19,#kora20,#vale22)[open]{grid-template-columns:100%;grid-template-rows:clamp(105px,calc(100dvh - 520px),37dvh) minmax(0,1fr)}
+dialog:is(#ada19,#kora20,#vale22)>img{height:100%;object-position:50% 30%;mask-image:linear-gradient(#000 0%,#000 78%,transparent 100%)}
+dialog:is(#ada19,#kora20,#vale22)>section{padding:1.5dvh 5vw}
+dialog:is(#ada19,#kora20,#vale22) h2{font-size:clamp(32px,5dvh,54px);margin:6px 0}
+dialog:is(#ada19,#kora20,#vale22) p{margin:10px 0;line-height:1.3}
+dialog:is(#ada19,#kora20,#vale22) details,dialog:is(#ada19,#kora20,#vale22) details+details{padding:9px 0}
+}
+@media(max-height:550px) and (orientation:landscape){
+dialog:is(#ada19,#kora20,#vale22)[open]{grid-template-columns:32% 68%}
+dialog:is(#ada19,#kora20,#vale22)>section{padding:2dvh 3vw}
+dialog:is(#ada19,#kora20,#vale22) h2{font-size:32px;margin:3px 0}
+dialog:is(#ada19,#kora20,#vale22) p{margin:6px 0;line-height:1.22}
+dialog:is(#ada19,#kora20,#vale22) section>button{padding:8px}
+}
+</style><style>
+.logs25{display:block}
+dialog:is(#kora20,#vale22) .copy24 p{max-width:50ch}
+dialog:is(#kora20,#vale22) .logs25 details{margin:0;padding:clamp(9px,1.5dvh,16px) 0;border-top:1px solid #614c5d}
+dialog:is(#kora20,#vale22) .logs25 summary{line-height:1.45}
+dialog:is(#kora20,#vale22) .logs25 small:not([hidden]){display:block;border-top:1px solid #614c5d;padding:clamp(9px,1.5dvh,16px) 0}
+dialog:is(#kora20,#vale22) .logs25 details p{position:static;margin:1.1dvh 0 0}
+@media(min-height:750px) and (min-width:950px){
+ dialog:is(#ada19,#kora20,#vale22)>section{padding-block:7dvh}
+}
+</style><style>
+.foot28{display:flex;flex-wrap:wrap;gap:8px}
+#vale22 .foot28 button{width:auto;flex:auto;font:700 13px var(--font-mono);letter-spacing:1px;text-align:center;padding:12px 6px}
+#vale22 .foot28 button:before{content:none}
+#vale22 #begin28{background:#ff9386;color:#100914;border-color:transparent}
+#vale22 #begin28:hover{background:white}
+#paths28[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:2.5dvh;padding:4dvh 6vw;height:100dvh;box-sizing:border-box;background:#080911}
+#paths28 [hidden]{display:none!important}
+#paths28 h2{font:italic 800 clamp(30px,min(5vw,7vh),80px)/1 var(--font-display);letter-spacing:-.018em;margin:8px 0 0}
+#paths28 small{font:bold 14px var(--font-mono);color:#8cffff;letter-spacing:1px}
+#paths28 .pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;min-height:0}
+#paths28 .pair button{position:relative;overflow:hidden;text-align:left;border:1px solid #695777;padding:0}
+#paths28 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 32%;opacity:1}
+#paths28 .pair span{position:absolute;bottom:0;left:0;width:100%;box-sizing:border-box;background:linear-gradient(transparent,#070710 94%);padding:12vh 3vw 3vh;color:white;font:italic 800 clamp(20px,3.1vw,60px)/1 var(--font-display);letter-spacing:-.018em}
+#paths28 .pair button:is(:hover,:focus-visible){border-color:#83ffff}
+#paths28 .pair button:is(:hover,:focus-visible) span{color:#83ffff}
+#paths28 .nav28{display:flex;gap:12px;flex-wrap:wrap}
+#paths28 .nav28 button{border:1px solid #877a91;font-size:14px;letter-spacing:1px}
+#paths28 .result28{position:relative;overflow:auto;background:#100f19}
+#paths28 .result28 img{width:46%}
+#paths28 .result28 div{margin-left:46%;padding:5vh 4vw}
+#paths28 p{font:normal clamp(17px,1.65vw,26px)/1.4 var(--font-story)}
+#paths28 #again28{background:#8cffff;color:#090914}
+@media(max-width:700px){
+#paths28 .pair{grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+#paths28 .pair span{padding:9vh 5vw 2vh}
+#paths28 .result28 img{position:static;width:100%;height:36%}
+#paths28 .result28 div{margin:0;padding:16px}
+#paths28 .nav28 button{padding:10px 7px;font-size:12px}
+}
+</style>
+
+<style>
+#paths28 #frame29{position:absolute;inset:0 auto 0 0;width:46%;margin:0;overflow:hidden}
+#paths28 #frame29 img{width:100%;height:100%;position:absolute}
+@media(max-width:700px){#paths28 #frame29{position:relative;width:100%;height:36%}}
+#paths28 #follow28 img,#paths28 #frame29.dog29 img{width:100%;height:100%;object-fit:cover;object-position:50% 23%}
+@media(max-width:700px){#paths28 #frame29.dog29{height:clamp(180px,62vw,42dvh)}}
+</style><style>
+#paths28 #tap31,#paths28 #next31{background:#ff4284;color:#090915;font-weight:bold;touch-action:manipulation}
+#paths28 #tap31:focus-visible,#paths28 #next31:focus-visible{outline:2px solid white;outline-offset:3px}
+#paths28 #frame29.door31{background:#080911 url(assets/door31-opt.webp) center/cover}
+#paths28 #frame29.door31 img{object-fit:cover;object-position:50% 48%}
+#paths28 .nav28{gap:8px}
+</style><style>
+#radio32{background:linear-gradient(90deg,#050610 1%,#070711ed 45%,#07071022),url(assets/bf186994937429ea-opt.webp) right 30% / 57% auto no-repeat #060710;padding:4vh 6vw;overflow:auto}
+#radio32 .bar32{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}
+#radio32 button{border:1px solid #606279;font-size:14px;letter-spacing:1px;min-height:44px;border-radius:0}
+#radio32 button:is(:hover,:focus-visible),#radio32 button[aria-pressed=true]{color:#10101a;background:#91fbff;border-color:#91fbff}
+#radio32 .studio32{margin:auto 0;width:min(620px,57vw);padding:4vh 0}
+#radio32 h2{font:italic 800 clamp(38px,5.5vw,86px)/.9 var(--font-display);letter-spacing:-.018em;margin:12px 0 26px}
+#radio32 small{color:#ff5898;font:700 14px var(--font-mono);letter-spacing:2px}
+.receiver32{padding:clamp(15px,2vw,30px);background:linear-gradient(135deg,#222431f5,#0e0e19fa);border:1px solid #515569;box-shadow:0 16px 48px #0008,inset 0 1px #fff2}
+#radio32 .deck32{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+#fm32{font:700 clamp(42px,5vw,70px)/1 var(--font-mono);letter-spacing:-.06em;color:#9fffff;text-shadow:0 0 22px #00ffff55}
+#radio32 .stationSlot32,#radio32 .songSlot32{display:grid;min-width:0}
+#radio32 .stationSlot32>*{grid-area:1/1;display:block;margin:12px 0 0;color:white;font:700 16px/1.3 var(--font-mono);overflow-wrap:anywhere}
+#radio32 .songSlot32>*{grid-area:1/1;font:15px/1.4 var(--font-mono);color:#bdc7de;letter-spacing:0;margin:5px 0;min-height:2.8em;max-width:none;overflow-wrap:anywhere}
+#radio32 .radioMeasure32{visibility:hidden;pointer-events:none;user-select:none}
+#radio32 #dial32{width:clamp(85px,10vw,138px);height:auto;aspect-ratio:1;border:6px solid #0c0c13;border-radius:50%;position:relative;touch-action:none;cursor:grab;background:radial-gradient(circle,#171921 54%,transparent 56%),repeating-conic-gradient(#10111a 0deg 2deg,#535361 3deg 4deg);box-shadow:0 5px 10px #000b,0 0 0 1px #5e6470;transform:rotate(var(--angle))}
+#dial32:after{content:'';position:absolute;top:6%;left:48%;width:4%;height:24%;background:#ff3984;box-shadow:0 0 9px #ff3984}
+#radio32 #band32{display:block;width:100%;margin:12px 0 0;height:36px;appearance:none;background:repeating-linear-gradient(90deg,#83dce766 0 1px,transparent 1px 2.5%) center/100% 55% no-repeat #080d15;cursor:ew-resize}
+#band32::-webkit-slider-thumb{appearance:none;background:#ff4087;height:36px;width:4px;box-shadow:0 0 9px #ff3685}
+#band32::-moz-range-thumb{border:0;background:#ff4087;height:36px;width:4px}
+#radio32 .freq32{display:flex;justify-content:space-between;color:#adc1d5;font:13px var(--font-mono);margin:6px 0 20px}
+#radio32 .presets32{display:flex;gap:7px;flex-wrap:wrap}
+#radio32 .presets32 button{flex:auto;padding:9px}
+#radio32 #power32{background:#ff3984;color:#080813;border-color:#ff3984}
+#radio32 .hint32{font:14px/1.5 var(--font-mono);color:#ced3e2;letter-spacing:0;max-width:none}
+@media(max-width:820px){#radio32{background-size:cover,cover;background-position:center,center 25%;padding:3vh 4vw}#radio32 .studio32{width:100%;max-width:560px}#radio32 .bar32 button{padding:9px}#radio32 .studio32 h2{font-size:clamp(34px,8.3vw,56px)}}
+@media(max-height:820px){#hub #choices button{padding:11px 0}#hub section{padding-bottom:1vh}}
+</style>
+<dialog id="radio32" lang="en" aria-label="Underground radio">
+<div class="bar32"><b>SYNTHBLOOD</b><button id="exit32">← MAIN MENU</button></div>
+<div class="studio32"><small>CAMDEN LOCK　 /　 ADA</small><h2>UNDERGROUND<br>RADIO</h2>
+<div class="receiver32"><div class="deck32"><div><output id="fm32" for="band32">97.3</output> FM
+<div class="stationSlot32"><div id="station32"></div><div class="radioMeasure32" aria-hidden="true">PRIVATE CHANNEL</div></div><div class="songSlot32"><p id="song32" aria-live="polite"></p><p class="radioMeasure32" aria-hidden="true">Two taps. An encrypted transmission survives. Type 0317 in the terminal.</p></div></div>
+<div id="dial32" role="slider" tabindex="0" aria-label="Tuning dial" aria-valuemin="88" aria-valuemax="108"></div></div>
+<input id="band32" type="range" min="880" max="1080" step="1" value="973" aria-label="Frequency">
+<div class="freq32"><div>88</div><div>93</div><div>98</div><div>103</div><div>108</div></div>
+<div class="presets32"><button id="power32">PLAY</button><button id="r911">91.1</button><button id="r973">97.3</button><button id="r1056">105.6</button></div></div>
+<p class="hint32">Drag the dial or use ← → to tune. A hidden signal sits just above 103 FM.</p><button id="captureSignal" hidden>DECODE ROWAN’S SIGNAL</button></div></dialog>
+<style>
+#end33{background:black;overflow:hidden;height:100dvh}
+#end33 .scene33,#end33 .exit33,#end33 .sign33,#end33 .quote33{position:absolute;inset:0}
+#end33 .scene33{background:black url(assets/encore-opt.webp) center/contain no-repeat;opacity:0}
+#end33 .scene33:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 80% 0%,#00eaff66,transparent 52%),radial-gradient(ellipse at 15% 0%,#ff338855,transparent 45%);mix-blend-mode:screen}
+#end33 .exit33{margin:auto;height:100%;aspect-ratio:1122/1402;perspective:140vh;box-shadow:0 0 0 100vw black}
+#end33 .frame33,#end33 .leaf33{position:absolute;background:url(assets/door31-opt.webp) center/100% 100%;inset:0}
+#end33 .frame33{clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 0,28% 13%,28% 84%,72% 84%,72% 13%,28% 13%)}
+#end33 .leaf33{clip-path:inset(13% 27.8% 15.6% 27.8%);transform-origin:28% 50%}
+#end33 .quote33{display:grid;align-content:center;text-align:center;font:italic 800 clamp(24px,5vw,90px)/1.08 var(--font-display);letter-spacing:-.018em;opacity:0}
+#end33 em{color:#ff3981}
+#end33 .sign33{background:url(assets/e871e9ed2f136492.jpg) center/contain no-repeat;opacity:0}
+#end33 .controls33{position:absolute;bottom:4%;right:4%;display:flex;gap:10px}
+#end33 button{background:#080914db;border:1px solid #ffffff66;min-height:44px}
+#end33[open] .leaf33{animation:swing33 2.4s .45s ease-in-out forwards}
+@keyframes swing33{to{transform:rotateY(103deg)}}
+#end33[open] .exit33{animation:through33 3.6s both}
+@keyframes through33{0%,45%{opacity:1}100%{opacity:0;transform:scale(3.4)}}
+#end33[open] .scene33{animation:lights33 7.5s both}
+@keyframes lights33{0%,18%,100%{opacity:0}48%,89%{opacity:1}}
+#end33[open] .scene33:after{animation:lights33 2s 3 alternate}
+#end33[open] .quote33{animation:words33 2.4s 7s both}
+@keyframes words33{0%,100%{opacity:0}15%,83%{opacity:1}}
+#end33[open] .sign33{animation:words33 5.7s 9.3s both}
+@media(prefers-reduced-motion:reduce){#end33[open] .exit33{display:none}#end33[open] .scene33:after{animation:none;opacity:0}}
+</style>
+<dialog id="end33" aria-label="Encore film" lang="en">
+<div class="scene33" role="img" aria-label="NYX at the drums with Duman beside her on stage"></div>
+<div class="exit33"><div class="frame33"></div><div class="leaf33"></div></div>
+<div class="quote33">THEY ERASED THE MUSIC.<em>WE REMEMBERED THE BEAT.</em></div>
+<div class="sign33"></div>
+<div class="controls33"><button id="audio33">SOUND ON</button><button id="skip33">SKIP →</button></div>
+</dialog>
+<style>
+#hub.incoming #title{font-size:clamp(48px,6.9vw,108px)}
+#hub.incoming #art{left:auto;right:0;width:min(60vw,80.0285dvh);background-size:cover;background-repeat:no-repeat;background-color:#080911;mask-image:linear-gradient(90deg,transparent 0%,#0008 11%,#000 26%)}
+#hub.incoming #art:after{background:linear-gradient(#03020866,transparent 35%,transparent 65%,#030208dd)}
+#hub.incoming #choices button:first-child{background:#ff347e;color:#080813;padding:17px 14px}
+#hub.incoming #choices button:first-child:before{color:#080813}
+#hub.incoming #choices button:first-child:hover{background:#ff91bc}
+#caseFile{background:#080911;overflow:auto}
+#caseFile[open]{display:grid;grid-template-columns:minmax(0,45%) minmax(0,55%);height:100dvh}
+#caseVisual{min-width:0;position:relative;background:#080911;overflow:hidden}
+#caseVisual[data-loading] #caseImage{visibility:hidden}
+#caseVisual[data-loading]:before{visibility:hidden}
+#caseImageStatus{position:absolute;z-index:3;inset:0;display:grid;place-items:center;color:#bceaff;font:600 12px var(--font-mono);letter-spacing:1.2px;margin:0}
+#caseImageStatus[hidden]{display:none}
+#caseImage{position:absolute;inset:0;width:100%;height:100%;opacity:1;object-fit:cover;object-position:center 32%}
+#caseVisual:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 75%,#080911)}
+/* Keep both eyes clear of the panel fade; customised collar artwork has Duman on the right. */
+#caseFile[data-image="duman"] #caseImage{object-position:center center!important}
+#caseFile[data-image="duman"][data-dog-portrait="custom"] #caseVisual{container-type:inline-size}
+#caseFile[data-image="duman"][data-dog-portrait="custom"] #caseVisual:before{content:"";position:absolute;inset:-36px;background:var(--dog-photo) right center/cover no-repeat;filter:blur(35px) brightness(.32)}
+#caseFile[data-image="duman"][data-dog-portrait="custom"] #caseImage{object-position:right center!important;top:50%;bottom:auto;height:min(100%,100cqw);transform:translateY(-50%);mask-image:linear-gradient(transparent,black 2%,black 95%,transparent)}
+/* Narrower edge blend keeps Duman’s eyes and face unobscured. */
+#caseFile[data-image="duman"] #caseVisual:after{background:linear-gradient(90deg,transparent 89%,#08091166 95%,#080911 100%)}
+#casePanel{min-width:0;overflow:auto;padding:clamp(22px,4vw,72px);display:flex;flex-direction:column;justify-content:flex-start;gap:16px}
+#caseTop{display:flex;align-items:center;gap:12px;justify-content:space-between;border-bottom:1px solid #4e4560;padding-bottom:12px}
+#caseKicker{font:700 13px/1.4 var(--font-mono);color:#ff579f;letter-spacing:1.3px}
+#caseClose{flex:none;color:#bceaff;padding:12px 0 12px 12px;font-size:12px}
+#caseTitle{font:italic 800 clamp(39px,4.9vw,84px)/.94 var(--font-display);letter-spacing:-.018em;margin:14px 0 0;outline:0;overflow-wrap:anywhere}
+#caseCopy{font:normal clamp(17px,1.34vw,21px)/1.48 var(--font-story);color:#e6e1ed;max-width:52ch;margin:0;letter-spacing:0}
+#caseContent{display:grid;gap:14px;min-width:0}
+#caseContent:empty{display:none}
+#caseFile .caseNote,#caseFile .caseDoc{box-sizing:border-box;border:1px solid #4a465e;border-left:3px solid #80f5ff;background:#11111c;padding:16px;line-height:1.55;letter-spacing:.6px;overflow-wrap:anywhere;color:#b9f9ff;font:600 14px/1.55 var(--font-mono)}
+#caseFile .caseDoc{color:#d9e4ef;border-left-color:#ff408a}
+#relayPads{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}#relayPads button{border:1px solid #6abecb;border-bottom:3px solid #6abecb;padding:14px 3px;color:#acfbff;letter-spacing:0}#relayPads button:is(:hover,:focus-visible),#relayPads button.lit{color:#080911;background:#acfbff}#caseFile #relayStatus{font:600 14px/1.45 var(--font-mono);max-width:none;min-height:2.8em}#caseFile .caseDoc>div:first-child{color:#89f3ff;border-bottom:1px solid #494359;padding-bottom:10px;font-size:13px}
+#caseFile dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:9px 10px;margin:14px 0 0;font:600 13px/1.4 var(--font-mono)}
+#caseFile dt{color:#a4aabd}#caseFile dd{margin:0}
+#caseFile .caseAlert,#caseFile .caseRemoved{color:#ff78a2}
+#caseFile .caseAdded{color:#85f6bf}
+#caseFile .caseCode{font:600 13px/1.55 var(--font-mono);letter-spacing:0;background:#07080e;padding:10px;white-space:pre-wrap;overflow-wrap:anywhere}
+#caseFile .caseDim{color:#c5bccc;font-weight:400;margin-left:0;font-size:13px}
+#caseFile .caseCode span,#caseFile .caseNote span{margin-left:0;font-size:inherit}
+#caseActions{display:grid;gap:8px;margin-top:auto;padding-top:12px}
+#caseActions button{border:1px solid #75677d;font:700 13px/1.45 var(--font-mono);text-align:left;min-height:48px;padding:14px;letter-spacing:.85px}
+#caseActions .casePrimary{background:#ff347e;border-color:#ff347e;color:#080813}
+#caseActions button:is(:hover,:focus-visible){color:#08101b;background:#adf8ff;border-color:#adf8ff}
+#caseFile button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#radio32 #captureSignal{display:block;border-color:#ff4087;color:#070711;background:#ff4087;width:100%;margin-top:12px}
+/* Reserve the decode action even before the signal is found, so tuning cannot move the deck. */
+#radio32 #captureSignal[hidden]{display:block;visibility:hidden;pointer-events:none}
+@media(max-width:740px),(orientation:portrait){
+ #hub.incoming #art{left:0;right:0;width:auto;background-position:center 28%!important;background-size:cover;bottom:42%;mask-image:linear-gradient(#000 0%,#000 72%,transparent 100%)}
+ #hub.incoming #art:after{background:linear-gradient(#0009,transparent 22%,transparent 35%,#050508)}
+ #hub.incoming #title{font-size:clamp(38px,10vw,65px)}
+ #caseFile[open]{display:flex;flex-direction:column;overflow:auto}
+ #caseVisual{flex:0 0 clamp(125px,34dvh,280px)}
+ #caseVisual:after{background:linear-gradient(transparent 74%,#080911)}
+ #caseFile[data-image="duman"] #caseVisual:after{background:linear-gradient(transparent 89%,#080911)}
+ #caseFile[data-image="duman"] #caseImage,#caseFile[data-image="duman"][data-dog-portrait="custom"] #caseImage{object-fit:contain;object-position:center!important;height:100%;top:0;transform:none;mask-image:none}
+ #casePanel{overflow:visible;padding:18px 5vw 28px;gap:12px;flex:1}
+ #caseTitle{font-size:clamp(34px,8vw,60px);margin:6px 0}
+ #caseFile .caseDoc,#caseFile .caseNote{padding:12px}
+}
+@media(max-height:640px) and (orientation:landscape){#casePanel{padding:18px 28px;gap:10px}#caseTitle{font-size:38px}}
+</style>
+<dialog id="caseFile" lang="en" aria-labelledby="caseTitle">
+<div id="caseVisual"><img id="caseImage" alt=""><span id="caseImageStatus" role="status" hidden></span></div>
+<div id="casePanel">
+<div id="caseTop"><div id="caseKicker"></div><div class="caseControls"><button id="caseSfx" class="sfxToggle" aria-pressed="true" title="Mute sound effects">SOUND FX ON</button><button id="caseClose">← MAIN MENU</button></div></div>
+<h2 id="caseTitle" tabindex="-1"></h2><p id="caseCopy"></p>
+<div id="caseContent"></div><div id="caseActions"></div>
+</div>
+</dialog>
+
+<style>
+/* Shared navigation: the label always names the actual destination. */
+#hub #exit,#lab #returnLab,#world #maphome,#radio32 #exit32,#caseFile #caseClose,#ada19 #close19,#kora20 #close20,#vale22 #close22,#memory #leave{
+ display:inline-flex;align-items:center;justify-content:center;min-height:44px;
+ padding:12px 16px;margin:0;border:1px solid #526276;border-radius:0;
+ background:#090b14e8;color:#f4f6ff;font:700 12px/1.3 var(--font-mono);
+ letter-spacing:1.1px;white-space:nowrap;text-align:center
+}
+#hub #exit:is(:hover,:focus-visible),#lab #returnLab:is(:hover,:focus-visible),#world #maphome:is(:hover,:focus-visible),#radio32 #exit32:is(:hover,:focus-visible),#caseFile #caseClose:is(:hover,:focus-visible),#ada19 #close19:is(:hover,:focus-visible),#kora20 #close20:is(:hover,:focus-visible),#vale22 #close22:is(:hover,:focus-visible),#memory #leave:is(:hover,:focus-visible){
+ color:#080911;background:#a6f9ff;border-color:#a6f9ff;outline:0
+}
+#ada19 #close19:before,#kora20 #close20:before,#vale22 #close22:before{content:none}
+#lab #returnLab{position:absolute;top:4vh;right:4vw;z-index:2}
+#lab{padding-top:64px}
+#hub #title{overflow-wrap:normal}
+#hub #briefing[hidden],#hub section[hidden],#hub article[hidden]{display:none!important}
+/* Saved appearance is visible in the hub without changing the intro film. */
+#hub #activeBuild[hidden],#hub #activeBuild figure[hidden]{display:none!important}
+#hub.has-build #art{opacity:.15}
+#activeBuild{position:fixed;inset:15vh 4vw 13vh 49vw;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,1.35fr) minmax(0,1fr);gap:10px;z-index:0}
+#activeBuild[data-mode="nyx"]{grid-template-columns:1fr;grid-template-rows:repeat(2,minmax(0,1fr))}
+#activeBuild figure{min-width:0;min-height:0;position:relative;overflow:hidden;margin:0;border:1px solid #506077;background:#05070c}
+#activeBuild figure:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#03050ce8,transparent 33%)}
+#activeBuild .buildArmour{grid-column:1/-1}
+#activeBuild img{position:absolute;inset:0;width:100%;height:100%;opacity:1;object-fit:cover;object-position:62% 40%;background:#05070c}
+#activeBuild .buildFace img{object-position:66% 37%}
+#activeBuild .buildDog img{object-position:79% 40%}
+#activeBuild figcaption{position:absolute;z-index:1;bottom:0;left:0;right:0;padding:11px 12px;color:#c7f8ff;font:700 12px/1.4 var(--font-mono);letter-spacing:.55px;overflow-wrap:anywhere;text-shadow:0 2px 4px #000}
+@media(max-width:900px),(orientation:portrait){
+ #activeBuild{position:relative;inset:auto;width:auto;margin:8px 6vw 6px;grid-template-rows:clamp(132px,31vw,270px) clamp(105px,24vw,215px);flex-shrink:0}
+ #activeBuild[data-mode="nyx"]{grid-template-rows:repeat(2,clamp(135px,34vw,270px))}
+ #hub.has-build section{padding:20px 0 2vh;margin-block:0 auto;width:88vw}
+ #hub.has-build article{margin-top:12px}
+ #activeBuild figcaption{font-size:10px;padding:8px;letter-spacing:.2px}
+}
+@media(max-height:620px) and (min-width:901px) and (orientation:landscape){
+ #activeBuild{inset:17vh 4vw 10vh 50vw;gap:7px}
+ #activeBuild figcaption{font-size:10px;padding:7px}
+}
+/* The briefing belongs exclusively to the post-intro hub. */
+#hub.briefing{background:#03070d;overflow:auto}
+#hub.briefing #art{background-position:center!important;background-size:cover;inset:0}
+#hub.briefing #art:after{background:linear-gradient(90deg,#03070de8,#03070ddb),linear-gradient(#03070da0,transparent 45%,#03070d)}
+#hub.briefing nav{flex-shrink:0}
+#briefing{position:relative;display:flex;flex:1;align-items:center;justify-content:center;padding:3vh 6vw 6vh;min-height:0}
+#briefingConsole{width:min(100%,880px);min-width:0;border:1px solid #365064;background:#060b12ed;box-shadow:0 24px 80px #000a;position:relative}
+#briefingConsole:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:#8ef8ff;box-shadow:0 0 16px #54f1ff66;pointer-events:none}
+#briefingTop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px clamp(18px,4vw,34px);border-bottom:1px solid #365064;font:700 12px/1.5 var(--font-mono);letter-spacing:1.2px;color:#a7f6ff}
+#briefingStatus{font:700 11px/1.5 var(--font-mono);color:#ff77ae;letter-spacing:.9px}
+#briefingContent{padding:clamp(22px,4vw,48px);display:flex;flex-direction:column;gap:18px}
+#briefingHeading{font:700 clamp(18px,3.1vw,30px)/1.25 var(--font-mono);letter-spacing:.045em;margin:0;color:#9af7ff}
+#briefingText{display:flex;flex-direction:column;gap:18px;font:400 clamp(16px,1.55vw,21px)/1.65 var(--font-mono);letter-spacing:0;color:#e2f7fa}
+.briefingLine{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.briefingLine:before{content:attr(data-copy);grid-area:1/1;visibility:hidden}
+.briefingLine .typed{grid-area:1/1;min-width:0;margin:0;font:inherit;color:inherit}
+.briefingLine .typed.current:after{content:"▌";display:inline;color:#ff4d96;animation:briefingCursor .8s steps(1) infinite}
+@keyframes briefingCursor{50%{opacity:0}}
+#briefingBottom{border-top:1px solid #365064;padding:16px clamp(18px,4vw,34px);display:flex;align-items:center;justify-content:flex-end}
+#briefingContinue{background:#ff347e;color:#080911;border:1px solid #ff347e;min-height:46px;padding:13px 22px;font:700 13px/1.3 var(--font-mono);letter-spacing:1.1px}
+#briefingContinue:is(:hover,:focus-visible){background:#9af7ff;border-color:#9af7ff;color:#080911}
+#briefingReader{position:absolute!important;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:normal}
+@media(max-width:740px),(orientation:portrait){
+ #hub #exit,#lab #returnLab,#world #maphome,#radio32 #exit32,#caseFile #caseClose,#ada19 #close19,#kora20 #close20,#vale22 #close22,#memory #leave{font-size:11px;padding:10px 12px;letter-spacing:.65px}
+ #hub nav{gap:8px}
+ #hub nav b{margin-right:auto}
+ #lab{padding-top:64px}#lab #returnLab{top:12px;right:4vw}
+ #briefing{padding:16px 5vw 30px;flex:1;align-items:center}
+ #briefingContent{padding:22px 18px;gap:14px}
+ #briefingText{font-size:16px;line-height:1.6;gap:14px}
+ #briefingTop{padding:12px 18px}
+ #briefingBottom{padding:15px 18px}
+ #briefingContinue{width:100%;text-align:center}
+}
+@media(max-height:640px){#briefing{align-items:flex-start;padding-block:12px 20px}#briefingContent{gap:12px;padding-block:20px}#briefingText{gap:10px;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){.briefingLine .typed.current:after{animation:none}}
+</style>
+
+<style>
+/* Final paths use the same visual language as the investigation records. */
+#caseFile .finalTask{border:1px solid #455365;background:#0d111b;padding:clamp(13px,2vw,22px);display:flex;flex-direction:column;gap:13px;min-width:0}
+#caseFile .finalTaskHead{color:#97f6ff;font:700 13px/1.4 var(--font-mono);letter-spacing:1px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid #425160}
+#caseFile .finalTaskHead span{font:inherit;margin:0;color:#ff6b9d}
+#caseFile .finalOptions{display:grid;gap:8px}
+#caseFile .finalOption{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 10px;min-height:62px;border:1px solid #455367;background:#0a0d16;color:#e2edf7;text-align:left;padding:12px 13px;font:700 13px/1.4 var(--font-mono);letter-spacing:.4px;width:100%}
+#caseFile .finalOption .optionName{font:inherit;margin:0;color:inherit;min-width:0;overflow-wrap:anywhere}
+#caseFile .finalOption .optionDetail{grid-column:1/-1;font:400 13px/1.35 var(--font-mono);letter-spacing:0;color:#b5c3d5;text-transform:none;margin:0;overflow-wrap:anywhere}
+#caseFile .finalOption .optionIndicator{margin:0;font:700 12px var(--font-mono);color:#accce0;white-space:nowrap}
+#caseFile .finalOption:is(:hover,:focus-visible){border-color:#91faff;color:#b2fbff;outline:0}
+#caseFile .finalOption[aria-pressed=true],#caseFile .finalOption[data-done="true"]{border-color:#93faff;background:#162b34;color:#b2fbff}
+#caseFile .finalOption[aria-pressed=true] .optionIndicator,#caseFile .finalOption[data-done="true"] .optionIndicator{color:#9cfbd3}
+#caseFile .finalOption:disabled{opacity:.8;cursor:default}
+#caseFile .finalFeedback{font:600 14px/1.45 var(--font-mono);letter-spacing:.3px;margin:0;color:#b3eaf4;min-height:2.7em;max-width:none;overflow-wrap:anywhere}
+#caseFile .finalFeedback[data-tone="error"]{color:#ff9ca9}
+#caseFile .finalFeedback[data-tone="success"]{color:#91f7b6}
+#caseFile .finalRoute{display:flex;gap:7px;flex-wrap:wrap;padding:8px 0}
+#caseFile .finalRoute div{flex:1;min-width:75px;max-width:none;min-height:40px;padding:8px;border:1px solid #4e6072;text-align:center;font:700 12px/1.3 var(--font-mono);letter-spacing:0;color:#7e91a9;display:grid;place-items:center}
+#caseFile .finalRoute div[data-done="true"]{border-color:#7bf4fc;color:#a5f8fc;background:#14343b}
+#caseFile #caseActions button:disabled{opacity:.45;cursor:not-allowed}
+#caseFile #caseActions button:disabled:hover{background:#ff347e;color:#080813;border-color:#ff347e}
+#caseFile .finalChannel{padding:10px 12px;border-left:2px solid #ff5f9c;background:#150c1b;color:#ebcfe4;font:600 14px/1.5 var(--font-mono);letter-spacing:0}
+#caseFile .finalChannel p{font:inherit;color:inherit;max-width:none;margin:8px 0 0}
+#caseFile .signalMeter{height:9px;background:#263244;overflow:hidden;margin-top:4px}
+#caseFile .signalMeter div{height:100%;background:#ff408a;transition:width .25s ease;width:0}
+#caseFile .knockPair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#caseFile .knockPair div{height:60px;display:grid;place-items:center;background:#111923;border:1px solid #455367;color:#9eadbe;font:700 20px var(--font-mono)}
+#caseFile .knockPair div[data-done="true"]{background:#17353c;border-color:#8cf5ff;color:#9fdbef}
+@media(max-width:740px){#caseFile .finalOption{padding:10px;min-height:56px}#caseFile .finalTask{gap:10px}#caseFile .finalOption .optionDetail{font-size:12px}#caseFile .finalTaskHead{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#caseFile .signalMeter div{transition:none}}
+
+/* Each ending is a separate motion-composed cinematic, not a change to the intro. */
+#finalFilm{--filmAccent:#92f8ff;position:fixed;inset:0;min-height:100dvh;background:#030308;overflow:hidden;color:#fff}
+#finalFilm[open]{display:flex;flex-direction:column;justify-content:space-between}
+#finalFilm[data-loading] .finalFilmArt,#finalFilm[data-loading] .filmText,#finalFilm[data-loading] #filmBroadcast{visibility:hidden}
+#finalFilm[data-loading]::after{content:'LOADING SCENE…';position:absolute;inset:0;display:grid;place-items:center;color:#bceaff;font:600 13px var(--font-mono);pointer-events:none}
+#finalFilm[data-path="truth"]{--filmAccent:#ff4396}
+#finalFilm[data-path="restoration"]{--filmAccent:#76f8ff}
+#finalFilm[data-path="loop"]{--filmAccent:#ff5b70}
+#finalFilm[data-path="witness"]{--filmAccent:#a2f6db}
+#finalFilm .finalFilmArt{position:absolute;inset:0;background-size:cover;background-position:center 35%;opacity:.87;transform:scale(1.035);will-change:transform}
+#finalFilm .finalFilmArt.entering{animation:finalSlowPush 3.7s ease-out both}
+@keyframes finalSlowPush{0%{opacity:.8;transform:scale(1.015)}8%{opacity:.92}100%{opacity:.92;transform:scale(1.09)}}
+#finalFilm .finalFilmShade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#030408d9 0%,#04060b38 48%,#04060b18),linear-gradient(0deg,#020307 0%,#03040be8 16%,#03050d3b 62%,#02030b9e 100%)}
+#finalFilm .finalFilmScan{position:absolute;inset:0;opacity:.16;background:repeating-linear-gradient(0deg,#a5f8ff33 0 1px,transparent 1px 5px);pointer-events:none}
+#finalFilm[data-path="loop"] .finalFilmShade{background:linear-gradient(90deg,#0a0105eb 0%,#37070b66 80%),linear-gradient(0deg,#000 4%,#0d030bd8 26%,transparent 72%)}
+#finalFilm[data-path="loop"] .finalFilmScan{opacity:.38;background:repeating-linear-gradient(0deg,#c52e5033 0 1px,transparent 1px 6px)}
+#finalFilm .finalFilmTop,#finalFilm .finalFilmBottom{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:clamp(18px,4vw,52px);z-index:2}
+#finalFilm .finalFilmTop{font:700 13px/1.4 var(--font-mono);letter-spacing:1.4px;color:#e8ebf5}
+#finalFilm .finalFilmTop #finalFilmCounter{color:var(--filmAccent)}
+#finalFilm .filmText{position:relative;z-index:2;margin:auto clamp(18px,6vw,88px) 0;width:min(800px,88vw);padding:0 0 14px;min-width:0}
+#finalFilm .filmText.animate{animation:filmCaption .72s ease-out both}
+@keyframes filmCaption{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+#finalFilm .filmKicker{font:700 13px/1.4 var(--font-mono);color:var(--filmAccent);letter-spacing:1.4px;margin:0 0 13px}
+#finalFilm .filmText h2{font:italic 800 clamp(38px,6.9vw,100px)/.91 var(--font-display);letter-spacing:-.018em;margin:0 0 16px;max-width:100%;overflow-wrap:anywhere;text-shadow:0 6px 28px #000a}
+#finalFilm .filmText p{color:#e7ecf7;font:400 clamp(17px,1.8vw,24px)/1.48 var(--font-story);letter-spacing:0;max-width:54ch;margin:0;text-shadow:0 3px 12px #000}
+#finalFilm .finalFilmBottom{padding-block:16px 4vh;align-items:flex-end}
+#finalFilm .filmProgress{display:flex;gap:6px;align-items:center;flex:1;max-width:260px;padding-bottom:20px}
+#finalFilm .filmProgress div{height:4px;background:#abb5ce45;flex:1}
+#finalFilm .filmProgress div[data-active="true"]{background:var(--filmAccent)}
+#finalFilm .filmControls{display:flex;gap:9px;justify-content:flex-end;flex-wrap:wrap}
+#finalFilm .filmControls button{font:700 12px/1.3 var(--font-mono);letter-spacing:.7px;padding:13px 16px;border:1px solid #748198;background:#080b15d9;color:white;min-height:44px}
+#finalFilm .filmControls #filmNext{background:var(--filmAccent);border-color:var(--filmAccent);color:#070914}
+#finalFilm .filmControls button:is(:hover,:focus-visible){background:#fff;border-color:#fff;color:#070914}
+#finalFilm .filmControls button[hidden]{display:none}
+@media(max-width:740px),(orientation:portrait){
+ #finalFilm .finalFilmShade{background:linear-gradient(0deg,#020307 1%,#03040bf1 19%,#03050d38 68%,#02030b9e)}
+ #finalFilm .finalFilmTop{padding:18px 5vw}
+ #finalFilm .filmText{margin-inline:5vw;width:90vw;padding-bottom:12px}
+ #finalFilm .filmText h2{font-size:clamp(39px,11vw,74px)}
+ #finalFilm .finalFilmBottom{padding:12px 5vw 22px;flex-direction:column;align-items:stretch;gap:14px}
+ #finalFilm .filmProgress{max-width:none;padding:0}
+ #finalFilm .filmControls{justify-content:stretch;gap:6px}
+ #finalFilm .filmControls button{flex:1;padding:12px 8px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){#finalFilm .finalFilmArt.entering,#finalFilm .filmText.animate{animation:none;transform:none}}
+</style>
+<dialog id="finalFilm" lang="en" aria-labelledby="filmTitle">
+ <div class="finalFilmArt" id="filmArt" aria-hidden="true"></div>
+ <div class="finalFilmShade" aria-hidden="true"></div><div class="finalFilmScan" aria-hidden="true"></div>
+ <div id="filmBroadcast" aria-hidden="true"><div>/// ADA · CITYWIDE TRANSMISSION</div><strong>VESPER EXPOSED</strong><div>EXECUTIVE OVERRIDE / CONSENT BYPASSED</div></div>
+ <div class="finalFilmTop"><b>SYNTHBLOOD</b><div id="finalFilmCounter"></div></div>
+ <div class="filmText" id="filmText">
+  <div class="filmKicker" id="filmKicker"></div><h2 id="filmTitle" tabindex="-1"></h2><p id="filmCaption"></p>
+ </div>
+ <div class="finalFilmBottom">
+  <div id="filmProgress" class="filmProgress" aria-hidden="true"></div>
+  <div class="filmControls"><button id="filmSkip">SKIP CINEMATIC</button><button id="filmNext">NEXT SCENE</button></div>
+ </div>
+</dialog>
+
+<style>
+/* Finale-only cinematic language and a dedicated end card. Neither is used by the intro. */
+#finalFilm .finalFilmArt.entering{animation-duration:5.3s}
+#finalFilm .finalFilmTop b{font-size:clamp(18px,2vw,25px)}
+#finalFilm .finalFilmTop{padding:clamp(20px,3vw,42px)}
+#finalFilm .filmText{width:min(720px,88vw);margin-left:clamp(24px,6vw,100px)}
+#finalFilm .finalFilmShade{background:linear-gradient(0deg,#020307 0%,#03040bdc 20%,#03050d18 58%,#02030b66 100%),linear-gradient(90deg,#03040860,transparent 70%)}
+#finalFilm[data-picture="rowan"] .finalFilmArt{background-position:center 45%}
+#finalFilm[data-picture="rowan"] .finalFilmShade{background:linear-gradient(0deg,#020307 0%,#03040bdc 13%,transparent 43%,#02030b36 100%)}
+#finalFilm[data-picture="rowan"] .filmText h2{font-size:clamp(42px,6vw,82px)}
+#caseFile[data-image="rowan"] #caseImage{object-position:52% 43%}
+#filmBroadcast{display:none;position:absolute;z-index:2;top:19%;left:50%;transform:translateX(-50%);width:min(620px,86vw);padding:19px 26px;color:#fc679b;background:#080911d9;border:1px solid #ff408c;box-shadow:0 0 48px #ff286e32;font:700 12px/1.5 var(--font-mono);letter-spacing:.9px;text-align:center;backdrop-filter:blur(6px)}
+#filmBroadcast strong{display:block;margin:4px 0;color:#fff;font:italic 800 clamp(34px,6vw,78px)/.96 var(--font-display)}
+#finalFilm[data-picture="broadcast"] #filmBroadcast{display:block;animation:filmCaption .95s ease-out both;transform:translateX(-50%)}
+#finalFilm[data-picture="broadcast"] #filmBroadcast{animation:broadcastAppear 1.1s ease-out both}
+@keyframes broadcastAppear{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}
+#finalFilm[data-picture="quote"] .filmText,#finalFilm[data-picture="black"] .filmText{margin:auto;max-width:950px;width:90vw;text-align:center;padding:20px}
+#finalFilm[data-picture="quote"] .filmText h2,#finalFilm[data-picture="black"] .filmText h2{font-size:clamp(42px,7vw,102px);line-height:.98}
+#finalFilm[data-picture="quote"] .filmText h2{color:#f6f4fa}
+#finalFilm[data-picture="quote"] .filmText p{font:italic 800 clamp(32px,5vw,70px)/1 var(--font-display);color:#ff3b82;margin:0 auto;max-width:none}
+#finalFilm[data-picture="black"] .filmText p{margin-inline:auto}
+#finalFilm[data-path="restoration"][data-picture="city"] .finalFilmArt{filter:brightness(1.1) saturate(.8)}
+#finalFilm[data-path="loop"][data-picture="black"] .filmText h2{color:#ff5375;text-shadow:3px 0 #8d1637,-2px 0 #27cee12b}
+#endingScreen{--endAccent:#ff3a83;background:#030408;color:#fff;isolation:isolate;overflow:auto;position:fixed;inset:0;min-height:100dvh}
+#endingScreen[data-path="truth"]{--endAccent:#ff4a91}
+#endingScreen[data-path="restoration"]{--endAccent:#8af4ff}
+#endingScreen[data-path="loop"]{--endAccent:#ff5375}
+#endingScreen[data-path="witness"]{--endAccent:#a2f6db}
+#endingScreen[open]{display:block}
+#endingBackdrop{position:fixed;inset:0;background:#030408 center/cover no-repeat;z-index:-3;opacity:.62;pointer-events:none}
+#endingShade{position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 50% 35%,#03050a55 0%,#03040bcc 53%,#020208 98%),linear-gradient(0deg,#030408 3%,#03040800 75%)}
+#endingScreen[data-path="loop"] #endingShade{background:radial-gradient(ellipse at 50% 45%,#350a15a6,transparent 62%),repeating-linear-gradient(0deg,#ff376511 0px 1px,transparent 1px 5px),#040208}
+#endingScreen[data-path="witness"] #endingShade{background:linear-gradient(0deg,#040509 0%,#040509f0 21%,#040509c2 45%,#04050950 80%,#0405099e),radial-gradient(ellipse at center,#04050900,#040509ac 90%)}
+.endingLayout{width:min(1140px,94vw);min-height:100dvh;padding:clamp(22px,4vh,56px) 0;display:flex;flex-direction:column;align-items:center;text-align:center;margin:0 auto;gap:22px}
+.endingBrand{font:italic 800 clamp(25px,3.5vw,44px)/1 var(--font-display);letter-spacing:-.035em;color:white;margin:0}
+.endingBrand:before{content:'/// ';color:#ff2a79}
+.endingCenter{margin:auto 0;padding:clamp(15px,5vh,64px) 0;display:flex;flex-direction:column;align-items:center;gap:14px;width:100%;animation:endingIn .95s ease both}
+@keyframes endingIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+#endingState{color:var(--endAccent);font:700 clamp(12px,1.35vw,16px)/1.4 var(--font-mono);letter-spacing:2px;max-width:90vw}
+#endingTitle{font:italic 800 clamp(62px,12vw,174px)/.83 var(--font-display);letter-spacing:-.025em;margin:0;text-shadow:0 10px 60px #000c;max-width:100%;overflow-wrap:normal;outline:none}
+#endingScreen[data-path="loop"] #endingTitle{color:var(--endAccent);text-shadow:3px 0 #550620,-2px 0 #6ef5f536,0 12px 60px #ae123a55}
+#endingMessage{font:400 clamp(16px,1.5vw,21px)/1.5 var(--font-story);letter-spacing:0;max-width:62ch;margin:8px auto 0;color:#e4e1e9;text-shadow:0 2px 10px #000}
+#endingOutcomes{list-style:none;display:flex;justify-content:center;flex-wrap:wrap;gap:9px 21px;padding:14px 0 0;margin:0;color:#e8eaf4;max-width:90vw;font:700 12px/1.4 var(--font-mono);letter-spacing:.65px}
+#endingOutcomes li{display:flex;align-items:center;gap:7px}
+#endingOutcomes li:before{content:'';height:5px;width:5px;transform:rotate(45deg);background:var(--endAccent);flex-shrink:0}
+.endingCredit{margin:auto 0 0;color:#d4d4df;font:400 14px/1.5 var(--font-story);letter-spacing:.15px;display:grid;gap:6px}
+#endingEnd{color:var(--endAccent);font:700 14px/1.3 var(--font-mono);letter-spacing:4px;margin:0 0 6px}
+#endingDedication{color:#f0c9d9;font-style:italic;letter-spacing:.25px;font-size:15px}
+#endingDedication[hidden]{display:none}
+.endingActions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;max-width:100%;padding-top:4px}
+#endingScreen .endingActions button{min-height:48px;padding:14px 19px;border:1px solid #62657a;color:#f6f5fa;background:#080a12d9;font:700 13px/1.35 var(--font-mono);letter-spacing:.8px;line-height:1.35}
+#endingScreen .endingActions .endingPrimary{background:var(--endAccent);border-color:var(--endAccent);color:#070810}
+#endingScreen .endingActions button:is(:hover,:focus-visible){background:white;color:#080911;border-color:#fff;outline:2px solid #fff;outline-offset:3px}
+#endingScreen .endingActions button[hidden]{display:none}
+@media(max-width:740px),(orientation:portrait){
+ #finalFilm[data-picture="rowan"] .finalFilmArt,#finalFilm[data-picture="door"] .finalFilmArt{background-size:contain;background-repeat:no-repeat;transform:none;background-position:center 40%}
+ #finalFilm[data-picture="rowan"] .finalFilmArt.entering,#finalFilm[data-picture="door"] .finalFilmArt.entering{animation:filmCaption .9s ease-out both}
+ #finalFilm[data-picture="rowan"] .filmText h2{font-size:clamp(38px,10vw,70px)}
+ #filmBroadcast{padding:13px 15px;top:20%}
+ .endingLayout{width:90vw;padding:26px 0 22px;gap:20px}
+ .endingCenter{gap:13px;padding:18px 0 24px}
+ #endingTitle{font-size:clamp(44px,14vw,96px);line-height:.9;text-wrap:balance}
+ #endingOutcomes{gap:8px 15px;font-size:11px}
+ #endingMessage{font-size:17px;line-height:1.45}
+ .endingActions{width:100%;display:grid;grid-template-columns:1fr;gap:8px}
+ #endingScreen .endingActions button{padding:13px 10px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.endingCenter,#finalFilm[data-picture="broadcast"] #filmBroadcast,#finalFilm[data-picture="rowan"] .finalFilmArt.entering,#finalFilm[data-picture="door"] .finalFilmArt.entering{animation:none}#filmBroadcast{transform:translateX(-50%)}}
+</style>
+<dialog id="endingScreen" lang="en" aria-labelledby="endingTitle">
+ <div id="endingBackdrop" aria-hidden="true"></div><div id="endingShade" aria-hidden="true"></div>
+ <div class="endingLayout">
+  <div class="endingBrand">SYNTHBLOOD</div>
+  <div class="endingCenter">
+   <div id="endingState"></div><h2 id="endingTitle" tabindex="-1"></h2><p id="endingMessage"></p><ul id="endingOutcomes"></ul>
+  </div>
+  <div class="endingCredit"><div id="endingEnd"></div><div>Written &amp; created by Pınar Boztepe</div><div id="endingDedication" hidden>For Duman. Always.</div></div>
+  <div class="endingActions"><button id="endingMain" class="endingPrimary">MAIN MENU</button><button id="endingReboot" class="endingPrimary" hidden>ATTEMPT 08</button><button id="endingChoice">EXPLORE ANOTHER ENDING</button><button id="endingReplay">REPLAY CINEMATIC</button></div>
+ </div>
+</dialog>
+
+<style>
+/* Separate music and effects controls, exclusively after the intro. */
+#hub #sfx{white-space:nowrap;letter-spacing:.8px;padding-inline:10px}
+#caseFile .caseControls{display:flex;align-items:center;gap:8px;flex:none}
+#caseFile #caseSfx{font-size:12px;min-height:44px;padding:10px 12px;letter-spacing:.65px;border:1px solid #526276;background:#090b14e8;white-space:nowrap}
+dialog .sfxToggle[aria-pressed="false"]{color:#9da4b1}
+@media(max-width:740px),(orientation:portrait){
+ #caseFile #caseTop{flex-wrap:wrap}
+ #caseFile .caseControls{margin-left:auto}
+ #hub #sfx{padding-inline:6px;font-size:10px}
+}
+/* SYNTHBLOOD typography — self-hosted, post-intro only. */
+:root{
+ --font-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+ --font-control:"Chakra Petch",Arial,sans-serif;
+ --font-story:"Space Grotesk",Arial,sans-serif;
+ --font-mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+dialog{font-family:var(--font-mono)}
+dialog button{font-family:var(--font-control)!important;font-weight:700}
+#hub #label,#world #mission13,#world #progress,#caseKicker,#filmKicker,#radio32 small{
+ font-family:var(--font-control);font-weight:700
+}
+#hub #title{font-size:clamp(52px,6.8vw,120px);line-height:.94;letter-spacing:-.018em}
+#hub #title[tabindex="-1"]:focus{outline:none}
+#hub.incoming #title{font-size:clamp(52px,7.4vw,118px);max-width:100%;min-height:1.88em;white-space:nowrap}
+:root[data-story-display-fallback] #hub.incoming #title{font-size:clamp(36px,6vw,100px)}
+#panel h2{font-size:clamp(28px,3.15vw,58px)}
+#world #place{font-size:clamp(30px,4vw,68px)}
+#caseTitle{font-size:clamp(45px,5.5vw,94px);letter-spacing:-.015em}
+#caseFile .finalOption .optionDetail{font-family:var(--font-story);font-size:14px}
+#briefingContinue{font-family:var(--font-control)!important}
+#hub #choices button{font-size:14px;letter-spacing:1.35px}
+#hub #choices button:before{font-family:var(--font-mono)}
+#caseActions button,#world #actions13 button,#lab #modules button,#lab #values button{font-size:13px}
+@media(max-width:760px),(orientation:portrait){
+ #hub #title{font-size:clamp(48px,10.8vw,75px)}
+ #hub.incoming #title{font-size:clamp(46px,11vw,74px)}
+ #caseTitle{font-size:clamp(39px,10vw,65px)}
+ #hub #choices button{font-size:13px;letter-spacing:1.1px}
+ #lab #modules button,#lab #values button{font-size:12px}
+}
+</style>
+
+<style>
+/* Locale switch; all original video timing, assets and camera motion are unchanged. */
+.languageSwitch{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;text-decoration:none;color:#aef5ff;background:#090912cb;border:1px solid #526276;padding:10px 12px;min-height:36px;font:700 11px/1.1 monospace;letter-spacing:.8px;flex:none}
+.languageSwitch:is(:hover,:focus-visible){color:#fff;border-color:#ff347e;outline-offset:3px}
+#languageIntro{padding:9px 10px}
+#languageMenu{font-family:var(--font-control);font-size:12px}
+html[lang=tr] #hub #title:not(.ignored){overflow-wrap:normal}
+html[lang=tr] #hub.incoming #title{white-space:nowrap}
+html[lang=tr] #caseTitle{overflow-wrap:anywhere}
+html[lang=tr] #caseFile .caseControls{flex-wrap:wrap}
+html[lang=tr] #radio32 .radioMeasure32{overflow-wrap:anywhere}
+@media(max-width:760px),(orientation:portrait){
+ header{gap:8px}#languageIntro{font-size:10px;padding:7px 6px;min-height:32px;letter-spacing:0}header #chapter{font-size:9px;letter-spacing:.3px}
+ #languageMenu{font-size:10px;padding:8px 6px;min-height:34px}
+ html[lang=tr] #caseTitle{font-size:clamp(34px,8.5vw,60px)}
+ html[lang=tr] #hub #title{font-size:clamp(42px,9vw,76px)}
+ html[lang=tr] #hub.incoming #title{font-size:clamp(46px,11vw,74px)}
+}
+</style>
+<script>
+const $=id=>document.getElementById(id),video=$('v'),btn=$('play'),slider=$('bar')
+let t=0,auto=false,last=performance.now(),goal=0
+const pace=x=>x<10?1:x<15?1.15:x<20?1.10:x<25?1.20:1
+const a=10+5/1.15,b=a+5/1.10,c=b+5/1.20,total=c+2
+const elapsed=x=>x<10?x:x<15?10+(x-10)/1.15:x<20?a+(x-15)/1.10:x<25?b+(x-20)/1.20:c+x-25
+const source=x=>x<10?x:x<a?10+(x-10)*1.15:x<b?15+(x-a)*1.10:x<c?20+(x-b)*1.20:Math.min(27,25+x-c)
+const max=()=>document.documentElement.scrollHeight-innerHeight
+function stop(){auto=false;video.pause();btn.textContent='▶';btn.setAttribute('aria-label','Play')}
+function seek(x){stop();goal=x;scrollTo(0,elapsed(x)/total*max())}
+history.scrollRestoration='manual'
+onscroll=()=>{if(!auto&&!hub.open)goal=Math.min(27,Math.max(0,source(scrollY/max()*total)))}
+onwheel=()=>{if(auto)stop()}
+ontouchstart=e=>{if(auto&&e.target===video)stop()}
+slider.oninput=()=>seek(source(slider.value/100))
+$('reset').onclick=()=>seek(0)
+btn.onclick=()=>{if(auto){stop();return}if(t>=26.98){t=0;video.currentTime=0}auto=true;btn.textContent='Ⅱ';btn.setAttribute('aria-label','Pause');startScore();if(t<25)video.play().catch(stop)}
+onkeydown=e=>{if(hub.open)return;if(e.code==='Space'&&e.target.tagName!=='BUTTON'){e.preventDefault();btn.click()}}
+const hub=$('hub'),arts=['assets/22865b88913d7231-opt.webp','assets/7301b30891005a0a-opt.webp','assets/235f52fd78b836b7-opt.webp']
+let ac,enabled=true,effectsEnabled=true,visible=false,scoreStarted=false
+// The approved soundtrack in playback order; the radio uses the same files.
+const scorePlaylist=[
+ {file:'924c832346a9f455',title:'Bertsz / Heavy Cyberpunk Metal'},
+ {file:'audiodollar-metal-metal-hit-metallic-182263',title:'AudioDollar / Metal - Metal Hit Metallic'},
+ {file:'audioknap-the-cyberpunk-461103',title:'Audioknap / The Cyberpunk'}
+]
+let scoreIndex=0
+function deferredAudio(src){const audio=new Audio();audio.preload='none';audio.src=src;return audio}
+const music=deferredAudio('assets/'+scorePlaylist[scoreIndex].file+'.mp3'),echo=deferredAudio('assets/d73ddcd68214d4e3.mp3')
+music.loop=false;music.volume=.55;music.preload='none'
+music.onended=()=>{
+ if(!enabled||!scoreStarted)return
+ const next=(scoreIndex+1)%scorePlaylist.length
+ if(next!==scoreIndex){scoreIndex=next;music.src='assets/'+scorePlaylist[scoreIndex].file+'.mp3'}
+ else music.currentTime=0
+ labels();playScore()
+}
+let tape21=false,version21=0,tapeButton21
+function labels(){
+ for(const id of ['sound','music']){
+ const el=$(id)
+ el.textContent=tape21?'■ STOP TAPE':enabled?'♫ MUSIC ON':'♫ MUSIC OFF'
+ el.setAttribute('aria-pressed',String(enabled||tape21))
+ el.title=tape21?'Stop the tape and mute music':!enabled?'Enable music':!scoreStarted?'Music starts when you press Play':'Mute music — '+scorePlaylist[scoreIndex].title
+ }
+ if(tapeButton21)tapeButton21.textContent=tape21?'■ STOP TAPE':'▶ PLAY TAPE'
+}
+function scoreAvailable(){
+ return enabled&&scoreStarted&&!tape21&&!$('end33').open&&!$('radio32').open&&!$('memory').open
+}
+function playScore(){
+ if(!scoreAvailable()||(!music.paused&&!music.ended))return
+ if(music.ended)music.currentTime=0
+ const v=version21
+ music.play().catch(err=>{
+  if(err?.name==='AbortError'||v!==version21||!scoreAvailable())return
+  enabled=false;labels()
+ })
+}
+function startScore(){
+ scoreStarted=true;labels();playScore()
+}
+function mute21(){
+ enabled=false;music.pause();echo.pause();stopTape21()
+}
+$('sound').onclick=$('music').onclick=()=>{
+ if(enabled||tape21)return mute21()
+ enabled=true;labels();playScore()
+}
+const options=[['EYE','ORIGINAL','ICE','AMBER','VIOLET'],['IRIS','HALO','SPLIT','RADIAL'],['IMPLANT','ORIGINAL','ICE','AMBER','VIOLET'],['ARMOUR','LEATHER','STEEL','CARBON'],['COLLAR','CLASSIC','PULSE','BEACON']]
+const lab=$('lab'),suit='assets/8af1003b62143031-opt.webp',dog='assets/5c3811d6cfa33a64-opt.webp'
+let build=[0,0,0,0,0],part=0,savedBuild=null,saveFailed=false
+try{let old=JSON.parse(localStorage.getItem('nyx11'));if(!old){old=JSON.parse(localStorage.getItem('nyx9'));if(Array.isArray(old))old[2]=Math.max(0,old[2]-1)}if(!old){old=JSON.parse(localStorage.getItem('nyx6'));if(Array.isArray(old))old[2]=0}if(Array.isArray(old)&&old.length===5&&old.every((x,i)=>Number.isInteger(x)&&x>=0&&x<options[i].length-1)){build=old;savedBuild=JSON.stringify(old)}}catch{}
+function selectList(id,items,active,callback){
+ $(id).replaceChildren()
+ items.forEach((label,i)=>{let button=document.createElement('button');button.textContent=label;button.setAttribute('aria-pressed',String(i===active));button.onclick=()=>{callback(i);draw();$(id).children[i].focus({preventScroll:true})};$(id).append(button)})
+}
+function irisPixels(data,eye,iris,width=112){
+ const rgb=[[1,.03,.43],[.04,.88,1],[1,.59,.04],[.56,.2,1]][eye]
+ for(let i=0;i<data.length;i+=4){
+ const x=(i/4%width-width/2)*112/width,y=(Math.floor(i/(4*width))-width/2)*112/width,r=Math.hypot(x,y),a=Math.atan2(y,x)
+ const R=data[i],G=data[i+1],B=data[i+2]
+ let amount=Math.min(1,Math.max(0,(50-r)/12))*Math.min(1,Math.max(0,(B-G-3)/10))
+ if(!amount||r<12)continue
+ let glow=Math.max(0,R-G,B-G),brightness=1
+ if(r>14&&r<32){
+ if(iris===1)brightness=Math.cos(6*a+.05*r)>.57?.15:1.28
+ if(iris===2)brightness=(Math.cos(27*a+.14*r)>.08?1.6:.32)*(r<17?.75:1)
+ }
+ for(let c=0;c<3;c++)data[i+c]=data[i+c]*(1-amount)+(G+glow*rgb[c]*brightness)*amount
+ }
+}
+const armPics=[suit,'assets/98ab61b280ac8e5d-opt.webp','assets/86648f8b18792919-opt.webp'],dogPics=[dog,'assets/3fc9461e53a8b9f9-opt.webp','assets/850ce955a5d25403-opt.webp']
+const originalFace=new Image()
+originalFace.onload=()=>{if(lab.open&&part<3)draw();if(hub.open&&typeof hubPage==='number')renderHubArt(hubPage)}
+// The face source is warmed with the post-intro artwork queue.
+function implantPixels(data,shade){
+ if(!shade)return
+ const tint=[[1,0,.48],[.03,.84,1],[1,.57,.02],[.57,.19,1]][shade]
+ const strips=[[81,30,74,96],[137,167,141,207],[141,207,138,248],[143,265,180,339],[137,420,140,423],[142,478,135,521]]
+ for(let i=0;i<data.length;i+=4){
+  let x=(i/4)%260,y=Math.floor(i/1040),r=data[i],g=data[i+1],b=data[i+2]
+  if(b<=g||r<=g)continue
+  let mask=0
+  for(const [a,h,c,k] of strips){
+   if(y<h-10||y>k+10)continue
+   let f=Math.min(1,Math.max(0,(y-h)/(k-h)))
+   mask=Math.max(mask,Math.min(1,(14-Math.hypot(x-a-f*(c-a),y-h-f*(k-h)))/6))
+  }
+  if(mask<=0)continue
+  let s=Math.max(b,r)-g
+  let opacity=mask*Math.min(1,(b-g)/16,(r-g)/12)
+  for(let j=0;j<3;j++)data[i+j]+=opacity*(g+s*tint[j]-data[i+j])
+ }
+}
+function facePic(eye,iris,shade){
+ if(!originalFace.naturalWidth||(!eye&&!iris&&!shade))return arts[1]
+ let canvas=document.createElement('canvas');canvas.width=1672;canvas.height=941
+ let ctx=canvas.getContext('2d');ctx.drawImage(originalFace,0,0)
+ let region=ctx.getImageData(1030,249,112,112)
+ if(eye||iris)irisPixels(region.data,eye,iris)
+ ctx.putImageData(region,1030,249)
+ if(shade){
+ const strip=ctx.getImageData(1110,0,260,650)
+ implantPixels(strip.data,shade)
+ ctx.putImageData(strip,1110,0)
+ }
+ return canvas.toDataURL('image/png')
+}
+// The armour portraits share the same pose but have a much smaller iris and implant.
+const armourImages=armPics.map((src,variant)=>{
+ const img=new Image()
+ img.onload=()=>{
+  if(lab.open&&part===3&&build[3]===variant)draw()
+  if(hub.open&&typeof hubPage==='number'&&activeBuild()[3]===variant)renderHubArt(hubPage)
+ }
+ // Source assigned by warmArtwork so hidden variants do not compete with the intro.
+ return img
+})
+const armourFaceCache=new Map()
+function armourImplantPixels(data,width,x0,y0,shade){
+ const tint=[[1,0,.48],[.03,.84,1],[1,.57,.02],[.57,.19,1]][shade]
+ // Short light strips; the metal, skin, hair and surrounding reflections stay unchanged.
+ const strips=[[901,166,899,187],[923,209,924,228],[927,237,943,254],[925,279,924,281],[931,299,931,308]]
+ for(let i=0;i<data.length;i+=4){
+  const x=x0+i/4%width,y=y0+Math.floor(i/(width*4)),r=data[i],g=data[i+1],b=data[i+2]
+  if(b<=g||r<=g)continue
+  let mask=0
+  for(const [ax,ay,bx,by] of strips){
+   const dx=bx-ax,dy=by-ay,t=Math.max(0,Math.min(1,((x-ax)*dx+(y-ay)*dy)/(dx*dx+dy*dy)))
+   mask=Math.max(mask,Math.min(1,(4.5-Math.hypot(x-ax-t*dx,y-ay-t*dy))/2))
+  }
+  if(mask<=0)continue
+  const glow=Math.max(r,b)-g,amount=mask*Math.min(1,(b-g)/13,(r-g)/12)
+  for(let c=0;c<3;c++)data[i+c]+=amount*(g+glow*tint[c]-data[i+c])
+ }
+}
+function armourPic(profile){
+ const [eye,iris,chip,arm]=profile,img=armourImages[arm],key=[eye,iris,chip,arm].join(':')
+ if(!eye&&!iris&&!chip||!img.naturalWidth)return armPics[arm]
+ if(armourFaceCache.has(key))return armourFaceCache.get(key)
+ const canvas=document.createElement('canvas');canvas.width=1672;canvas.height=941
+ const ctx=canvas.getContext('2d');ctx.drawImage(img,0,0)
+ if(eye||iris){
+  const x=860,y=[234,233,233][arm],size=32,region=ctx.getImageData(x,y,size,size)
+  irisPixels(region.data,eye,iris,size);ctx.putImageData(region,x,y)
+ }
+ if(chip){
+  const x=890,y=153,w=66,h=165,region=ctx.getImageData(x,y,w,h)
+  armourImplantPixels(region.data,w,x,y,chip);ctx.putImageData(region,x,y)
+ }
+ const result=canvas.toDataURL('image/jpeg',.97)
+ if(armourFaceCache.size>=6)armourFaceCache.delete(armourFaceCache.keys().next().value)
+ armourFaceCache.set(key,result)
+ return result
+}
+function originalEye(variant){
+ const cy=[253.3,253,252.7][variant]
+ return `<defs>
+ <radialGradient id="lashEdges"><stop offset=".65" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <mask id="naturalMask" maskUnits="userSpaceOnUse" x="-30" y="-18" width="60" height="36">
+ <ellipse cx="-3" cy="0" rx="23" ry="13.3" fill="url(#lashEdges)"/></mask></defs>
+ <g transform="scale(${500/1672} ${281.4/941}) translate(792.6 ${cy})">
+ <g mask="url(#naturalMask)"><image href="${arts[1]}" width="1672" height="941" transform="scale(.258) translate(-726 -305)"/></g></g>`
+}
+function draw(){
+ selectList('modules',options.map(x=>x[0]),part,i=>part=i)
+ selectList('values',options[part].slice(1),build[part],i=>{if(build[part]!==i)saveFailed=false;build[part]=i})
+ const [eye,iris,chip,arm,collar]=build,color=['#ff1877','#50efff','#ffb728','#aa77ff'][eye]
+ $('photo').setAttribute('href',part===4?dogPics[collar]:part===3?armourPic(build):facePic(eye,iris,chip))
+ $('readout').textContent=(part===4?'DUMAN':'NYX')+'　//　'+options[part][build[part]+1]
+ updateBuildStatus()
+ $('screen').setAttribute('viewBox',part===2?'99 0 401 225.6':part===1?'252 51 145 81.6':part===0?'155 15 302 170':'0 0 500 281.4')
+ let svg=''
+ if(part===3)svg=originalEye(arm)
+ $('mods').innerHTML=svg
+}
+// Never use the live preview in the story; only a successfully saved snapshot.
+const activeBuild=()=>savedBuild?JSON.parse(savedBuild):[0,0,0,0,0]
+let activeFaceKey='',activeFaceImage=''
+function savedFace(profile=activeBuild()){
+ const [eye,iris,chip]=profile,key=[eye,iris,chip].join(':')
+ if(!originalFace.naturalWidth)return arts[1]
+ if(key!==activeFaceKey||!activeFaceImage){activeFaceKey=key;activeFaceImage=facePic(eye,iris,chip)}
+ return activeFaceImage
+}
+function savedAppearance(name,preferArmour=false){
+ const profile=activeBuild(),[eye,iris,chip,arm,collar]=profile
+ if(name==='nyx'){
+  if(arm||(preferArmour&&(eye||iris||chip)))return {src:armourPic(profile),position:'62% 35%'}
+  if(eye||iris||chip)return {src:savedFace(profile),position:'63% 37%'}
+ }
+ if(name==='duman'&&collar)return {src:dogPics[collar],position:'77% 42%'}
+ return {src:imagery[name]||imagery.london,position:''}
+}
+function hideActiveBuild(){
+ $('activeBuild').hidden=true;hub.classList.remove('has-build')
+}
+function renderHubArt(i){
+ const profile=activeBuild(),[eye,iris,chip,arm,collar]=profile,custom=profile.some(Boolean)
+ const mobile=innerWidth<760||innerWidth<innerHeight
+ const pic=typeof i==='number'?pages[i][0]:0
+ hideActiveBuild()
+ const art=$('art')
+ const hubImage=i===4?imagery.ada:i===3&&collar?dogPics[collar]:arts[pic]
+ warmArtwork(hubImage,'high')
+ art.style.backgroundImage='url("'+hubImage+'")'
+ art.style.backgroundPosition=i===4?(mobile?'center 24%':'right 30%'):i===3&&collar?'76% center':mobile?['68% center','64% center','55% center'][pic]:'center'
+ if(!custom||![0,2].includes(i))return
+ warmArtwork(arts[1],'high');warmArtwork(armPics[arm],'high');warmArtwork(dogPics[collar],'high')
+ const panel=$('activeBuild')
+ panel.dataset.mode=i===2?'nyx':'main'
+ panel.querySelector('.buildDog').hidden=i===2
+ $('activeArmour').src=armourPic(profile)
+ $('activeFace').src=savedFace(profile)
+ $('activeDog').src=dogPics[collar]
+ $('activeArmourLabel').textContent='NYX / '+options[3][arm+1]+' ARMOUR'
+ $('activeFaceLabel').textContent='EYE '+options[0][eye+1]+' / IRIS '+options[1][iris+1]+' / IMPLANT '+options[2][chip+1]
+ $('activeDogLabel').textContent='DUMAN / '+options[4][collar+1]+' COLLAR'
+ panel.hidden=false;hub.classList.add('has-build')
+}
+function openLab(){warmBuildImages('high');setNav('returnLab',city13.open?'CITY MAP':$('terminal').hidden?'MAIN MENU':'TERMINAL');draw();lab.showModal()}
+$('returnLab').onclick=()=>lab.close()
+lab.onclose=()=>{if(hub.open&&typeof hubPage==='number')renderHubArt(hubPage)}
+function updateBuildStatus(){
+ const saved=!saveFailed&&savedBuild!==null&&savedBuild===JSON.stringify(build)
+ const label=saved?'✓ SAVED!':'SAVE BUILD'
+ const status=saved?'BUILD SAVED LOCALLY':saveFailed?'SAVE FAILED / SESSION ONLY':savedBuild!==null||build.some(Boolean)?'UNSAVED CHANGES':'LIVE PREVIEW'
+ const button=$('save')
+ button.dataset.saved=String(saved)
+ if(button.textContent!==label)button.textContent=label
+ if($('status').textContent!==status)$('status').textContent=status
+}
+$('defaults').onclick=()=>{saveFailed=false;build.fill(0);draw()}
+$('save').onclick=()=>{
+ try{
+  const snapshot=JSON.stringify(build)
+  localStorage.setItem('nyx11',snapshot)
+  savedBuild=snapshot;saveFailed=false
+  if(hub.open&&typeof hubPage==='number')renderHubArt(hubPage)
+ }catch{saveFailed=true}
+ updateBuildStatus()
+}
+const city13=$('world'),playback=deferredAudio('assets/4fc051acc15dcbcd.mp3'),kit=['assets/2a2a04aeceeee17d.mp3','assets/35c1708fdc3ffe13.mp3','assets/f74d89f0d2e65d4b.mp3'].map(u=>new Audio(u))
+// Campaign progress is independent of the previous story and of the intro.
+const missionNames=['THE MISSING','THE SOURCE CODE','THE SIGNAL','THE UNDERGROUND','FALSE MEMORIES','THE ARCHIVE','THE CHOICE']
+const missionPins=[0,1,0,5,3,2,2]
+const defaultCase=()=>({step:0,record:false,signal:false,witness:false,attempt:7,ending:null})
+let investigation=defaultCase(),spot=0,timers17=[],listening17=false
+try{
+ const saved=JSON.parse(localStorage.getItem('sb.memory-investigation.v1'))
+ if(saved&&Number.isInteger(saved.step)&&saved.step>=0&&saved.step<=6){
+   investigation={...defaultCase(),...saved}
+   if(![null,'truth','restoration','loop','witness'].includes(investigation.ending))investigation.ending=null
+ }
+}catch{}
+let stage13=investigation.step
+function persist(){try{localStorage.setItem('sb.memory-investigation.v1',JSON.stringify(investigation))}catch{}}
+function advance(n){stage13=investigation.step=n;investigation.ending=null;persist()}
+function action(txt,fn,hot=false){
+ const el=document.createElement('button');el.textContent=txt;el.onclick=fn;el.className=hot?'primary':'';$('actions13').append(el);return el
+}
+function stopTape21(){
+ version21++;tape21=false;playback.onended=null;playback.pause();labels()
+}
+function returnMusic(){stopTape21();if(enabled&&!mem.open)playScore()}
+function recording(){
+ stopTape21();music.pause();echo.pause();tape21=true;labels()
+ const v=version21
+ playback.currentTime=0
+ playback.onended=()=>{if(v===version21)returnMusic()}
+ playback.play().catch(()=>{if(v!==version21)return;returnMusic();$(city13.open?'track13':'log').textContent='Playback unavailable. Try again.'})
+}
+function reset17(){timers17.forEach(clearTimeout);timers17=[];listening17=false;city13.onkeydown=null}
+$('close19').onclick=()=>$('ada19').close()
+$('close20').onclick=()=>$('kora20').close()
+$('close22').onclick=()=>$('vale22').close()
+const film33=$('end33'),score33=deferredAudio('assets/encore.mp3')
+const doorHits34=[new Audio('assets/door-hit.wav'),new Audio('assets/door-hit.wav')]
+doorHits34.forEach(audio=>audio.preload='auto')
+function playEffect(audio){
+ if(!effectsEnabled)return
+ audio.currentTime=0
+ audio.play().catch(()=>{})
+}
+function labelEffects(){
+ for(const el of document.querySelectorAll('.sfxToggle')){
+  el.textContent=effectsEnabled?'SOUND FX ON':'SOUND FX OFF'
+  el.setAttribute('aria-pressed',String(effectsEnabled))
+  el.title=effectsEnabled?'Mute sound effects':'Enable sound effects'
+ }
+}
+function setEffects(value){
+ effectsEnabled=value
+ if(!value){[...doorHits34,...kit].forEach(audio=>audio.pause());mix?.disconnect()}
+ labelEffects()
+}
+$('sfx').onclick=$('caseSfx').onclick=()=>setEffects(!effectsEnabled)
+
+let timer33,afterEncore=null
+score33.volume=.65
+function label33(){$('audio33').textContent=score33.muted?'SOUND OFF':'SOUND ON'}
+function start33(after){
+ if(film33.open)return
+ afterEncore=typeof after==='function'?after:null
+ stopTape21();music.pause();echo.pause()
+ score33.currentTime=0;score33.muted=!enabled;label33()
+ film33.showModal()
+ if(enabled)score33.play().catch(()=>{if(film33.open){score33.muted=true;label33()}})
+ timer33=setTimeout(()=>film33.close(),15000)
+}
+$('audio33').onclick=()=>{
+ score33.muted=!score33.muted;label33()
+ if(score33.muted){score33.pause()}
+ else if(score33.paused)score33.play().catch(()=>{score33.muted=true;label33()})
+}
+$('skip33').onclick=()=>film33.close()
+film33.onclose=()=>{clearTimeout(timer33);score33.pause();playScore();const after=afterEncore;afterEncore=null;if(after)after()}
+const dossier=$('caseFile')
+const imagery={ada:$('adaPhoto').getAttribute('src'),kora:$('koraPhoto').getAttribute('src'),silas:$('valePhoto').getAttribute('src'),duman:'assets/duman-rain-opt.webp',door:'assets/door31-opt.webp',rowan:'assets/rowan-reunion.webp',nyx:arts[1],london:arts[0],encore:'assets/encore-opt.webp'}
+// Shared image cache: reuse decoded images and boost urgency if a player navigates early.
+const mapArtwork='assets/74877e175ea2f581-opt.webp',artworkCache=new Map()
+function artworkReady(src){return !src||artworkCache.get(src)?.ready===true}
+function warmArtwork(src,priority='low'){
+ if(!src)return Promise.resolve(true)
+ const existing=artworkCache.get(src)
+ if(existing){if(priority==='high')existing.img.fetchPriority='high';return existing.promise}
+ const armIndex=armPics.indexOf(src)
+ const img=src===arts[1]?originalFace:armIndex>=0?armourImages[armIndex]:new Image()
+ img.fetchPriority=priority;img.decoding='async'
+ const entry={img,ready:false,promise:null};artworkCache.set(src,entry)
+ // Customised data URLs may change every time a player saves a build.
+ if(src.startsWith('data:')){const generated=[...artworkCache.keys()].filter(key=>key.startsWith('data:'));while(generated.length>6)artworkCache.delete(generated.shift())}
+ entry.promise=new Promise(resolve=>{
+  let settled=false
+  const fail=()=>{if(settled)return;settled=true;img.removeEventListener('load',loaded);img.removeEventListener('error',fail);if(artworkCache.get(src)===entry)artworkCache.delete(src);resolve(false)}
+  const loaded=async()=>{if(settled)return;settled=true;img.removeEventListener('load',loaded);img.removeEventListener('error',fail);try{if(img.decode)await img.decode()}catch{}entry.ready=img.naturalWidth>0;if(!entry.ready&&artworkCache.get(src)===entry)artworkCache.delete(src);resolve(entry.ready)}
+  if(img.complete&&img.naturalWidth>0){loaded();return}
+  img.addEventListener('load',loaded,{once:true});img.addEventListener('error',fail,{once:true})
+  img.src=src
+ })
+ return entry.promise
+}
+function warmBatch(sources,priority='low'){return Promise.all([...new Set(sources)].map(src=>warmArtwork(src,priority)))}
+function warmCriticalArtwork(priority='low'){return warmBatch([arts[0],imagery.ada,mapArtwork,imagery.duman,imagery.door],priority)}
+function warmBuildImages(priority='low'){return warmBatch([arts[1],...armPics,...dogPics],priority)}
+let storyWarmup=null
+function warmStoryArtwork(){
+ const first=warmCriticalArtwork('high')
+ if(!storyWarmup)storyWarmup=first
+  .then(()=>warmBatch([imagery.kora,imagery.silas,imagery.nyx,imagery.rowan,arts[2],armPics[activeBuild()[3]],dogPics[activeBuild()[4]]]))
+  .then(()=>warmBuildImages())
+  .then(()=>{const turnVideo=$('turn');if(turnVideo.preload==='none')turnVideo.preload='metadata';echo.preload='metadata';playback.preload='metadata'})
+ return storyWarmup
+}
+// Do not change the intro animation; only warm early story art when its video is already buffered.
+if(video.readyState>=4)warmCriticalArtwork()
+else video.addEventListener('canplaythrough',()=>warmCriticalArtwork(),{once:true})
+function preloadRowan(priority='low'){return warmArtwork(imagery.rowan,priority)}
+let caseArtworkVersion=0
+function setCaseArtwork(src,position){
+ const visual=$('caseVisual'),image=$('caseImage'),status=$('caseImageStatus'),version=++caseArtworkVersion
+ image.style.objectPosition=position
+ const show=()=>{if(version!==caseArtworkVersion)return;image.src=src;visual.removeAttribute('data-loading');status.hidden=true}
+ if(artworkReady(src)){show();return}
+ visual.dataset.loading='true';status.hidden=false;status.textContent='LOADING VISUAL…'
+ warmArtwork(src,'high').then(ready=>{
+  if(version!==caseArtworkVersion)return
+  if(ready)show()
+  else{status.textContent='VISUAL UNAVAILABLE';image.removeAttribute('src')}
+ })
+}
+const mlabel=n=>'MISSION '+String(n+1).padStart(2,'0')+'  /  '+missionNames[n]
+function caseScene(kicker,title,copy,image,body='',buttons=[]){
+ $('caseKicker').textContent=kicker
+ $('caseTitle').textContent=title
+ $('caseCopy').textContent=copy
+ const appearance=savedAppearance(image)
+ dossier.dataset.image=image
+ dossier.dataset.dogPortrait=image==='duman'&&appearance.src!==imagery.duman?'custom':'original'
+ $('caseVisual').style.setProperty('--dog-photo',dossier.dataset.dogPortrait==='custom'?'url("'+appearance.src+'")':'none')
+ setCaseArtwork(appearance.src,appearance.position)
+ $('caseImage').alt={ada:'Ada at her Camden radio station',kora:'Kora at King’s Cross',silas:'Silas Vale',duman:'Duman in the rain',door:'A closed door in neon light',rowan:'Rowan Voss reunited with Duman in the underground passage',nyx:'NYX',london:'London, 2091',encore:'NYX and Duman on stage'}[image]||''
+ setNav('caseClose',fm32.open?'RADIO':city13.open?'CITY MAP':$('terminal').hidden?'MAIN MENU':'TERMINAL')
+ $('caseContent').innerHTML=body
+ const actions=$('caseActions');actions.replaceChildren()
+ buttons.forEach(([label,fn,primary=false])=>{
+   const b=document.createElement('button');b.textContent=label;b.onclick=fn;b.className=primary?'casePrimary':'';actions.append(b)
+ })
+ if(!dossier.open)dossier.showModal()
+ $('casePanel').scrollTop=0
+ $('caseTitle').focus({preventScroll:true})
+}
+$('caseClose').onclick=()=>dossier.close()
+dossier.onclose=()=>{if(city13.open)view13(spot)}
+function nextMission(n){
+ if(n>stage13)advance(n)
+ if(dossier.open)dossier.close()
+ if(fm32.open)fm32.close()
+ if($('vale22').open)$('vale22').close()
+ if(!city13.open)openCity();else view13(missionPins[stage13])
+}
+function contact(name){
+ const d=$(name);warmArtwork(d.querySelector('img').getAttribute('src'),'high')
+ // Every file opens with its notes collapsed; unlocks still depend on progress.
+ d.querySelectorAll('details').forEach(note=>note.open=false)
+ if(name==='kora20'){$('lock20').hidden=stage13>=2;$('relay20').hidden=stage13<2}
+ if(name==='vale22'){
+   $('lock22').hidden=stage13>=5;$('note22').hidden=stage13<5
+   $('begin28').hidden=stage13<6
+   setNav('close22',city13.open?'CITY MAP':'TERMINAL')
+ }
+ if(!d.open)d.showModal()
+ d.scrollTop=0
+}
+function contactCard(id,label,dialog){
+ const b=document.createElement('button');b.id=id;b.textContent=label;b.onclick=()=>contact(dialog)
+ const thumb=document.createElement('img');thumb.decoding='async';thumb.src=$(dialog).querySelector('img').src;thumb.alt='';b.prepend(thumb)
+ $('contact23').append(b)
+}
+$('begin28').onclick=()=>{if(stage13>=6){$('vale22').close();choice()}}
+function openRowanDoor(){
+ caseScene(mlabel(0),'HE KNOWS THE WAY.','Duman pulls away from Camden Lock. You follow him through the rain, past a building you cannot remember. He stops in front of a familiar-looking apartment door.','duman',
+ '<div class="caseNote">ADA / SECURE CHANNEL<br>“That was Rowan’s place. You’ve been there before.”</div>',
+ [['FOLLOW DUMAN',()=>knockRowan(0),true]])
+}
+function knockRowan(hits){
+ const revisiting=stage13>0
+ const copy=hits<2?'Duman waits at the door. Two knocks. No answer.':revisiting?'No one answers. The envelope is gone; you already recovered Rowan’s USB.':'No one answers. Duman noses a sealed envelope tucked beneath the door. Inside is a USB drive marked NYX.'
+ const note=hits<2?'<div class="caseNote" aria-live="polite">KNOCKS / '+hits+' OF 2</div>':revisiting?'<div class="caseNote">OFFLINE EVIDENCE / ALREADY RECOVERED</div>':'<div class="caseNote">OFFLINE EVIDENCE<br>ROWAN_VOSS / USB<br><span class="caseDim">For NYX. If I disappear, do not trust production.</span></div>'
+ const actions=hits<2?[[hits?'KNOCK AGAIN':'KNOCK',()=>{playEffect(doorHits34[hits]);knockRowan(hits+1)},true]]:revisiting?[['RETURN TO CURRENT OBJECTIVE',returnToObjective,true]]:[['RECOVER USB',()=>{advance(1);caseScene(mlabel(0),'USB RECOVERED','A handwritten note. “You may not remember me. Check the code you wrote.” Ada tells you to take the drive to Kora at King’s Cross.','duman','<div class="caseNote">EVIDENCE ACQUIRED / ROWAN’S USB</div>',[['MEET KORA',()=>nextMission(1),true]])},true]]
+ caseScene(mlabel(0),'ROWAN’S APARTMENT',copy,'door',note,actions)
+}
+function decodeRelay(){
+ const keys=['KICK','SNARE','TOM'],target=[0,0,1,2]
+ let pattern=[],playing=false,token=0
+ caseScene(mlabel(1),'RELAY 08','Kora recovered four drum hits from the old rail relay. Match the sequence to verify the off-grid signal.','kora',
+ '<div class="caseDoc"><div>RELAY 08 / SIGNAL CHECK</div><p id="relayStatus" aria-live="polite">Listen, or reveal the pattern. Enter four hits.</p><div id="relayPads"></div></div>',
+ [['LISTEN',listen,true],['SHOW HITS',()=>{if(!playing)status.textContent=target.map(i=>keys[i]).join(' · ')}],['BACK TO INVESTIGATION',()=>dossier.close()]])
+ const status=$('relayStatus'),pads=$('relayPads')
+ keys.forEach((name,i)=>{const b=document.createElement('button');b.textContent=name;b.onclick=()=>tap(i);pads.append(b)})
+ function hit(i){playEffect(kit[i]);pads.children[i].classList.add('lit');setTimeout(()=>pads.children[i]?.classList.remove('lit'),180)}
+ function tap(i){
+   if(playing)return
+   hit(i)
+   if(i!==target[pattern.length]){pattern=[];status.textContent='TRY AGAIN / 0 OF 4';return}
+   pattern.push(i)
+   status.textContent=target.map((k,j)=>j<pattern.length?keys[k]:'▪').join(' · ')
+   if(pattern.length===4){
+     investigation.relay=true;persist()
+     status.textContent='RELAY DECODED / PRIVATE FREQUENCY 103.7 FM'
+     pattern=[]
+   }
+ }
+ function listen(){
+   if(playing)return
+   playing=true;pattern=[];let rev=++token
+   function beat(j){
+     if(rev!==token||!dossier.open||$('relayPads')!==pads)return
+     if(j===4){playing=false;status.textContent='YOUR TURN / 0 OF 4';return}
+     hit(target[j]);status.textContent=target.slice(0,j+1).map(k=>keys[k]).join(' · ')
+     setTimeout(()=>beat(j+1),[280,560,560,700][j])
+   }
+   beat(0)
+ }
+}
+function deletionRecord(){
+ caseScene(mlabel(1),'DELETION RECORD','Kora opens the offline copy. There is a record for your own implant. You never submitted this request.','kora',
+ '<div class="caseDoc"><div>VESPER TECHNOLOGIES // DELETION AUDIT</div><dl><dt>SUBJECT</dt><dd>NYX</dd><dt>MEMORY ASSOCIATION</dt><dd>ROWAN VOSS</dd><dt>MEMORIES REMOVED</dt><dd class="caseAlert">1,847</dd><dt>USER CONSENT</dt><dd class="caseAlert">NOT PROVIDED</dd><dt>STATUS</dt><dd>COMPLETE</dd></dl></div>',
+ [['COMPARE SOURCE CODE',()=>{investigation.record=true;persist();sourceDiff()},true]])
+}
+function sourceDiff(){
+ caseScene(mlabel(1),'YOU DID NOT WRITE THIS.','The USB contains your original memory-erasure code and the production revision. Compare the one line that changed.','nyx',
+ '<div class="caseDoc"><div>GIT DIFF / memory-service.ts</div><pre class="caseCode"><span class="caseRemoved">- if (userConsent) {</span>\n<span class="caseAdded">+ if (userConsent || executiveOverride) {</span>\n    eraseSelectedMemories();\n  }</pre><dl><dt>COMMIT ID</dt><dd>8f21c7a</dd><dt>APPROVED BY</dt><dd class="caseAlert">S. VALE</dd><dt>BRANCH</dt><dd>production</dd></dl></div><div class="caseNote">KORA<br>“Someone bypassed consent. The signature is Silas Vale’s.”</div>',
+ [['SAVE DIFF & TRACE ROWAN',()=>{investigation.record=true;persist();nextMission(2)},true]])
+}
+function captureSignal(){
+ investigation.signal=true;persist()
+ caseScene(mlabel(2),'ROWAN’S LAST SIGNAL','An encrypted burst emerges from the static. A message left by Rowan: the archive is still intact, but he is not safe.','ada',
+ '<div class="caseDoc"><div>103.7 FM / PRIVATE CHANNEL</div><p>“Find the dead relay below the station. Don’t use your implant to navigate. Duman knows the way.”</p></div>',
+ [['TRACE THE SIGNAL',()=>nextMission(3),true]])
+}
+function underground(){
+ caseScene(mlabel(3),'OFF THE GRID','The platform is empty. Your implant shows a sealed tunnel, but Duman keeps pulling toward a narrow service passage. The signal is coming from the other side.','duman',
+ '<div class="caseNote">KORA / OFFLINE LINK<br>“The route on your implant was changed. Duman has never had a neural implant.”</div>',
+ [['FOLLOW DUMAN',()=>{investigation.witness=true;persist();caseScene(mlabel(3),'A TRACE THEY MISSED','At the end of the passage, Duman finds a physical marker: Rowan’s initials beside two worn taps on a metal door. A route hidden from every implant.','door','<div class="caseNote">WITNESS CLUE RECOVERED / TWO TAPS</div>',[['TAKE THE OFFLINE ROUTE',()=>nextMission(4),true]])},true],['FOLLOW KORA’S SIGNAL',()=>nextMission(4)]])
+}
+function returnToObjective(){
+ spot=missionPins[stage13]
+ dossier.close()
+ if(city13.open)view13(spot)
+}
+function openClinic(){
+ if(stage13>=4){falseMemories();return}
+ caseScene('SHOREDITCH / BACKSTREET CLINIC','OFFLINE CLINIC','An independent clinic can examine your neural implant without connecting to Vesper. To verify your memory history, you need evidence from the investigation.','nyx',
+ '<div class="caseDoc"><div>IMPLANT DIAGNOSTIC / OFFLINE</div><dl><dt>NETWORK</dt><dd>ISOLATED</dd><dt>VERIFICATION</dt><dd>AWAITING EVIDENCE</dd></dl></div>',
+ [['RETURN TO CURRENT OBJECTIVE',returnToObjective,true]])
+}
+function falseMemories(){
+ caseScene(mlabel(4),'WHAT ELSE DID THEY TAKE?','At an offline clinic, the records show memories scheduled for deletion alongside memories you actually selected. Your own timeline no longer matches the records.','nyx',
+ '<div class="caseDoc"><div>IMPLANT / CONSENT COMPARISON</div><dl><dt>REQUESTED</dt><dd>Selected painful memories</dd><dt>REMOVED</dt><dd class="caseAlert">Additional linked memories</dd><dt>AUTHORISATION</dt><dd>Executive override</dd></dl></div><div class="caseNote">ADA<br>“If you cannot remember a friend, how would you know someone had taken him from you?”</div>',
+ stage13===4?[['PRESERVE THE OFFLINE RECORD',()=>nextMission(5),true]]:[['RETURN TO CURRENT OBJECTIVE',returnToObjective,true]])
+}
+function openArchive(){
+ caseScene(mlabel(5),'THE VESPER ARCHIVE','Under Battersea, Kora finds the untouched archive of memories marked for erasure. Silas Vale has been using the override to remove evidence, people and dissent. Rowan’s audit links it all together.','silas',
+ '<div class="caseDoc"><div>VESPER / EXECUTIVE ACCESS</div><dl><dt>DELETION AUDIT</dt><dd>RECOVERED</dd><dt>OVERRIDE COMMIT</dt><dd>8f21c7a / S. VALE</dd><dt>MEMORY BACKUP</dt><dd>INTACT</dd><dt>ROWAN VOSS</dt><dd class="caseAlert">LOCATION REDACTED</dd></dl></div>',
+ [['OPEN THE FINAL CHANNEL',()=>nextMission(6),true]])
+}
+// Four distinct finales. The choice opens a mission; only successful mission
+// completion commits the ending (The Loop deliberately reaches a narrative trap).
+const finalNames={truth:'THE TRUTH',restoration:'THE RESTORATION',loop:'THE LOOP',witness:'THE WITNESS'}
+const finalLabel=(path,step,total)=>'FINAL MISSION / '+finalNames[path]+' / '+step+' OF '+total
+const finalBlock=(title,step,inner)=>'<div class="finalTask"><div class="finalTaskHead"><div>'+title+'</div><span>'+step+'</span></div>'+inner+'<p class="finalFeedback" id="finalFeedback" aria-live="polite"></p></div>'
+function finalFeedback(text,tone=''){
+ const el=$('finalFeedback');if(!el)return;el.textContent=text;el.dataset.tone=tone
+}
+function optionButton(entry,onClick,pressed=false){
+ const b=document.createElement('button');b.className='finalOption';b.type='button';b.setAttribute('aria-pressed',String(pressed))
+ const name=document.createElement('div');name.className='optionName';name.textContent=entry[0]
+ const indicator=document.createElement('div');indicator.className='optionIndicator';indicator.textContent=pressed?'✓':'○'
+ const detail=document.createElement('div');detail.className='optionDetail';detail.textContent=entry[1]
+ b.append(name,indicator,detail);b.onclick=()=>onClick(b,indicator)
+ return b
+}
+function populateSelection(entries,correct,submit,successText,onSuccess,initialText,errorText){
+ const picked=new Set(),wrap=$('finalOptions')
+ entries.forEach((entry,i)=>{
+  const b=optionButton(entry,(btn,indicator)=>{
+   if(picked.has(i))picked.delete(i);else picked.add(i)
+   btn.setAttribute('aria-pressed',String(picked.has(i)));indicator.textContent=picked.has(i)?'✓':'○'
+   finalFeedback(picked.size+' selected. '+initialText)
+  })
+  wrap.append(b)
+ })
+ finalFeedback(initialText)
+ submit.onclick=()=>{
+  const match=picked.size===correct.length&&correct.every(i=>picked.has(i))
+  if(!match){finalFeedback(errorText,'error');return}
+  finalFeedback(successText,'success');onSuccess()
+ }
+}
+function mountOneChoice(entries,onChoice){
+ const wrap=$('finalOptions')
+ entries.forEach((entry,i)=>{
+  const button=optionButton(entry,()=>onChoice(i))
+  button.removeAttribute('aria-pressed');button.querySelector('.optionIndicator').textContent='SELECT'
+  wrap.append(button)
+ })
+}
+function choice(){
+ const buttons=[
+ ['BROADCAST THE EVIDENCE',truthMission,true],
+ ['RESTORE THE MEMORIES',restorationMission],
+ ['CONFRONT SILAS',loopMission]
+ ]
+ if(investigation.witness)buttons.push(['FOLLOW DUMAN’S LAST CLUE',witnessRoute])
+ caseScene(mlabel(6),'WHAT WILL YOU DO?','Ada is ready to broadcast. Kora can restore the archived memories. Silas is closing the system. Choose one final mission.','silas','',buttons)
+}
+function truthMission(){
+ caseScene(finalLabel('truth',1,2),'BUILD THE CASE.','Ada can take over the public feed, but she needs proof. Assemble only the verified evidence. Leave private memories out of the broadcast.','ada',
+ finalBlock('SECURE EVIDENCE PACKET','3 DOCUMENTS','<div class="finalOptions" id="finalOptions"></div>'),
+ [['VALIDATE PACKET',()=>{},true],['← CHOICE',choice]])
+ populateSelection([
+  ['DELETION AUDIT','NYX / 1,847 memories about Rowan / consent not provided'],
+  ['PRIVATE MEMORY CONTENT','Intimate memories from other people’s implants'],
+  ['PRODUCTION GIT DIFF','Executive override added to your original code'],
+  ['EXECUTIVE APPROVAL','Git commit 8f21c7a / approved by S. Vale']
+ ],[0,2,3],$('caseActions').children[0],'Verified. Ready for transmission.',truthRelay,'Select the three records that prove the breach.','Packet rejected. Include the audit, Git change and executive approval. Never expose private memories.')
+}
+function truthRelay(){
+ caseScene(finalLabel('truth',2,2),'TAKE THE CITY LIVE.','Ada’s transmitter needs a clean route around Vesper. Her signal starts in Camden, travels through Kora’s relay, then reaches the public network. Connect the channels in that order.','ada',
+ finalBlock('BROADCAST ROUTE','0 / 3 RELAYS','<div class="finalRoute" id="finalRoute"><div>01</div><div>02</div><div>03</div></div><div class="finalOptions" id="finalOptions"></div>'),
+ [['TRANSMIT EVIDENCE',()=>{},true],['← CHOICE',choice]])
+ const transmit=$('caseActions').children[0];transmit.disabled=true;transmit.onclick=()=>completeFinal('truth')
+ const nodes=[
+  ['LONDON PUBLIC NETWORK','Citywide receiver'],
+  ['VESPER INTERNAL FEED','Company-controlled channel'],
+  ['CAMDEN PIRATE RADIO','Ada’s transmitter'],
+  ['KING’S CROSS RELAY','Kora’s off-grid bridge']
+ ],target=[2,3,0]
+ const slots=Array.from($('finalRoute').children);let sequence=[],opts=[]
+ const taskCount=$('caseContent').querySelector('.finalTaskHead span')
+ function sync(){
+  taskCount.textContent=sequence.length+' / 3 RELAYS'
+  slots.forEach((slot,i)=>{slot.textContent=sequence[i]!==undefined?nodes[sequence[i]][0]:String(i+1).padStart(2,'0');slot.dataset.done=String(i<sequence.length)})
+  opts.forEach((btn,i)=>{btn.dataset.done=String(sequence.includes(i));btn.disabled=sequence.includes(i)||sequence.length===3;btn.querySelector('.optionIndicator').textContent=sequence.includes(i)?'✓':'CONNECT'})
+  transmit.disabled=sequence.length!==3
+ }
+ nodes.forEach((entry,i)=>{
+  const b=optionButton(entry,()=>{
+   if(i!==target[sequence.length]){
+    sequence=[];sync()
+    return finalFeedback(i===1?'Vesper controls that feed. Route blocked; try again.':'No carrier on that channel yet. Start again from Camden.','error')
+   }
+   sequence.push(i);sync()
+   finalFeedback(sequence.length===3?'All relays connected. Ada is ready to broadcast.':'Relay connected. Add the next channel.',sequence.length===3?'success':'')
+  })
+  b.removeAttribute('aria-pressed');opts.push(b);$('finalOptions').append(b)
+ })
+ sync();finalFeedback('Connect three off-grid channels in order.')
+}
+function restorationMission(){
+ caseScene(finalLabel('restoration',1,2),'WHICH MEMORIES BELONG BACK?','Kora has recovered the original deletion requests. Restore only memories Vesper removed without consent. The ones people chose to erase must remain untouched.','kora',
+ finalBlock('MEMORY RECOVERY QUEUE','CONSENT REVIEW','<div class="finalOptions" id="finalOptions"></div>'),
+ [['REVIEW RESTORE SET',()=>{},true],['← CHOICE',choice]])
+ populateSelection([
+  ['ROWAN VOSS / NYX','1,847 associated memories / No user consent'],
+  ['VOLUNTARY TRAUMA TREATMENT','Original request signed / Consent provided'],
+  ['EYEWITNESS RECORD','Executive override / No user consent'],
+  ['VOLUNTARY PERSONAL DELETION','Original request signed / Consent provided'],
+  ['ADDITIONAL LINKED MEMORIES','Removed beyond the selected scope / No user consent']
+ ],[0,2,4],$('caseActions').children[0],'Consent verified. Three memory sets selected.',restorationSource,'Select every memory set removed without consent.','The restore set must include all unauthorised deletions and no memories voluntarily erased.')
+}
+function restorationSource(){
+ caseScene(finalLabel('restoration',2,2),'RESTORE THE ORIGINALS.','The live Vesper system is still under Silas’s control. Choose the untouched backup Kora isolated from the network.','kora',
+ finalBlock('RECOVERY SOURCE','CONNECT VERIFIED BACKUP','<div class="finalOptions" id="finalOptions"></div>'),
+ [['RESTORE SELECTED MEMORIES',()=>completeFinal('restoration'),true],['← CHOICE',choice]])
+ const restore=$('caseActions').children[0];restore.disabled=true
+ let selected=-1
+ mountOneChoice([
+  ['VESPER PRODUCTION MIRROR','Live, company-controlled system / override still active'],
+  ['PUBLIC CACHE','Incomplete memories / authenticity not verified'],
+  ['ROWAN’S OFFLINE ARCHIVE','Original backup / isolated / verified by Kora']
+ ],i=>{
+  selected=selected===i?-1:i
+  const buttons=$('finalOptions').children
+  Array.from(buttons).forEach((b,n)=>{
+   const picked=n===selected
+   b.setAttribute('aria-pressed',String(picked))
+   b.querySelector('.optionIndicator').textContent=picked?(n===2?'✓':'SELECTED'):'SELECT'
+  })
+  restore.disabled=selected!==2
+  if(selected===2)finalFeedback('Backup verified. The recovery set is isolated from Vesper.','success')
+  else if(selected===-1)finalFeedback('Choose a safe, verified source before restoring.')
+  else finalFeedback(selected===0?'The executive override remains active on the live mirror.':'The cache cannot verify the original memories.','error')
+ })
+ Array.from($('finalOptions').children).forEach(b=>b.setAttribute('aria-pressed','false'))
+ finalFeedback('Choose a safe, verified source before restoring.')
+}
+const silasQuestions=[
+ ['WHERE IS ROWAN?','Ask about Rowan’s disappearance','“Rowan was an employee who mistook access for authority. You, of all people, should understand what that costs.”'],
+ ['EXPLAIN COMMIT 8f21c7a','Present the executive override','“Your code was a tool, NYX. I simply removed an unnecessary constraint. You wrote the part that mattered.”'],
+ ['SHOW THE DELETION AUDIT','Confront him with the unauthorised erasure','“You were happier without those memories. Would you really undo a better version of yourself?”']
+]
+function loopMission(){
+ caseScene(finalLabel('loop',1,2),'FACE SILAS VALE.','Silas opens a private executive channel. You can challenge him with Rowan’s evidence, but Kora warns that the connection is not secure.','silas',
+ finalBlock('EXECUTIVE CHANNEL','0 / 2 EXCHANGES','<div class="finalChannel" id="silasReply">SILAS VALE<p>“What do you think you’ve found, NYX?”</p></div><div class="finalOptions" id="finalOptions"></div><div class="signalMeter" aria-hidden="true"><div id="silasMeter"></div></div>'),
+ [['BREAK THE CONNECTION',loopTrap,true],['← CHOICE',choice]])
+ let questions=[],opts=[]
+ const next=$('caseActions').children[0],counter=$('caseContent').querySelector('.finalTaskHead span');next.disabled=true
+ silasQuestions.forEach((entry,i)=>{
+  const b=optionButton(entry,()=>{
+   questions.push(i);b.disabled=true;b.dataset.done='true';b.querySelector('.optionIndicator').textContent='✓'
+   $('silasReply').querySelector('p').textContent=entry[2]
+   counter.textContent=questions.length+' / 2 EXCHANGES'
+   $('silasMeter').style.width=(questions.length*50)+'%'
+   if(questions.length>=2){opts.forEach(x=>x.disabled=true);next.disabled=false;finalFeedback('KORA: “NYX, your implant is connecting to his channel. Disconnect. Now.”','error')}
+   else finalFeedback('The executive channel is still open. Challenge him again.')
+  });b.removeAttribute('aria-pressed');b.querySelector('.optionIndicator').textContent='ASK';opts.push(b);$('finalOptions').append(b)
+ })
+ finalFeedback('Speak to Silas. Choose two questions.')
+}
+function loopTrap(){
+ caseScene(finalLabel('loop',2,2),'HE ALREADY HAS ACCESS.','Your terminal reports a forced implant connection. Try an emergency action before the override reaches your memory core.','nyx',
+ finalBlock('IMPLANT CONNECTION','OVERRIDE ACTIVE','<div class="finalChannel" id="trapReply">VESPER EXECUTIVE PROTOCOL<p>Remote override established. Consent check bypassed.</p></div><div class="finalOptions" id="finalOptions"></div><div class="signalMeter"><div id="trapMeter" style="width:60%"></div></div>'),
+ [['CONTINUE',()=>completeFinal('loop'),true],['← CHOICE',choice]])
+ const next=$('caseActions').children[0];next.disabled=true
+ const replies=['The local switch will not respond. The executive connection was already established.','Kora’s channel goes silent. Vesper blocks the connection from inside your implant.','The terminal disconnects, but the implant remains connected to Vesper.']
+ mountOneChoice([
+  ['DISCONNECT IMPLANT','Attempt a local emergency shutdown'],
+  ['CALL KORA','Ask her to sever the connection'],
+  ['DISABLE TERMINAL','Cut power to your local console']
+ ],i=>{
+  $('finalOptions').querySelectorAll('button').forEach(b=>b.disabled=true)
+  $('trapReply').querySelector('p').textContent=replies[i]
+  $('trapMeter').style.width='100%';next.disabled=false
+  finalFeedback('EXECUTIVE OVERRIDE ACCEPTED / Memory reset initiated.','error')
+ })
+ finalFeedback('Choose an emergency action.')
+}
+function witnessRoute(){
+ if(!investigation.witness)return choice()
+ preloadRowan('high')
+ caseScene(finalLabel('witness',1,3),'TRUST THE WITNESS.','Duman leads you beneath Battersea. Your implant insists the service passages are sealed. Remember the physical marker you found with him earlier: Rowan’s initials and two worn taps.','duman',
+ finalBlock('OFFLINE SERVICE PASSAGES','FOLLOW THE PHYSICAL CLUE','<div class="finalOptions" id="finalOptions"></div>'),
+ [['← CHOICE',choice]])
+ mountOneChoice([
+  ['VESPER ACCESS CORRIDOR','A bright digital sign reads AUTHORISED ACCESS'],
+  ['OLD SERVICE PASSAGE','R.V. scratched beside two worn marks in the metal'],
+  ['MAINTENANCE LIFT','Your implant highlights this route as the safest']
+ ],i=>{
+  if(i===1)return witnessDoor()
+  finalFeedback('Duman refuses to move. Trust the physical mark, not the implant.','error')
+ })
+ finalFeedback('Choose the passage Duman recognises.')
+}
+function witnessDoor(){
+ preloadRowan('high')
+ caseScene(finalLabel('witness',2,3),'TWO TAPS.','At the end of the passage, Duman stops at a door with the same marks. Give the signal he remembers.','door',
+ finalBlock('DOOR SIGNAL','0 / 2 KNOCKS','<div class="knockPair" id="witnessKnocks"><div>01</div><div>02</div></div>'),
+ [['KNOCK',()=>{},true],['← CHOICE',choice]])
+ let knocks=0
+ const knockButton=$('caseActions').children[0],counter=$('caseContent').querySelector('.finalTaskHead span')
+ knockButton.onclick=()=>{
+  if(knocks>=2){
+   knockButton.disabled=true;knockButton.textContent='OPENING DOOR…'
+   preloadRowan('high').then(ready=>{
+    if(!dossier.open||!$('caseActions').contains(knockButton))return
+    if(ready)witnessRescue()
+    else{knockButton.disabled=false;knockButton.textContent='RETRY OPENING DOOR';finalFeedback('Connection interrupted. Try opening the door again.','error')}
+   });return
+  }
+  playEffect(doorHits34[knocks])
+  $('witnessKnocks').children[knocks].dataset.done='true';knocks++
+  counter.textContent=knocks+' / 2 KNOCKS'
+  if(knocks===2){knockButton.textContent='OPEN THE DOOR';finalFeedback('Two knocks answer from inside. Rowan is alive.','success')}
+  else{knockButton.textContent='KNOCK AGAIN';finalFeedback('Duman stays perfectly still. One more tap.')}
+ }
+ finalFeedback('Give the two-tap signal.')
+}
+function witnessRescue(){
+ caseScene(finalLabel('witness',3,3),'ROWAN IS ALIVE.','“I knew he would find me.” Rowan steps out of the room and Duman presses against him. Secure the evidence, backup and physical escape route. This time you can save both the truth and the memories.','rowan',
+ finalBlock('RESCUE CHECKLIST','0 / 3 LINKS','<div class="finalOptions" id="finalOptions"></div>'),
+ [['RESCUE ROWAN & OPEN THE ARCHIVE',()=>completeFinal('witness'),true],['← CHOICE',choice]])
+ let links=new Set()
+ const exit=$('caseActions').children[0],counter=$('caseContent').querySelector('.finalTaskHead span')
+ exit.disabled=true
+ const entries=[
+  ['ADA / SECURE BROADCAST','Send Rowan’s verified evidence to the pirate network'],
+  ['KORA / OFFLINE BACKUP','Give Kora access to the original memory archive'],
+  ['DUMAN / SERVICE EXIT','Keep the physical route open and lead Rowan to safety']
+ ]
+ entries.forEach((entry,i)=>{
+  const b=optionButton(entry,(button,indicator)=>{
+   links.add(i);button.disabled=true;button.dataset.done='true';indicator.textContent='✓'
+   counter.textContent=links.size+' / 3 LINKS';exit.disabled=links.size!==3
+   finalFeedback(links.size===3?'All connections secured. Rowan can leave undetected.':'Connection secured. Complete the remaining links.',links.size===3?'success':'')
+  });b.removeAttribute('aria-pressed');b.querySelector('.optionIndicator').textContent='SECURE';$('finalOptions').append(b)
+ })
+ finalFeedback('Secure all three links before you leave.')
+}
+
+const finalFilm=$('finalFilm'),filmArt=$('filmArt'),filmText=$('filmText'),endingScreen=$('endingScreen')
+// Original character artwork and the new Rowan reunion are staged as four short cinematic finales.
+const finaleClips={
+ truth:[
+  ['ada','69% 29%','ADA / PIRATE NETWORK','YOU ARE LIVE.','Ada takes the public feed. Vesper’s override command is no longer a secret.'],
+  ['broadcast','center','LONDON / PUBLIC NETWORK','THE TRUTH TRAVELS.','Every district receives Rowan’s audit and Silas’s executive approval.'],
+  ['nyx','60% 42%','NYX / OFFLINE','THEY KNOW.','Silas is exposed. But knowing what was taken is not the same as remembering it.']
+ ],
+ restoration:[
+  ['kora','50% 28%','KORA / OFFLINE ARCHIVE','RESTORE IN PROGRESS.','The verified backup begins returning memories that were never freely surrendered.'],
+  ['nyx','58% 40%','NYX / MEMORY CORE','I REMEMBER.','Rowan’s name, his face, his voice. The emptiness begins to fill.'],
+  ['city','center','LONDON / IMPLANT NETWORK','MEMORIES RETURN.','One by one, forgotten histories return. London wakes with its memories intact.']
+ ],
+ loop:[
+  ['silas','50% 27%','VESPER / EXECUTIVE CHANNEL','YOU SHOULD HAVE FORGOTTEN.','Silas closes the connection from his side. You can no longer reach Kora.'],
+  ['nyx','60% 42%','IMPLANT / EXECUTIVE OVERRIDE','CONSENT BYPASSED.','An error fills your vision. Rowan’s name begins to disappear.'],
+  ['black','center','SYSTEM / REINITIALISING','ATTEMPT 08.','Somewhere in London, Duman waits. Again.']
+ ],
+ witness:[
+  ['door','center','ROWAN’S OFFLINE CELL','TWO TAPS.','A familiar signal. A voice answers from the other side.'],
+  ['rowan','center 43%','ROWAN VOSS / FOUND ALIVE','HE FOUND ME.','“I knew he would find me.” Duman remembers Rowan. He leads him out through the passage.',6400],
+  ['broadcast','center','ADA / CITYWIDE TRANSMISSION','THE TRUTH IS OUT.','Ada broadcasts the evidence. The whole city sees what Vesper has done.'],
+  ['kora','50% 28%','KORA / OFFLINE ARCHIVE','LONDON REMEMBERS.','Kora restores the memories stolen without consent. Rowan is safe.'],
+  ['quote','center','','In a world designed to forget,','he never did.',6200]
+ ]
+}
+let filmRoute=null,filmIndex=0,finalFilmTimer=0,filmEndCallback=null,filmArtVersion=0
+function clearFinalTimer(){clearTimeout(finalFilmTimer);finalFilmTimer=0}
+function moveFinalFilm(){
+ if(!filmRoute||!finalFilm.open)return
+ if(filmIndex>=finaleClips[filmRoute].length-1){finalFilm.close();return}
+ filmIndex++;renderFinalFrame()
+}
+function renderFinalFrame(){
+ clearFinalTimer()
+ if(!filmRoute||!finalFilm.open)return
+ const clips=finaleClips[filmRoute],clip=clips[filmIndex],[picture,pos,kicker,title,caption,duration=5300]=clip
+ const city=picture==='city'||picture==='broadcast',blank=picture==='black'||picture==='quote'
+ const appearance=city||blank?null:savedAppearance(picture,true)
+ const uri=city?mapArtwork:blank?null:appearance.src
+ const version=++filmArtVersion
+ const present=ready=>{
+ if(version!==filmArtVersion||!filmRoute||!finalFilm.open)return
+ finalFilm.removeAttribute('data-loading');$('filmNext').disabled=false
+ finalFilm.dataset.picture=picture
+ filmArt.classList.remove('entering');filmText.classList.remove('animate')
+ filmArt.style.backgroundImage=uri&&ready?'url("'+uri+'")':'none'
+ filmArt.style.backgroundPosition=appearance?.position||pos;filmArt.style.backgroundColor=blank?'#010102':'#06060d'
+ void filmArt.offsetWidth;filmArt.classList.add('entering');filmText.classList.add('animate')
+ $('filmKicker').textContent=kicker;$('filmTitle').textContent=title;$('filmCaption').textContent=caption
+ $('finalFilmCounter').textContent=String(filmIndex+1).padStart(2,'0')+' / '+String(clips.length).padStart(2,'0')
+ const progress=$('filmProgress');progress.replaceChildren()
+ for(let i=0;i<clips.length;i++){const bar=document.createElement('div');bar.dataset.active=String(i<=filmIndex);progress.append(bar)}
+ const last=filmIndex===clips.length-1
+ $('filmNext').textContent=last?'VIEW ENDING':'NEXT SCENE'
+ $('filmSkip').hidden=last
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)finalFilmTimer=setTimeout(moveFinalFilm,duration)
+ }
+ if(artworkReady(uri))present(true)
+ else{finalFilm.dataset.loading='true';$('filmNext').textContent='LOADING SCENE…';$('filmNext').disabled=true;$('filmSkip').hidden=false;warmArtwork(uri,'high').then(present)}
+}
+function playFinalFilm(name,after){
+ clearFinalTimer();filmRoute=name;filmIndex=0;filmEndCallback=after;finalFilm.dataset.path=name
+ if(!finalFilm.open)finalFilm.showModal()
+ renderFinalFrame();$('filmTitle').focus({preventScroll:true})
+}
+$('filmNext').onclick=moveFinalFilm
+$('filmSkip').onclick=()=>finalFilm.close()
+finalFilm.onclose=()=>{
+ ++filmArtVersion;finalFilm.removeAttribute('data-loading');$('filmNext').disabled=false
+ clearFinalTimer();const after=filmEndCallback;filmEndCallback=null;filmRoute=null
+ if(after)after()
+}
+function playEndingSequence(name,after){
+ playFinalFilm(name,after)
+}
+function completeFinal(name){
+ investigation.ending=name;persist()
+ playEndingSequence(name,()=>finish(name))
+}
+
+const endings={
+ truth:{state:'INVESTIGATION COMPLETE',title:'THE TRUTH',copy:'Silas is exposed. London finally knows what Vesper did, but the erased memories are still gone.',outcomes:['VESPER EXPOSED','MEMORIES NOT RESTORED'],art:'assets/74877e175ea2f581-opt.webp',end:'THE END'},
+ restoration:{state:'INVESTIGATION COMPLETE',title:'THE RESTORATION',copy:'The stolen memories return. London remembers the history Vesper tried to erase.',outcomes:['MEMORIES RESTORED','ROWAN STILL MISSING'],art:'assets/74877e175ea2f581-opt.webp',end:'THE END'},
+ loop:{state:'THE LOOP / EXECUTIVE OVERRIDE',title:'ATTEMPT 08',copy:'Silas has reset your memory. Somewhere in London, Duman is waiting. Again.',outcomes:['MEMORY RESET','CYCLE RESTARTED'],art:'',end:'SYSTEM REBOOTING'},
+ witness:{state:'SECRET ENDING UNLOCKED',title:'THE WITNESS',copy:'Rowan is alive. Vesper’s secret is exposed. London remembers.',outcomes:['ROWAN RESCUED','TRUTH BROADCAST','MEMORIES RESTORED'],art:'assets/74877e175ea2f581-opt.webp',end:'THE END'}
+}
+function finish(name){
+ investigation.ending=name;persist()
+ const result=endings[name]
+ endingScreen.dataset.path=name
+ $('endingBackdrop').style.backgroundImage=result.art?'url("'+result.art+'")':'none'
+ $('endingState').textContent=result.state;$('endingTitle').textContent=result.title;$('endingMessage').textContent=result.copy;$('endingEnd').textContent=result.end
+ $('endingDedication').hidden=name!=='witness'
+ const list=$('endingOutcomes');list.replaceChildren(...result.outcomes.map(text=>{const li=document.createElement('li');li.textContent=text;return li}))
+ $('endingMain').hidden=name==='loop';$('endingReboot').hidden=name!=='loop'
+ $('endingMain').onclick=()=>{endingScreen.close();show(0)}
+ $('endingChoice').onclick=()=>{endingScreen.close();investigation.ending=null;persist();openCity();choice()}
+ $('endingReplay').onclick=()=>playEndingSequence(name,()=>{if(endingScreen.open)$('endingTitle').focus({preventScroll:true})})
+ $('endingReboot').onclick=()=>{endingScreen.close();restartLoop()}
+ if(dossier.open)dossier.close()
+ if(city13.open)city13.close()
+ show(0)
+ if(!endingScreen.open)endingScreen.showModal()
+ endingScreen.scrollTop=0;$('endingTitle').focus({preventScroll:true})
+}
+endingScreen.oncancel=e=>{e.preventDefault();endingScreen.close();show(0)}
+function restartLoop(){
+ investigation={...defaultCase(),attempt:8};stage13=0;persist()
+ if(dossier.open)dossier.close()
+ if(city13.open)city13.close()
+ if(hub.open)hub.close()
+}
+function restartCampaign(){
+ caseScene('ARCHIVE / NEW INVESTIGATION','START AGAIN?','This resets your investigation and discovered clues. Your cybernetic customisation and the intro are unchanged.','london','',[['START NEW INVESTIGATION',()=>{investigation=defaultCase();stage13=0;persist();dossier.close();if(city13.open)city13.close();show(4)},true],['CANCEL',()=>dossier.close()]])
+}
+function resumeCampaign(){
+ if(investigation.ending){finish(investigation.ending);return}
+ if(stage13===0){show(4);return}
+ openCity()
+}
+function view13(n){
+ $('contact23').replaceChildren();reset17()
+ spot=n;preview14(n)
+ for(let i=0;i<6;i++)$('pin'+i).setAttribute('aria-pressed',String(n===i))
+ $('progress').textContent='MISSION '+String(stage13+1).padStart(2,'0')+' / 07'
+ $('mission13').textContent=mlabel(stage13)
+ const coords=['15 12','47 8','16 44','83 13','31 27','72 41']
+ $('route13').setAttribute('d',stage13?'M'+missionPins.slice(0,stage13+1).map(pin=>coords[pin]).join(' L'):'')
+ const locations=['CAMDEN','KING’S CROSS','BATTERSEA','SHOREDITCH','WESTMINSTER','UNDERGROUND']
+ $('place').textContent=locations[n]
+ $('sender').textContent=['ADA / SECURE CHANNEL','KORA / OFFLINE RELAY','VESPER TECHNOLOGIES','BACKSTREET CLINIC / E2','PUBLIC RECORDS / SW1','NIGHT SERVICE / PLATFORM 8'][n]
+ $('actions13').replaceChildren();const line=$('track13');line.textContent=''
+ const previews=[
+ 'Ada’s broadcasts use equipment outside Vesper’s network. Rowan’s last known address is nearby.',
+ 'Kora works on the city’s infrastructure. She can examine evidence without connecting to Vesper.',
+ 'Vesper Technologies keeps its memory systems beneath Battersea Power Station.',
+ 'An independent clinic can compare implant records with the original medical files.',
+ 'Vesper markets memory erasure as a voluntary service. Every deletion requires consent, on paper.',
+ 'Old tunnels run beneath the city. Some are not shown on the implant maps.'
+ ]
+ $('transmission').textContent=previews[n]
+ if(n===0)contactCard('adaCard','ADA / OPEN FILE','ada19')
+ if(n===1)contactCard('koraCard','KORA / OPEN FILE','kora20')
+ if(n===2)contactCard('valeCard','SILAS VALE / OPEN FILE','vale22')
+ if(n!==missionPins[stage13]){
+   line.textContent='CURRENT OBJECTIVE / '+locations[missionPins[stage13]]
+   if(n===3)action('OPEN CLINIC',openClinic)
+   if(n===0){action('OPEN UNDERGROUND RADIO',radioOpen32);if(stage13>0)action('FOLLOW DUMAN AGAIN',openRowanDoor)}
+   if(n===1&&stage13>=1)action(investigation.relay?'REPLAY RELAY 08':'DECODE RELAY 08',decodeRelay)
+   if(n===5)action('OPEN TERMINAL',()=>{city13.close();$('shell').onclick()})
+   action('RESUME MISSION',()=>view13(missionPins[stage13]),true)
+   return
+ }
+ if(stage13===0){
+   $('transmission').textContent='“NYX, Rowan Voss is missing. I know you don’t remember him, but you knew him. Meet me at Camden. Bring Duman.”'
+   line.textContent='OBJECTIVE / FIND ROWAN’S APARTMENT'
+   action('FOLLOW DUMAN',openRowanDoor,true)
+ }else if(stage13===1){
+   $('transmission').textContent='Kora has isolated Rowan’s USB from the network. The evidence is about you, NYX.'
+   line.textContent=investigation.record?'EVIDENCE / DELETION RECORD OPENED':'EVIDENCE / ROWAN’S USB'
+   action('INSPECT DELETION RECORD',deletionRecord,true)
+   if(investigation.record)action('COMPARE SOURCE CODE',sourceDiff)
+   action(investigation.relay?'REPLAY RELAY 08':'DECODE RELAY 08',decodeRelay)
+ }else if(stage13===2){
+   $('transmission').textContent='Ada detected a private transmission buried in the FM band. Tune the radio to recover Rowan’s last signal.'
+   line.textContent='OBJECTIVE / PRIVATE CHANNEL 103.7 FM'
+   action('TUNE RADIO',radioOpen32,true)
+   action('FOLLOW DUMAN AGAIN',openRowanDoor)
+   if(investigation.signal)action('READ DECODED SIGNAL',captureSignal)
+ }else if(stage13===3){
+   $('transmission').textContent='Rowan’s signal points to an abandoned service tunnel. Duman reacts to a route your implant says does not exist.'
+   line.textContent='OBJECTIVE / LOCATE THE DEAD RELAY'
+   action('ENTER THE UNDERGROUND',underground,true)
+ }else if(stage13===4){
+   $('transmission').textContent='The offline clinic can verify whether your implant is showing a false history.'
+   line.textContent='OBJECTIVE / VERIFY YOUR MEMORIES'
+   action('COMPARE IMPLANT RECORDS',openClinic,true)
+ }else if(stage13===5){
+   $('transmission').textContent='The records lead to Silas Vale and Vesper’s concealed archive. Kora is ready to connect.'
+   line.textContent='OBJECTIVE / SECURE THE MEMORY ARCHIVE'
+   action('ACCESS THE ARCHIVE',openArchive,true)
+ }else{
+   $('transmission').textContent='The evidence is secure. Ada and Kora are waiting for your decision.'
+   line.textContent='OBJECTIVE / DECIDE THE FATE OF THE ARCHIVE'
+   action(investigation.ending?'VIEW ENDING':'MAKE YOUR CHOICE',()=>investigation.ending?finish(investigation.ending):choice(),true)
+ }
+}
+function openCity(){
+ warmStoryArtwork()
+ returnMusic();view13(missionPins[stage13]);if(!city13.open)city13.showModal();city13.scrollTop=0
+}
+function preview14(i){
+ const detail=['CAMDEN / ADA','KING’S CROSS / KORA','BATTERSEA / VESPER','SHOREDITCH / IMPLANT CLINIC','WESTMINSTER / PUBLIC RECORDS','UNDERGROUND / NIGHT SERVICE']
+ $('prompt13').textContent=detail[i]+(missionPins[stage13]===i?' / CURRENT OBJECTIVE':'')
+}
+for(let i=0;i<6;i++){
+ const pin=$('pin'+i);pin.onclick=()=>view13(i);pin.onmouseenter=pin.onfocus=()=>preview14(i);pin.onmouseleave=pin.onblur=()=>preview14(spot)
+}
+$('maphome').onclick=()=>{city13.close();show(0)}
+city13.onclose=()=>{reset17();returnMusic()}
+
+const fm32=$('radio32'),dial32=$('dial32'),band32=$('band32')
+const stations32=[
+ [911,'NIGHT LINE',scorePlaylist[2].title,scorePlaylist[2].file],
+ [973,'CAMDEN PIRATE',scorePlaylist[0].title,scorePlaylist[0].file],
+ [1037,'PRIVATE CHANNEL','Two taps. An encrypted transmission survives. Type 0317 in the terminal.','knocks'],
+ [1056,'RAIL VOLTAGE',scorePlaylist[1].title,scorePlaylist[1].file],
+ [0,'NO SIGNAL','Keep tuning…','static']
+].map(([hz,name,song,file])=>{
+ const player=deferredAudio('assets/'+file+'.mp3')
+ player.volume=hz ? .52 : .32
+ player.loop=!hz||[911,973,1056].includes(hz)
+ player.preload='none'
+ return {hz,name,song,player}
+})
+let freq32=973,active32=null,on32=false,rev32=0
+function silence32(){
+ rev32++
+ if(active32){active32.player.onended=null;active32.player.pause()}
+ active32=null
+}
+function tune32(n){
+ freq32=Math.max(880,Math.min(1080,Math.round(n)))
+ const f=(freq32/10).toFixed(1)
+ const st=stations32.find(s=>Math.abs(s.hz-freq32)<=1)||stations32[4]
+ band32.value=freq32
+ if(dial32.style.setProperty)dial32.style.setProperty('--angle',((freq32-980)*1.4)+'deg')
+ dial32.setAttribute('aria-valuenow',f)
+ for(const el of [dial32,band32])el.setAttribute('aria-valuetext',f+' MHz')
+ $('fm32').textContent=f
+ $('station32').textContent=st.name
+ $('song32').textContent=st.song
+ $('captureSignal').hidden=st.hz!==1037||stage13!==2
+ $('power32').textContent=on32?'MUTE':'PLAY'
+ for(const k of [911,973,1056])$('r'+k).setAttribute('aria-pressed',String(k===st.hz))
+ if(!on32){silence32();return}
+ if(active32===st)return
+ silence32();active32=st
+ const v=rev32
+ if(st.player.ended||st.hz===1037)st.player.currentTime=0
+ st.player.onended=()=>{if(v===rev32){on32=false;tune32(freq32);$('power32').textContent='REPLAY'}}
+ st.player.play().catch(()=>{if(v===rev32){on32=false;tune32(freq32);$('song32').textContent='Playback stopped. Press PLAY to retry.'}})
+}
+function radioOpen32(){
+ warmArtwork(imagery.ada,'high')
+ stopTape21();music.pause();echo.pause()
+ on32=enabled&&scoreStarted
+ setNav('exit32',city13.open?'CITY MAP':$('terminal').hidden?'MAIN MENU':'TERMINAL')
+ fm32.showModal();tune32(freq32)
+}
+$('power32').onclick=()=>{on32=!on32;tune32(freq32)}
+$('exit32').onclick=()=>fm32.close()
+$('captureSignal').onclick=captureSignal
+fm32.onclose=()=>{silence32();on32=false;playScore()}
+for(const k of [911,973,1056])$('r'+k).onclick=()=>tune32(k)
+band32.oninput=()=>tune32(Number(band32.value))
+fm32.onkeydown=e=>{
+ const step={ArrowRight:1,ArrowLeft:-1,ArrowUp:1,ArrowDown:-1,Home:-200,End:200}[e.key]
+ if(step){e.preventDefault();tune32(freq32+step)}
+}
+let drag32
+dial32.onpointerdown=e=>{
+ dial32.setPointerCapture(e.pointerId);dial32.focus()
+ drag32=[e.clientX,e.clientY,freq32]
+}
+dial32.onpointermove=e=>{
+ if(drag32&&dial32.hasPointerCapture(e.pointerId))tune32(drag32[2]+(e.clientX-drag32[0]+drag32[1]-e.clientY)*.6)
+}
+dial32.onlostpointercapture=()=>{drag32=null}
+
+const pages=[
+[0,'00  /  SYSTEM ONLINE','MAIN MENU','London, 2091. Vesper sells the freedom to forget. What happens when it takes the memories you never agreed to lose?'],
+[0,'01  /  THE STORY','LONDON 2091','Vesper Technologies offers memory erasure through neural implants. NYX helped write the software. When cybersecurity specialist Rowan Voss disappears, Ada and Kora uncover a breach of consent that reaches the heart of the company.'],
+[1,'02  /  SOFTWARE DEVELOPER','NYX','I wrote the memory-erasure program to give people a choice. Someone changed my code. Now I have to discover what Vesper erased, and why I cannot remember Rowan.'],
+[2,'03  /  THE WITNESS','DUMAN','No neural implant. No altered memories. Two taps have always meant the set is over and it is time to go home. Duman remembers people, places, and signals that no implant can take away.'],
+[0,'01  /  INCOMING TRANSMISSION','ROWAN IS MISSING.','“NYX, it’s Ada. Rowan Voss is missing. You don’t remember him, do you? Meet me in Camden. Bring Duman. Don’t use the Vesper network.”']
+]
+let hubPage=0,briefingTimer=0,briefingDone=false,briefingSerial=0
+const storyFontSpecs=[
+ ['italic 800 100px "Barlow Condensed"','--font-display','"Arial Narrow",Arial,sans-serif'],
+ ['400 20px "Space Grotesk"','--font-story','Arial,sans-serif'],
+ ['700 14px "Chakra Petch"','--font-control','Arial,sans-serif'],
+ ['400 14px "IBM Plex Mono"','--font-mono','ui-monospace,monospace'],
+ ['600 14px "IBM Plex Mono"','--font-mono','ui-monospace,monospace'],
+ ['700 14px "IBM Plex Mono"','--font-mono','ui-monospace,monospace']
+]
+let storyFontsSettled=!document.fonts
+const storyTypography=document.fonts?Promise.race([Promise.allSettled(storyFontSpecs.map(([font])=>document.fonts.load(font,'ROWAN IS MISSING. London, 2091.'))),new Promise(resolve=>setTimeout(resolve,4500))]).then(()=>{
+ // If a connection is extremely slow, lock in stable fallbacks for this visit rather than let a late font swap move text.
+ for(const [font,variable,fallback] of storyFontSpecs)if(!document.fonts.check(font,'ROWAN IS MISSING. London, 2091.')){document.documentElement.style.setProperty(variable,fallback);if(variable==='--font-display')document.documentElement.dataset.storyDisplayFallback='true'}
+ storyFontsSettled=true
+}):Promise.resolve()
+const briefingCopy=[
+ 'Vesper Technologies offers memory erasure through neural implants.',
+ 'NYX helped write the software.',
+ 'When cybersecurity specialist Rowan Voss disappears, Ada and Kora uncover a breach of consent that reaches the heart of the company.'
+]
+function setNav(id,destination){$(id).textContent='← '+destination}
+function cancelBriefing(){clearTimeout(briefingTimer);briefingTimer=0}
+function finishBriefing(){
+ cancelBriefing();briefingDone=true
+ $('briefingText').querySelectorAll('.typed').forEach((el,i)=>{el.textContent=briefingCopy[i];el.classList.remove('current')})
+ $('briefingStatus').textContent='FILE COMPLETE'
+ $('briefingContinue').textContent='CONTINUE'
+}
+function openBriefing(){
+ ++briefingSerial;$('briefingContinue').disabled=false
+ warmStoryArtwork()
+ cancelBriefing();hubPage='briefing';briefingDone=false
+ hideActiveBuild();hub.classList.remove('incoming');hub.classList.add('briefing')
+ $('terminal').hidden=true;hub.querySelector('section').hidden=true;hub.querySelector('article').hidden=true
+ $('briefing').hidden=false
+ $('art').style.backgroundImage='url('+arts[0]+')'
+ setNav('exit','INTRO')
+ $('briefingStatus').textContent='RECEIVING FILE'
+ $('briefingContinue').textContent='SKIP TYPING'
+ $('briefingReader').textContent=briefingCopy.join(' ')
+ const output=$('briefingText');output.replaceChildren()
+ const lines=briefingCopy.map(copy=>{
+  const line=document.createElement('div');line.className='briefingLine';line.dataset.copy=copy
+  const typed=document.createElement('span');typed.className='typed';line.append(typed);output.append(line);return typed
+ })
+ if(!hub.open)hub.showModal()
+ hub.scrollTop=0;$('briefingHeading').focus({preventScroll:true})
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches){finishBriefing();return}
+ let row=0,index=0
+ function type(){
+  if(hubPage!=='briefing'||!hub.open)return
+  const line=lines[row]
+  line.classList.add('current')
+  line.textContent=briefingCopy[row].slice(0,++index)
+  if(index===briefingCopy[row].length){
+   line.classList.remove('current')
+   row++;index=0
+   if(row===lines.length){finishBriefing();return}
+   briefingTimer=setTimeout(type,400)
+   return
+  }
+  briefingTimer=setTimeout(type,24)
+ }
+ briefingTimer=setTimeout(type,400)
+}
+$('briefingContinue').onclick=async()=>{
+ if(!briefingDone){finishBriefing();return}
+ const serial=briefingSerial,button=$('briefingContinue')
+ if(!storyFontsSettled){button.disabled=true;button.textContent='LOADING…';await storyTypography}
+ if(!hub.open||hubPage!=='briefing'||serial!==briefingSerial)return
+ button.disabled=false
+ // First display the fully composed page, with settled typefaces.
+ show(stage13||investigation.ending?0:4)
+ $('title').setAttribute('tabindex','-1');$('title').focus({preventScroll:true})
+}
+
+function show(i){
+ cancelBriefing();hubPage=i;const section=hub.querySelector('section'),article=hub.querySelector('article');section.hidden=true;article.hidden=true
+ hub.classList.remove('briefing');hub.classList.toggle('incoming',i===4);$('briefing').hidden=true
+ setNav('exit',i===0?'INTRO':'MAIN MENU')
+ const [pic,label,title,copy]=pages[i]
+ $('terminal').hidden=true
+ $('label').textContent=i===4&&investigation.attempt===8?'ATTEMPT 08  /  INCOMING TRANSMISSION':label
+ const heading=$('title')
+ if(i===4){heading.replaceChildren(document.createTextNode('ROWAN IS '),document.createElement('br'),document.createTextNode('MISSING.'))}
+ else heading.textContent=title
+ $('copy').textContent=copy
+ $('choices').replaceChildren()
+ const options=i===0?[
+ [investigation.ending?'VIEW ENDING':stage13?'CONTINUE INVESTIGATION':'START INVESTIGATION',resumeCampaign],
+ ['THE STORY',()=>show(1)],['NYX',()=>show(2)],['DUMAN',()=>show(3)],['CUSTOMISE',openLab],['CITY MAP',openCity],['UNDERGROUND RADIO',radioOpen32]
+ ]:i===4?[['MEET ADA IN CAMDEN',()=>{show(0);openCity()}]]:[]
+ if(i===0&&(stage13||investigation.ending||investigation.attempt!==7))options.push(['RESTART INVESTIGATION',restartCampaign])
+ options.forEach(([name,fn])=>{let el=document.createElement('button');el.textContent=name;el.onclick=fn;$('choices').append(el)})
+ renderHubArt(i);section.hidden=false;article.hidden=false
+ hub.scrollTop=0
+}
+$('enter').onclick=()=>{stop();openBriefing();startScore()}
+$('exit').onclick=()=>{if(hubPage===0||hubPage==='briefing')hub.close();else show(0)}
+hub.onclose=()=>{cancelBriefing();returnMusic();seek(0);$('play').focus({preventScroll:true})}
+$('skip').onclick=()=>{seek(27);t=27}
+$('shell').onclick=()=>{
+ show(0);hubPage='console';renderHubArt('console');setNav('exit','MAIN MENU');$('terminal').hidden=false;$('title').textContent='CONSOLE';$('label').textContent='PRIVATE CHANNEL';$('copy').textContent='';$('choices').replaceChildren()
+ $('log').textContent='NYX@2091 > Type help';$('cmd').value='';$('cmd').focus()
+}
+$('terminal').onsubmit=e=>{
+ e.preventDefault();let x=$('cmd').value.trim().toLowerCase();$('cmd').value=''
+ if(x==='stop'){mute21();$('log').textContent='Music and tape stopped. Use SOUND FX OFF to mute sound effects.'}
+ else if(x==='play'){
+   if(stage13<2)$('log').textContent='Recording locked. Type map to recover Rowan’s evidence.'
+   else{recording();$('log').textContent='RECOVERED AUDIO / PLAYING\nType stop to silence all music.'}
+ }else if(x==='vale'){
+   if(stage13>=2){contact('vale22');return}
+   $('log').textContent='File locked. Recover Rowan’s USB and inspect the source code.'
+ }else if(x==='radio')return radioOpen32()
+ else if(x==='map')return openCity()
+ else if(x==='usb'||x==='diff'){
+   if(stage13<1)$('log').textContent='No evidence yet. Type map, then go to Camden.'
+   else if(x==='usb')return deletionRecord()
+   else if(investigation.record||stage13>=2)return sourceDiff()
+   else $('log').textContent='Inspect the deletion record first. Type usb.'
+ }else if(x==='0317'){
+   $('log').textContent='TRACK 00  •  TWO TAPS\nDuman is waiting at the door.';memory();return
+ }else if(['exit','story','nyx','duman'].includes(x))return show(['exit','story','nyx','duman'].indexOf(x))
+ else $('log').textContent=x==='help'?'story / nyx / duman / map / radio / vale / usb / diff / 0317 / play / stop / exit':'Unknown command. Try help.'
+ $('cmd').focus()
+}
+
+const mem=$('memory'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+let handle,mix
+function knock(){
+ if(!effectsEnabled)return
+ try{
+ ac??=new AudioContext();ac.resume()
+ mix?.disconnect();mix=ac.createGain();mix.connect(ac.destination)
+ for(let i=0;i<2;i++){
+ let n=Math.floor(ac.sampleRate*.5),buf=ac.createBuffer(1,n,ac.sampleRate),out=buf.getChannelData(0)
+ for(let j=0;j<n;j++){
+ let s=j/ac.sampleRate,f=6.283*s*(1-.032*i)
+ out[j]=.37*Math.exp(-s*29)*Math.sin(f*735)+.2*Math.exp(-s*44)*Math.sin(f*1530)+.14*Math.exp(-s*16)*Math.sin(f*328)+.28*(Math.random()*2-1)*Math.exp(-s*305)
+ }
+ let src=ac.createBufferSource();src.buffer=buf;src.connect(mix);src.start(ac.currentTime+.14+i*.44)
+ }
+ }catch{/* Keep the WAV effects available if Web Audio is unavailable. */}
+}
+const turn=$('turn')
+function frame(s){
+ const fade=(start,d)=>Math.max(0,Math.min(1,(s-start)/d))
+ $('first').style.opacity=fade(1.6,1)
+ $('still').style.opacity=fade(4.7,.85)
+ $('second').style.opacity=fade(5.6,1.15)
+ $('again').hidden=s<7
+}
+function memory(){
+ cancelAnimationFrame(handle)
+ if(!mem.open)mem.showModal()
+ labelEffects()
+ turn.pause();turn.currentTime=0;turn.playbackRate=.75
+ stopTape21();music.pause();echo.pause();echo.currentTime=0
+ knock()
+ if(enabled)echo.play().catch(()=>{})
+ if(reduce){frame(8);return}
+ frame(0)
+ let start=performance.now()
+ function run(now){let s=(now-start)/1000;frame(s);if(s<7.2)handle=requestAnimationFrame(run)}
+ turn.play().catch(()=>{if(mem.open&&turn.paused)frame(8)})
+ run(start)
+}
+$('replay').onclick=memory
+$('back').onclick=$('leave').onclick=()=>mem.close()
+$('taps').onclick=()=>{setEffects(!effectsEnabled);if(effectsEnabled)knock()}
+mem.onclose=()=>{turn.pause();echo.pause();playScore();cancelAnimationFrame(handle);mix?.disconnect();$('cmd').focus()}
+
+function reveal(k){
+ if(visible===(k>.85))return
+ visible=k>.85;$('enter').hidden=!visible;$('skip').hidden=visible
+ $('logo').classList.toggle('flash',visible)
+ if(visible)playScore()
+}
+
+function loop(now){
+if(hub.open){last=now;requestAnimationFrame(loop);return}
+let dt=Math.min(.08,(now-last)/1000);last=now
+if(auto){if(video.playbackRate!==pace(video.currentTime))video.playbackRate=pace(video.currentTime);t=goal=video.ended||t>=24.999?Math.min(27,Math.max(25,t)+dt):video.currentTime;scrollTo(0,elapsed(t)/total*max());if(t>=27)stop()}
+else{t+=(goal-t)*(1-Math.exp(-dt*16));if(Math.abs(t-goal)<.005)t=goal
+let pos=Math.min(24.995,Math.round(t*24)/24)
+if(video.readyState&&!video.seeking&&Math.abs(video.currentTime-pos)>.009)video.currentTime=pos}
+let k=Math.max(0,Math.min(1,(t-25)/1.15))
+reveal(k);$('logo').style.opacity=k;$('logo').style.transform='scale('+(1+.14*(1-k)**3)+')'
+video.style.opacity=Math.min(1,Math.max(0,(25-t)*9))
+video.style.objectPosition=(67-17*Math.max(0,Math.min(1,(t-4)/5))+12*Math.max(0,1-Math.abs(t-14)/4))+'% center'
+$('chapter').textContent=t<10?'01 / ROOFTOP':t<20?'02 / AWAKENING':t<25?'03 / IRIS':'04 / SYNTHBLOOD'
+$('hint').hidden=t>.2||auto;slider.value=Math.round(elapsed(t)*100);$('clock').value=String(Math.floor(elapsed(t))).padStart(2,'0')+' / 25'
+requestAnimationFrame(loop)}
+requestAnimationFrame(loop)
+if(new URLSearchParams(location.search).get('menu')==='1'){
+ history.replaceState(null,'',location.pathname)
+ warmStoryArtwork()
+ storyTypography.then(()=>{show(0);if(!hub.open)hub.showModal()})
+}
+</script></html>
