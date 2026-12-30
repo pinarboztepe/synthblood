@@ -225,6 +225,86 @@
     "sha256": "f74d89f0d2e65d4b23ca30c5002c13c515acd69b15906b89ff3c69e241b5cd34"
   },
   {
+    "path": "dist/assets/fonts/barlow-condensed-800-italic-latin-ext.woff2",
+    "bytes": 15192,
+    "sha256": "6ed202b9308d589f1c1de0a7d6d2a84f9fee28c6decc4e31557317f05af41f0c"
+  },
+  {
+    "path": "dist/assets/fonts/barlow-condensed-800-italic-latin.woff2",
+    "bytes": 23780,
+    "sha256": "59b48100622b2dea5b10bbf9e98d02eecf20ea8ae000821877f2d470ec16ee55"
+  },
+  {
+    "path": "dist/assets/fonts/barlow-condensed-OFL.txt",
+    "bytes": 4377,
+    "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+    "path": "dist/assets/fonts/chakra-petch-700-latin-ext.woff2",
+    "bytes": 9068,
+    "sha256": "3b237255d05e401601c1c566a5d65aeb1a65c65eea514e2ec0130cc9de0b5a96"
+  },
+  {
+    "path": "dist/assets/fonts/chakra-petch-700-latin.woff2",
+    "bytes": 9900,
+    "sha256": "ce5095dc1cb200aaa939e38067a0677018d10e9f26ec38cdcf1557ac524fc775"
+  },
+  {
+    "path": "dist/assets/fonts/chakra-petch-OFL.txt",
+    "bytes": 4396,
+    "sha256": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-400-latin-ext.woff2",
+    "bytes": 13356,
+    "sha256": "7ba7a2b0f611cda114878d9412ed356481ee5232c7b188ac2fad4d01dd6c4263"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-400-latin.woff2",
+    "bytes": 14648,
+    "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-600-latin-ext.woff2",
+    "bytes": 14320,
+    "sha256": "9203938fd230cf46d99e63f962b78fcdbe42dddf0937b64c69cb2c693916dc10"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-600-latin.woff2",
+    "bytes": 15588,
+    "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-700-latin-ext.woff2",
+    "bytes": 13312,
+    "sha256": "237662073d9f489603070aa6f3599799a08ac62830c9df52809f1a2767252fc5"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-700-latin.woff2",
+    "bytes": 14884,
+    "sha256": "6409ea2f83985da94a62b576ba4faa8753e3a512e79a6d072acddb8e425e5ba5"
+  },
+  {
+    "path": "dist/assets/fonts/ibm-plex-mono-OFL.txt",
+    "bytes": 4456,
+    "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+  },
+  {
+    "path": "dist/assets/fonts/space-grotesk-400-600-latin-ext.woff2",
+    "bytes": 18940,
+    "sha256": "952dddb45d2f96f71cbf3b7f510b24379afc3c89ea02fcf89d377b45d62c0166"
+  },
+  {
+    "path": "dist/assets/fonts/space-grotesk-400-600-latin.woff2",
+    "bytes": 22288,
+    "sha256": "0640890476fc1198ab4de571fb658de443c4d85b66466ec09534a8737ab1ce9d"
+  },
+  {
+    "path": "dist/assets/fonts/space-grotesk-OFL.txt",
+    "bytes": 4495,
+    "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+  },
+  {
     "path": "dist/assets/intro23.mp4",
     "bytes": 22610463,
     "sha256": "dbc12f1c2195e896a6a7e904384924a026bb0415669ef3771a1bb45a114fb8eb"
@@ -238,6 +318,36 @@
     "path": "dist/assets/overdrive.mp3",
     "bytes": 641401,
     "sha256": "83010514e436e1c5b7a03889ee34de4061e195d4ba42200b6e704c51693048df"
+  },
+  {
+    "path": "dist/assets/piccadilly-2091.webp",
+    "bytes": 365852,
+    "sha256": "31d0e4182aca1a402311f80a5b79c67dbcba4637309d1153b94b45a0d1bdacaf"
+  },
+  {
+    "path": "dist/assets/piccadilly-ad.webp",
+    "bytes": 202468,
+    "sha256": "2d0d1428231de1cd474bab1545358012ed88b5dfb23a07672214f879f226944f"
+  },
+  {
+    "path": "dist/assets/piccadilly-billboard-tr.mp4",
+    "bytes": 905938,
+    "sha256": "52b955a21d6097e40ef29d23b25f7026ff62f73e3d188a4d9d0d2ece812934ba"
+  },
+  {
+    "path": "dist/assets/piccadilly-billboard.mp4",
+    "bytes": 905035,
+    "sha256": "cdea9d41fd20dd642cd369193152d7d8325f0991a8388f29f87fdcb5407e22c1"
+  },
+  {
+    "path": "dist/assets/piccadilly-ledger.webp",
+    "bytes": 194404,
+    "sha256": "f4f01e898ee8802cb65c58f82821d157ce7e38d87b715e200f17b0921dec1efe"
+  },
+  {
+    "path": "dist/assets/piccadilly-witness.webp",
+    "bytes": 137898,
+    "sha256": "5f3dcd188c28a5d80674f244dd81061aa1f01ebfb000c6b0746f58ad9be792f9"
   },
   {
     "path": "dist/assets/rowan-rescue.png",
@@ -260,33 +370,8 @@
     "sha256": "1950dc258107a5cb1083cb05d8abe741c66346ca287c9544951a4762932affa2"
   },
   {
-    "path": "dist/assets/piccadilly-2091.webp",
-    "bytes": 365852,
-    "sha256": "31d0e4182aca1a402311f80a5b79c67dbcba4637309d1153b94b45a0d1bdacaf"
-  },
-  {
-    "path": "dist/assets/piccadilly-ad.webp",
-    "bytes": 119482,
-    "sha256": "20c020e79fdeea5b024370fd618c83d1e1de07b4f42f39192007f3624d99be4e"
-  },
-  {
-    "path": "dist/assets/piccadilly-billboard-tr.mp4",
-    "bytes": 869243,
-    "sha256": "205e6a8eb96a24c8be6efab5e55803141ddbe3367787db055c21c9fa7b01151e"
-  },
-  {
-    "path": "dist/assets/piccadilly-billboard.mp4",
-    "bytes": 868952,
-    "sha256": "3a1bf7aaa7a2fb4985e17d4281aa192b59a2acb942362defd15148fbc0af8483"
-  },
-  {
-    "path": "dist/assets/piccadilly-ledger.webp",
-    "bytes": 348356,
-    "sha256": "73db49f844634d4618c467cd8c6260666a4e01204137c7b79cd062b0df7fc7c5"
-  },
-  {
-    "path": "dist/assets/piccadilly-witness.webp",
-    "bytes": 142204,
-    "sha256": "4294c7a88717b013828465b145e991a8b84342a43dad4ecaab73b911d3aa6f62"
+    "path": "dist/assets/typefaces.css",
+    "bytes": 4586,
+    "sha256": "df700788bb1a2a33a785555e2cd810292bb918bc2f2b4cb65f11a95187791fe4"
   }
 ]
